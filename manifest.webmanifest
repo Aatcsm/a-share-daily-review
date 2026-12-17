@@ -1,0 +1,15 @@
+{
+  "name": "A股每日复盘",
+  "short_name": "A股复盘",
+  "description": "A股每日复盘看板：热门涨停、分时走势、资金流向、短线情绪",
+  "start_url": "/dashboard.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f6f8",
+  "theme_color": "#2f6fed",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

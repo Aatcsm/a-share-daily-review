@@ -1,0 +1,63 @@
+name: 每日A股复盘自动更新
+
+on:
+  schedule:
+    # 北京时间 15:35 = UTC 07:35（工作日运行）
+    - cron: '35 7 * * 1-5'
+  workflow_dispatch: {}   # 支持手动触发
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出代码
+        uses: actions/checkout@v4
+
+      - name: 安装 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 安装依赖
+        run: |
+          pip install akshare pandas
+
+      - name: 采集同花顺数据
+        env:
+          HITHINK_FINANCE_API_KEY: ${{ secrets.HITHINK_API_KEY }}
+        run: python fetch_data.py
+
+      - name: 补充换手率 + 资金流向
+        env:
+          HITHINK_FINANCE_API_KEY: ${{ secrets.HITHINK_API_KEY }}
+        run: python fetch_extra.py
+
+      - name: 补充分时走势
+        env:
+          HITHINK_FINANCE_API_KEY: ${{ secrets.HITHINK_API_KEY }}
+        run: python fetch_intraday.py
+
+      - name: 运行分析引擎
+        env:
+          HITHINK_FINANCE_API_KEY: ${{ secrets.HITHINK_API_KEY }}
+        run: python analyze.py
+
+      - name: 提交更新数据
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/analysis.json data/raw_snapshot.json
+          git diff --cached --quiet || git commit -m "chore: 更新 $(date +%Y-%m-%d) 复盘数据"
+          git push
+
+      - name: 部署到 GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: .
+          publish_branch: gh-pages
+          keep_files: true
+          exclude_assets: '.github,.gitignore,.env,*.py,run_dashboard.bat,README.md,data/raw_snapshot.json'
