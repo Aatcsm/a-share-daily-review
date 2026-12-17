@@ -1,7 +1,0 @@
-.env
-.workbuddy/
-data/*
-!data/analysis.json
-__pycache__/
-*.pyc
-node_modules/
