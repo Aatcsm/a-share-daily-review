@@ -49,8 +49,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/analysis.json data/raw_snapshot.json
-          git diff --cached --quiet || git commit -m "chore: 更新 $(date +%Y-%m-%d) 复盘数据"
+          git add -f data/analysis.json
+          git diff --cached --quiet && echo "数据无变化，跳过提交" || git commit -m "chore: 更新 $(date +%Y-%m-%d) 复盘数据"
           git push
 
       - name: 部署到 GitHub Pages
