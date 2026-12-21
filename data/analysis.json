@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 16:10:36",
+  "generated_at": "2026-12-21 17:02:19",
   "target_date": null,
   "indices": [
     {
@@ -151,12 +151,6 @@
       "turnover": 28142612000
     },
     {
-      "thscode": "886040.TI",
-      "name": "MLOps概念",
-      "pct": 7.609217,
-      "turnover": 12721551300
-    },
-    {
       "thscode": "881272.TI",
       "name": "软件开发",
       "pct": 6.925591,
@@ -211,12 +205,6 @@
       "turnover": 38876358000
     },
     {
-      "thscode": "886034.TI",
-      "name": "数字水印",
-      "pct": 5.988048,
-      "turnover": 17852688000
-    },
-    {
       "thscode": "885459.TI",
       "name": "网络安全",
       "pct": 5.858067,
@@ -229,10 +217,22 @@
       "turnover": 30292832000
     },
     {
-      "thscode": "886017.TI",
-      "name": "Web3.0",
-      "pct": 5.59947,
-      "turnover": 34731801000
+      "thscode": "885966.TI",
+      "name": "跨境支付(CIPS)",
+      "pct": 5.59729,
+      "turnover": 54498160000
+    },
+    {
+      "thscode": "886068.TI",
+      "name": "AI视频",
+      "pct": 5.542095,
+      "turnover": 43786197000
+    },
+    {
+      "thscode": "886074.TI",
+      "name": "AI语料",
+      "pct": 5.48015,
+      "turnover": 34332108000
     }
   ],
   "sector_top_losers": [
@@ -500,7 +500,7 @@
       "ticker": "002268",
       "name": "电科网安",
       "rank": 1,
-      "heat": "5173018",
+      "heat": "5070081",
       "rank_change": 0,
       "rank_trend": "flat"
     },
@@ -509,7 +509,7 @@
       "ticker": "002467",
       "name": "二六三",
       "rank": 2,
-      "heat": "4995672",
+      "heat": "5042375",
       "rank_change": 0,
       "rank_trend": "flat"
     },
@@ -518,34 +518,43 @@
       "ticker": "002242",
       "name": "九阳股份",
       "rank": 3,
-      "heat": "4895594",
-      "rank_change": 1,
-      "rank_trend": "up"
+      "heat": "4983849",
+      "rank_change": 0,
+      "rank_trend": "flat"
     },
     {
       "thscode": "000158.SZ",
       "ticker": "000158",
       "name": "常山北明",
       "rank": 4,
-      "heat": "4483730",
-      "rank_change": -1,
-      "rank_trend": "down"
+      "heat": "4433564",
+      "rank_change": 0,
+      "rank_trend": "flat"
     },
     {
       "thscode": "002086.SZ",
       "ticker": "002086",
       "name": "东方海洋",
       "rank": 5,
-      "heat": "3926965",
-      "rank_change": 1,
-      "rank_trend": "up"
+      "heat": "3965202",
+      "rank_change": 0,
+      "rank_trend": "flat"
     },
     {
       "thscode": "000721.SZ",
       "ticker": "000721",
       "name": "西安饮食",
       "rank": 6,
-      "heat": "3745066",
+      "heat": "3773081",
+      "rank_change": 0,
+      "rank_trend": "flat"
+    },
+    {
+      "thscode": "002017.SZ",
+      "ticker": "002017",
+      "name": "东信和平",
+      "rank": 7,
+      "heat": "3051900",
       "rank_change": 1,
       "rank_trend": "up"
     },
@@ -553,35 +562,26 @@
       "thscode": "002583.SZ",
       "ticker": "002583",
       "name": "海能达",
-      "rank": 7,
-      "heat": "3291477",
-      "rank_change": -2,
-      "rank_trend": "down"
-    },
-    {
-      "thscode": "002017.SZ",
-      "ticker": "002017",
-      "name": "东信和平",
       "rank": 8,
-      "heat": "3118817",
-      "rank_change": 1,
-      "rank_trend": "up"
+      "heat": "3037477",
+      "rank_change": -1,
+      "rank_trend": "down"
     },
     {
       "thscode": "002119.SZ",
       "ticker": "002119",
       "name": "康强电子",
       "rank": 9,
-      "heat": "2982415",
-      "rank_change": -1,
-      "rank_trend": "down"
+      "heat": "2824797",
+      "rank_change": 0,
+      "rank_trend": "flat"
     },
     {
       "thscode": "002045.SZ",
       "ticker": "002045",
       "name": "国光电器",
       "rank": 10,
-      "heat": "2792763",
+      "heat": "2745351",
       "rank_change": 0,
       "rank_trend": "flat"
     },
@@ -590,16 +590,7 @@
       "ticker": "600797",
       "name": "浙大网新",
       "rank": 11,
-      "heat": "2786613",
-      "rank_change": 0,
-      "rank_trend": "flat"
-    },
-    {
-      "thscode": "000888.SZ",
-      "ticker": "000888",
-      "name": "峨眉山A",
-      "rank": 12,
-      "heat": "2621673",
+      "heat": "2620804",
       "rank_change": 0,
       "rank_trend": "flat"
     },
@@ -607,26 +598,35 @@
       "thscode": "600410.SH",
       "ticker": "600410",
       "name": "华胜天成",
+      "rank": 12,
+      "heat": "2593543",
+      "rank_change": 1,
+      "rank_trend": "up"
+    },
+    {
+      "thscode": "000888.SZ",
+      "ticker": "000888",
+      "name": "峨眉山A",
       "rank": 13,
-      "heat": "2580837",
-      "rank_change": 0,
-      "rank_trend": "flat"
+      "heat": "2474374",
+      "rank_change": -1,
+      "rank_trend": "down"
+    },
+    {
+      "thscode": "000066.SZ",
+      "ticker": "000066",
+      "name": "中国长城",
+      "rank": 14,
+      "heat": "2320086",
+      "rank_change": 4,
+      "rank_trend": "up"
     },
     {
       "thscode": "002432.SZ",
       "ticker": "002432",
       "name": "九安医疗",
-      "rank": 14,
-      "heat": "2303962",
-      "rank_change": 2,
-      "rank_trend": "up"
-    },
-    {
-      "thscode": "002724.SZ",
-      "ticker": "002724",
-      "name": "海洋王",
       "rank": 15,
-      "heat": "2287802",
+      "heat": "2220604",
       "rank_change": -1,
       "rank_trend": "down"
     }
@@ -1695,12 +1695,12 @@
           "board": "首板",
           "pct": 9.8039,
           "turnover": 408523350,
-          "turnover_ratio": 0.11996190173611701,
+          "turnover_ratio": 0.17851277420320477,
           "main_net_inflow": 50096300.0,
           "shared_sectors": [
             "智能家居",
-            "创投",
-            "新能源汽车"
+            "新能源汽车",
+            "创投"
           ]
         },
         {
@@ -1710,11 +1710,11 @@
           "board": "首板",
           "pct": 10.1266,
           "turnover": 2116530900,
-          "turnover_ratio": 0.04214649832244208,
+          "turnover_ratio": 0.08615377799829332,
           "main_net_inflow": 146000000.0,
           "shared_sectors": [
-            "创投",
-            "新能源汽车"
+            "新能源汽车",
+            "创投"
           ]
         },
         {
@@ -1727,8 +1727,8 @@
           "turnover_ratio": 0.13833897609970805,
           "main_net_inflow": -543000000.0,
           "shared_sectors": [
-            "创投",
-            "智能穿戴"
+            "智能穿戴",
+            "创投"
           ]
         },
         {
@@ -1741,8 +1741,8 @@
           "turnover_ratio": 0.09373719158712758,
           "main_net_inflow": -64937700.00000001,
           "shared_sectors": [
-            "新能源汽车",
-            "苹果概念"
+            "苹果概念",
+            "新能源汽车"
           ]
         },
         {
@@ -1752,7 +1752,7 @@
           "board": "3连板",
           "pct": 10.0592,
           "turnover": 51003019,
-          "turnover_ratio": 0.12632295096821508,
+          "turnover_ratio": 0.014449741708933934,
           "main_net_inflow": -50117400.0,
           "shared_sectors": [
             "创投"
@@ -1820,7 +1820,7 @@
       "open_times": null,
       "turnover": 51003019,
       "volume": 9140326,
-      "turnover_ratio": 0.12632295096821508,
+      "turnover_ratio": 0.014449741708933934,
       "main_net_inflow": -50117400.0,
       "concepts": [
         "创投",
@@ -2265,7 +2265,7 @@
           "board": "首板",
           "pct": 9.9467,
           "turnover": 150042790,
-          "turnover_ratio": 0.00896651447575699,
+          "turnover_ratio": 0.025580388166886556,
           "main_net_inflow": 34255500.0,
           "shared_sectors": [
             "创投"
@@ -2278,7 +2278,7 @@
           "board": "首板",
           "pct": 9.8039,
           "turnover": 408523350,
-          "turnover_ratio": 0.11996190173611701,
+          "turnover_ratio": 0.17851277420320477,
           "main_net_inflow": 50096300.0,
           "shared_sectors": [
             "创投"
@@ -2291,7 +2291,7 @@
           "board": "首板",
           "pct": 10.1266,
           "turnover": 2116530900,
-          "turnover_ratio": 0.04214649832244208,
+          "turnover_ratio": 0.08615377799829332,
           "main_net_inflow": 146000000.0,
           "shared_sectors": [
             "创投"
@@ -2799,13 +2799,13 @@
           "board": "首板",
           "pct": 10.0116,
           "turnover": 1859173000,
-          "turnover_ratio": 0.3159049348777297,
+          "turnover_ratio": 0.20024042594644068,
           "main_net_inflow": -579000000.0,
           "shared_sectors": [
-            "云计算",
+            "智能医疗",
             "智慧城市",
-            "物联网",
-            "智能医疗"
+            "云计算",
+            "物联网"
           ]
         },
         {
@@ -2815,13 +2815,13 @@
           "board": "首板",
           "pct": 10.0503,
           "turnover": 920471690,
-          "turnover_ratio": 0.01648581724657241,
+          "turnover_ratio": 0.01528265225449963,
           "main_net_inflow": -416000000.0,
           "shared_sectors": [
             "安防",
-            "物联网",
             "智慧城市",
-            "云计算"
+            "云计算",
+            "物联网"
           ]
         },
         {
@@ -2846,7 +2846,7 @@
           "board": "首板",
           "pct": 10.0583,
           "turnover": 1099297210,
-          "turnover_ratio": 0.15098609706101151,
+          "turnover_ratio": 0.12814731344761973,
           "main_net_inflow": 168000000.0,
           "shared_sectors": [
             "云计算",
@@ -2861,12 +2861,12 @@
           "board": "首板",
           "pct": 10.0067,
           "turnover": 875583750,
-          "turnover_ratio": 0.042783790549382195,
+          "turnover_ratio": 0.07450830237501516,
           "main_net_inflow": 109000000.00000001,
           "shared_sectors": [
-            "物联网",
+            "云计算",
             "智慧城市",
-            "云计算"
+            "物联网"
           ]
         },
         {
@@ -2909,8 +2909,8 @@
           "turnover_ratio": 0.057734115072899723,
           "main_net_inflow": 69050000.0,
           "shared_sectors": [
-            "智慧城市",
             "云计算",
+            "智慧城市",
             "智能医疗"
           ]
         }
@@ -3450,7 +3450,7 @@
           "board": "首板",
           "pct": 9.9849,
           "turnover": 1941809700,
-          "turnover_ratio": 0.206448416971569,
+          "turnover_ratio": 0.14244611705038607,
           "main_net_inflow": -125000000.0,
           "shared_sectors": [
             "互联网金融",
@@ -3469,8 +3469,8 @@
           "main_net_inflow": 143000000.0,
           "shared_sectors": [
             "安防",
-            "物联网",
-            "新能源汽车"
+            "新能源汽车",
+            "物联网"
           ]
         },
         {
@@ -3480,7 +3480,7 @@
           "board": "首板",
           "pct": 10.0583,
           "turnover": 1099297210,
-          "turnover_ratio": 0.15098609706101151,
+          "turnover_ratio": 0.12814731344761973,
           "main_net_inflow": 168000000.0,
           "shared_sectors": [
             "互联网金融",
@@ -3495,7 +3495,7 @@
           "board": "首板",
           "pct": 10.0503,
           "turnover": 920471690,
-          "turnover_ratio": 0.01648581724657241,
+          "turnover_ratio": 0.01528265225449963,
           "main_net_inflow": -416000000.0,
           "shared_sectors": [
             "安防",
@@ -3524,11 +3524,11 @@
           "board": "首板",
           "pct": 9.8039,
           "turnover": 408523350,
-          "turnover_ratio": 0.11996190173611701,
+          "turnover_ratio": 0.17851277420320477,
           "main_net_inflow": 50096300.0,
           "shared_sectors": [
-            "智慧城市",
-            "新能源汽车"
+            "新能源汽车",
+            "智慧城市"
           ]
         }
       ],
@@ -4314,7 +4314,7 @@
           "board": "首板",
           "pct": 9.9849,
           "turnover": 1941809700,
-          "turnover_ratio": 0.206448416971569,
+          "turnover_ratio": 0.14244611705038607,
           "main_net_inflow": -125000000.0,
           "shared_sectors": [
             "智慧城市",
@@ -4328,7 +4328,7 @@
           "board": "首板",
           "pct": 10.0583,
           "turnover": 1099297210,
-          "turnover_ratio": 0.15098609706101151,
+          "turnover_ratio": 0.12814731344761973,
           "main_net_inflow": 168000000.0,
           "shared_sectors": [
             "智慧城市",
@@ -4342,7 +4342,7 @@
           "board": "首板",
           "pct": 10.0067,
           "turnover": 875583750,
-          "turnover_ratio": 0.042783790549382195,
+          "turnover_ratio": 0.07450830237501516,
           "main_net_inflow": 109000000.00000001,
           "shared_sectors": [
             "智慧城市",
@@ -4370,7 +4370,7 @@
           "board": "首板",
           "pct": 10.0116,
           "turnover": 1859173000,
-          "turnover_ratio": 0.3159049348777297,
+          "turnover_ratio": 0.20024042594644068,
           "main_net_inflow": -579000000.0,
           "shared_sectors": [
             "智慧城市",
@@ -4384,7 +4384,7 @@
           "board": "首板",
           "pct": 10.0503,
           "turnover": 920471690,
-          "turnover_ratio": 0.01648581724657241,
+          "turnover_ratio": 0.01528265225449963,
           "main_net_inflow": -416000000.0,
           "shared_sectors": [
             "智慧城市",
@@ -4395,7 +4395,7 @@
       "main_sector": [
         "智慧城市",
         "物联网",
-        "军工"
+        "无人机"
       ]
     },
     {
@@ -4414,7 +4414,7 @@
       "open_times": 3,
       "turnover": 200588380,
       "volume": 21149815,
-      "turnover_ratio": 0.11515714563322377,
+      "turnover_ratio": 0.11726637306828158,
       "main_net_inflow": -9490200.0,
       "concepts": [
         "光伏概念",
@@ -4977,7 +4977,7 @@
           "board": "首板",
           "pct": 9.9467,
           "turnover": 150042790,
-          "turnover_ratio": 0.00896651447575699,
+          "turnover_ratio": 0.025580388166886556,
           "main_net_inflow": 34255500.0,
           "shared_sectors": [
             "光伏概念"
@@ -4990,7 +4990,7 @@
           "board": "首板",
           "pct": 10,
           "turnover": 130530782,
-          "turnover_ratio": 0.1628,
+          "turnover_ratio": 0.1644825,
           "main_net_inflow": -21116400.0,
           "shared_sectors": [
             "浙江"
@@ -5042,7 +5042,7 @@
           "board": "首板",
           "pct": 10.0093,
           "turnover": 425476120,
-          "turnover_ratio": 0.25157561985401783,
+          "turnover_ratio": 0.07656839236488097,
           "main_net_inflow": -155000000.0,
           "shared_sectors": [
             "光伏概念"
@@ -5071,7 +5071,7 @@
       "open_times": null,
       "turnover": 78377268,
       "volume": 21069158,
-      "turnover_ratio": 0.03605493154818622,
+      "turnover_ratio": 0.01583232005190912,
       "main_net_inflow": -65589000.0,
       "concepts": [
         "互联网金融",
@@ -5608,7 +5608,7 @@
           "board": "2连板",
           "pct": 10.0267,
           "turnover": 1316279810,
-          "turnover_ratio": 0.10567843879501786,
+          "turnover_ratio": 0.15335062592541113,
           "main_net_inflow": -180000000.0,
           "shared_sectors": [
             "体育产业",
@@ -5622,7 +5622,7 @@
           "board": "首板",
           "pct": 10,
           "turnover": 306437100,
-          "turnover_ratio": 0.017936649705535865,
+          "turnover_ratio": 0.04689587641263889,
           "main_net_inflow": -187000000.0,
           "shared_sectors": [
             "互联网金融",
@@ -5649,7 +5649,7 @@
           "board": "首板",
           "pct": 9.98,
           "turnover": 1002289840,
-          "turnover_ratio": 0.13552098053752168,
+          "turnover_ratio": 0.17113186402131816,
           "main_net_inflow": 14980900.0,
           "shared_sectors": [
             "乡村振兴"
@@ -5662,7 +5662,7 @@
           "board": "首板",
           "pct": 9.9849,
           "turnover": 1941809700,
-          "turnover_ratio": 0.206448416971569,
+          "turnover_ratio": 0.14244611705038607,
           "main_net_inflow": -125000000.0,
           "shared_sectors": [
             "互联网金融"
@@ -5675,7 +5675,7 @@
           "board": "首板",
           "pct": 10.3704,
           "turnover": 72521931,
-          "turnover_ratio": 0.0454,
+          "turnover_ratio": 0.04574172634510711,
           "main_net_inflow": 15997600.0,
           "shared_sectors": [
             "体育产业"
@@ -5688,7 +5688,7 @@
           "board": "首板",
           "pct": 10.0301,
           "turnover": 1029942420,
-          "turnover_ratio": 0.1368576951585428,
+          "turnover_ratio": 0.15976393803455777,
           "main_net_inflow": 209000000.0,
           "shared_sectors": [
             "互联网金融"
@@ -5701,7 +5701,7 @@
           "board": "首板",
           "pct": 10.0583,
           "turnover": 1099297210,
-          "turnover_ratio": 0.15098609706101151,
+          "turnover_ratio": 0.12814731344761973,
           "main_net_inflow": 168000000.0,
           "shared_sectors": [
             "互联网金融"
@@ -5730,7 +5730,7 @@
       "open_times": 2,
       "turnover": 1316279810,
       "volume": 80802454,
-      "turnover_ratio": 0.10567843879501786,
+      "turnover_ratio": 0.15335062592541113,
       "main_net_inflow": -180000000.0,
       "concepts": [
         "融资融券",
@@ -6222,7 +6222,7 @@
           "board": "2连板",
           "pct": 10.0592,
           "turnover": 78377268,
-          "turnover_ratio": 0.03605493154818622,
+          "turnover_ratio": 0.01583232005190912,
           "main_net_inflow": -65589000.0,
           "shared_sectors": [
             "体育产业",
@@ -6236,7 +6236,7 @@
           "board": "首板",
           "pct": 10.3704,
           "turnover": 72521931,
-          "turnover_ratio": 0.0454,
+          "turnover_ratio": 0.04574172634510711,
           "main_net_inflow": 15997600.0,
           "shared_sectors": [
             "体育产业"
@@ -6249,7 +6249,7 @@
           "board": "首板",
           "pct": 10,
           "turnover": 130530782,
-          "turnover_ratio": 0.1628,
+          "turnover_ratio": 0.1644825,
           "main_net_inflow": -21116400.0,
           "shared_sectors": [
             "冰雪产业"
@@ -6262,7 +6262,7 @@
           "board": "首板",
           "pct": 9.8901,
           "turnover": 38837737,
-          "turnover_ratio": 0.0218,
+          "turnover_ratio": 0.02185076447021044,
           "main_net_inflow": 16488300.0,
           "shared_sectors": [
             "旅游概念"
@@ -6275,7 +6275,7 @@
           "board": "首板",
           "pct": 10.0448,
           "turnover": 135854410,
-          "turnover_ratio": 0.03254718337059121,
+          "turnover_ratio": 0.04783080052423052,
           "main_net_inflow": -49404900.0,
           "shared_sectors": [
             "体育产业"
@@ -6301,7 +6301,7 @@
           "board": "首板",
           "pct": 10,
           "turnover": 306437100,
-          "turnover_ratio": 0.017936649705535865,
+          "turnover_ratio": 0.04689587641263889,
           "main_net_inflow": -187000000.0,
           "shared_sectors": [
             "旅游概念"
@@ -6314,7 +6314,7 @@
           "board": "首板",
           "pct": 9.9891,
           "turnover": 162881500,
-          "turnover_ratio": 0.004113067624743774,
+          "turnover_ratio": 0.041365387898391816,
           "main_net_inflow": -46052400.0,
           "shared_sectors": [
             "旅游概念"
@@ -6808,8 +6808,8 @@
           "turnover_ratio": 0.09373719158712758,
           "main_net_inflow": -64937700.00000001,
           "shared_sectors": [
-            "军工",
-            "新能源汽车"
+            "新能源汽车",
+            "军工"
           ]
         },
         {
@@ -6858,7 +6858,7 @@
           "board": "3连板",
           "pct": 10.0559,
           "turnover": 200588380,
-          "turnover_ratio": 0.11515714563322377,
+          "turnover_ratio": 0.11726637306828158,
           "main_net_inflow": -9490200.0,
           "shared_sectors": [
             "光伏概念"
@@ -6871,7 +6871,7 @@
           "board": "首板",
           "pct": 9.9467,
           "turnover": 150042790,
-          "turnover_ratio": 0.00896651447575699,
+          "turnover_ratio": 0.025580388166886556,
           "main_net_inflow": 34255500.0,
           "shared_sectors": [
             "光伏概念"
@@ -6884,7 +6884,7 @@
           "board": "首板",
           "pct": 10.3704,
           "turnover": 72521931,
-          "turnover_ratio": 0.0454,
+          "turnover_ratio": 0.04574172634510711,
           "main_net_inflow": 15997600.0,
           "shared_sectors": [
             "ST板块"
@@ -7290,7 +7290,7 @@
           "board": "首板",
           "pct": 10.0015,
           "turnover": 1545684800,
-          "turnover_ratio": 0.054595757194654294,
+          "turnover_ratio": 0.04676137016530019,
           "main_net_inflow": -49014000.0,
           "shared_sectors": [
             "新能源汽车",
@@ -7305,7 +7305,7 @@
           "board": "首板",
           "pct": 10,
           "turnover": 88334198,
-          "turnover_ratio": 0.0096980014803849,
+          "turnover_ratio": 0.03084363434492968,
           "main_net_inflow": 8700700.0,
           "shared_sectors": [
             "新能源汽车",
@@ -7334,7 +7334,7 @@
           "board": "首板",
           "pct": 9.9879,
           "turnover": 437316450,
-          "turnover_ratio": 0.08367072525834944,
+          "turnover_ratio": 0.07220406035106494,
           "main_net_inflow": -21918900.0,
           "shared_sectors": [
             "新能源汽车",
@@ -7364,7 +7364,7 @@
       "open_times": null,
       "turnover": 701409530,
       "volume": 55428279,
-      "turnover_ratio": 0.038914016606982696,
+      "turnover_ratio": 0.0784854467647157,
       "main_net_inflow": 107000000.0,
       "concepts": [
         "机器人概念",
@@ -7989,8 +7989,8 @@
           "turnover_ratio": 0.09373719158712758,
           "main_net_inflow": -64937700.00000001,
           "shared_sectors": [
-            "芯片概念",
-            "机器人概念"
+            "机器人概念",
+            "芯片概念"
           ]
         },
         {
@@ -8039,7 +8039,7 @@
           "board": "首板",
           "pct": 10.0855,
           "turnover": 214370760,
-          "turnover_ratio": 0.028871411569047132,
+          "turnover_ratio": 0.02112395863768991,
           "main_net_inflow": -7747300.0,
           "shared_sectors": [
             "人民币贬值受益"
@@ -8107,7 +8107,7 @@
       "open_times": null,
       "turnover": 150042790,
       "volume": 25190013,
-      "turnover_ratio": 0.00896651447575699,
+      "turnover_ratio": 0.025580388166886556,
       "main_net_inflow": 34255500.0,
       "concepts": [
         "融资融券",
@@ -8982,7 +8982,7 @@
           "board": "3连板",
           "pct": 10.0592,
           "turnover": 51003019,
-          "turnover_ratio": 0.12632295096821508,
+          "turnover_ratio": 0.014449741708933934,
           "main_net_inflow": -50117400.0,
           "shared_sectors": [
             "创投"
@@ -8995,7 +8995,7 @@
           "board": "3连板",
           "pct": 10.0559,
           "turnover": 200588380,
-          "turnover_ratio": 0.11515714563322377,
+          "turnover_ratio": 0.11726637306828158,
           "main_net_inflow": -9490200.0,
           "shared_sectors": [
             "光伏概念"
@@ -9034,7 +9034,7 @@
           "board": "首板",
           "pct": 9.8039,
           "turnover": 408523350,
-          "turnover_ratio": 0.11996190173611701,
+          "turnover_ratio": 0.17851277420320477,
           "main_net_inflow": 50096300.0,
           "shared_sectors": [
             "创投"
@@ -9047,7 +9047,7 @@
           "board": "首板",
           "pct": 10.1266,
           "turnover": 2116530900,
-          "turnover_ratio": 0.04214649832244208,
+          "turnover_ratio": 0.08615377799829332,
           "main_net_inflow": 146000000.0,
           "shared_sectors": [
             "创投"
@@ -9070,7 +9070,7 @@
       "main_sector": [
         "创投",
         "光伏概念",
-        "卫星导航"
+        "深圳国企改革"
       ]
     },
     {
@@ -9089,7 +9089,7 @@
       "open_times": 2,
       "turnover": 4497119600,
       "volume": 335599130,
-      "turnover_ratio": 0.04226500852462073,
+      "turnover_ratio": 0.10404271586125947,
       "main_net_inflow": 581000000.0,
       "concepts": [
         "智能电网",
@@ -10531,11 +10531,11 @@
           "board": "首板",
           "pct": 9.9849,
           "turnover": 1941809700,
-          "turnover_ratio": 0.206448416971569,
+          "turnover_ratio": 0.14244611705038607,
           "main_net_inflow": -125000000.0,
           "shared_sectors": [
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -10545,11 +10545,11 @@
           "board": "首板",
           "pct": 9.8039,
           "turnover": 408523350,
-          "turnover_ratio": 0.11996190173611701,
+          "turnover_ratio": 0.17851277420320477,
           "main_net_inflow": 50096300.0,
           "shared_sectors": [
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -10559,11 +10559,11 @@
           "board": "首板",
           "pct": 10.0583,
           "turnover": 1099297210,
-          "turnover_ratio": 0.15098609706101151,
+          "turnover_ratio": 0.12814731344761973,
           "main_net_inflow": 168000000.0,
           "shared_sectors": [
-            "智慧城市",
-            "智能电网"
+            "智能电网",
+            "智慧城市"
           ]
         },
         {
@@ -10576,8 +10576,8 @@
           "turnover_ratio": 0.007852107749913415,
           "main_net_inflow": -5699000.0,
           "shared_sectors": [
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -10587,11 +10587,11 @@
           "board": "首板",
           "pct": 10.0067,
           "turnover": 875583750,
-          "turnover_ratio": 0.042783790549382195,
+          "turnover_ratio": 0.07450830237501516,
           "main_net_inflow": 109000000.00000001,
           "shared_sectors": [
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -10604,8 +10604,8 @@
           "turnover_ratio": 0.05925706342995979,
           "main_net_inflow": -42702400.0,
           "shared_sectors": [
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -10618,8 +10618,8 @@
           "turnover_ratio": 0.13947723697547593,
           "main_net_inflow": -74995800.0,
           "shared_sectors": [
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -10632,8 +10632,8 @@
           "turnover_ratio": 0.057734115072899723,
           "main_net_inflow": 69050000.0,
           "shared_sectors": [
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         }
       ],
@@ -10659,7 +10659,7 @@
       "open_times": 2,
       "turnover": 1002289840,
       "volume": 190257560,
-      "turnover_ratio": 0.13552098053752168,
+      "turnover_ratio": 0.17113186402131816,
       "main_net_inflow": 14980900.0,
       "concepts": [
         "农村电商",
@@ -11986,7 +11986,7 @@
           "board": "2连板",
           "pct": 10.0592,
           "turnover": 78377268,
-          "turnover_ratio": 0.03605493154818622,
+          "turnover_ratio": 0.01583232005190912,
           "main_net_inflow": -65589000.0,
           "shared_sectors": [
             "乡村振兴"
@@ -11999,7 +11999,7 @@
           "board": "首板",
           "pct": 10.3704,
           "turnover": 72521931,
-          "turnover_ratio": 0.0454,
+          "turnover_ratio": 0.04574172634510711,
           "main_net_inflow": 15997600.0,
           "shared_sectors": [
             "NMN概念"
@@ -12012,7 +12012,7 @@
           "board": "首板",
           "pct": 10,
           "turnover": 129103600,
-          "turnover_ratio": 0.03202225766835496,
+          "turnover_ratio": 0.07025091101858229,
           "main_net_inflow": 25953300.0,
           "shared_sectors": [
             "国企改革"
@@ -12025,7 +12025,7 @@
           "board": "首板",
           "pct": 9.9964,
           "turnover": 487487690,
-          "turnover_ratio": 0.03567916108879964,
+          "turnover_ratio": 0.037129857206604194,
           "main_net_inflow": -3289300.0,
           "shared_sectors": [
             "乡村振兴"
@@ -12038,7 +12038,7 @@
           "board": "首板",
           "pct": 10.0575,
           "turnover": 143127730,
-          "turnover_ratio": 0.042285197745651815,
+          "turnover_ratio": 0.03429757046055814,
           "main_net_inflow": -476599.99999999994,
           "shared_sectors": [
             "乡村振兴"
@@ -12051,7 +12051,7 @@
           "board": "首板",
           "pct": 9.9937,
           "turnover": 508947200,
-          "turnover_ratio": 0.053156938433553826,
+          "turnover_ratio": 0.06811543341485571,
           "main_net_inflow": -57471100.0,
           "shared_sectors": [
             "国企改革"
@@ -12080,7 +12080,7 @@
       "open_times": null,
       "turnover": 1941809700,
       "volume": 138873130,
-      "turnover_ratio": 0.206448416971569,
+      "turnover_ratio": 0.14244611705038607,
       "main_net_inflow": -125000000.0,
       "concepts": [
         "物联网",
@@ -12875,10 +12875,10 @@
           "turnover_ratio": 0.13947723697547593,
           "main_net_inflow": -74995800.0,
           "shared_sectors": [
+            "网络安全",
             "互联网金融",
-            "物联网",
             "智慧城市",
-            "网络安全"
+            "物联网"
           ]
         },
         {
@@ -12903,12 +12903,12 @@
           "board": "首板",
           "pct": 10.0301,
           "turnover": 1029942420,
-          "turnover_ratio": 0.1368576951585428,
+          "turnover_ratio": 0.15976393803455777,
           "main_net_inflow": 209000000.0,
           "shared_sectors": [
+            "网络安全",
             "互联网金融",
-            "物联网",
-            "网络安全"
+            "物联网"
           ]
         },
         {
@@ -12918,7 +12918,7 @@
           "board": "首板",
           "pct": 10.0583,
           "turnover": 1099297210,
-          "turnover_ratio": 0.15098609706101151,
+          "turnover_ratio": 0.12814731344761973,
           "main_net_inflow": 168000000.0,
           "shared_sectors": [
             "互联网金融",
@@ -12933,12 +12933,12 @@
           "board": "首板",
           "pct": 10.0067,
           "turnover": 875583750,
-          "turnover_ratio": 0.042783790549382195,
+          "turnover_ratio": 0.07450830237501516,
           "main_net_inflow": 109000000.00000001,
           "shared_sectors": [
-            "物联网",
+            "网络安全",
             "智慧城市",
-            "网络安全"
+            "物联网"
           ]
         },
         {
@@ -12951,9 +12951,9 @@
           "turnover_ratio": 0.057734115072899723,
           "main_net_inflow": 69050000.0,
           "shared_sectors": [
+            "网络安全",
             "互联网金融",
-            "智慧城市",
-            "网络安全"
+            "智慧城市"
           ]
         },
         {
@@ -12963,12 +12963,12 @@
           "board": "首板",
           "pct": 20.0086,
           "turnover": 401182190,
-          "turnover_ratio": 0.05193518926091519,
+          "turnover_ratio": 0.07233121448188189,
           "main_net_inflow": -268000000.00000003,
           "shared_sectors": [
-            "物联网",
+            "网络安全",
             "智慧城市",
-            "网络安全"
+            "物联网"
           ]
         },
         {
@@ -12978,7 +12978,7 @@
           "board": "首板",
           "pct": 20.0269,
           "turnover": 376986510,
-          "turnover_ratio": 0.02918950526236844,
+          "turnover_ratio": 0.05481155721106972,
           "main_net_inflow": -83136400.0,
           "shared_sectors": [
             "网络安全",
@@ -13009,7 +13009,7 @@
       "open_times": 1,
       "turnover": 72521931,
       "volume": 49374820,
-      "turnover_ratio": 0.0454,
+      "turnover_ratio": 0.04574172634510711,
       "main_net_inflow": 15997600.0,
       "concepts": [
         "阿里巴巴概念",
@@ -13986,11 +13986,11 @@
           "board": "首板",
           "pct": 10.0448,
           "turnover": 135854410,
-          "turnover_ratio": 0.03254718337059121,
+          "turnover_ratio": 0.04783080052423052,
           "main_net_inflow": -49404900.0,
           "shared_sectors": [
-            "体育产业",
-            "阿里巴巴概念"
+            "阿里巴巴概念",
+            "体育产业"
           ]
         },
         {
@@ -14014,7 +14014,7 @@
           "board": "2连板",
           "pct": 10.0592,
           "turnover": 78377268,
-          "turnover_ratio": 0.03605493154818622,
+          "turnover_ratio": 0.01583232005190912,
           "main_net_inflow": -65589000.0,
           "shared_sectors": [
             "体育产业"
@@ -14027,7 +14027,7 @@
           "board": "2连板",
           "pct": 10.0267,
           "turnover": 1316279810,
-          "turnover_ratio": 0.10567843879501786,
+          "turnover_ratio": 0.15335062592541113,
           "main_net_inflow": -180000000.0,
           "shared_sectors": [
             "体育产业"
@@ -14066,7 +14066,7 @@
           "board": "首板",
           "pct": 9.98,
           "turnover": 1002289840,
-          "turnover_ratio": 0.13552098053752168,
+          "turnover_ratio": 0.17113186402131816,
           "main_net_inflow": 14980900.0,
           "shared_sectors": [
             "NMN概念"
@@ -14079,7 +14079,7 @@
           "board": "首板",
           "pct": 10,
           "turnover": 129103600,
-          "turnover_ratio": 0.03202225766835496,
+          "turnover_ratio": 0.07025091101858229,
           "main_net_inflow": 25953300.0,
           "shared_sectors": [
             "ST板块"
@@ -14108,7 +14108,7 @@
       "open_times": null,
       "turnover": 67276484,
       "volume": 17330234,
-      "turnover_ratio": 0.01239890218959256,
+      "turnover_ratio": 0.02319672211425333,
       "main_net_inflow": -21557300.0,
       "concepts": [
         "充电桩",
@@ -14850,7 +14850,7 @@
           "board": "首板",
           "pct": 10.0018,
           "turnover": 82417691,
-          "turnover_ratio": 0.046,
+          "turnover_ratio": 0.047522471176927795,
           "main_net_inflow": -509500.0,
           "shared_sectors": [
             "充电桩"
@@ -14889,7 +14889,7 @@
           "board": "首板",
           "pct": 10.1695,
           "turnover": 91631819,
-          "turnover_ratio": 0.03825215603263642,
+          "turnover_ratio": 0.02892866711432352,
           "main_net_inflow": 9882300.0,
           "shared_sectors": [
             "摘帽"
@@ -14902,7 +14902,7 @@
           "board": "首板",
           "pct": 9.9891,
           "turnover": 162881500,
-          "turnover_ratio": 0.004113067624743774,
+          "turnover_ratio": 0.041365387898391816,
           "main_net_inflow": -46052400.0,
           "shared_sectors": [
             "参股券商"
@@ -14915,7 +14915,7 @@
           "board": "首板",
           "pct": 10.0135,
           "turnover": 233395040,
-          "turnover_ratio": 0.07598297966401414,
+          "turnover_ratio": 0.054017094017094015,
           "main_net_inflow": -1473700.0,
           "shared_sectors": [
             "雄安新区"
@@ -14923,9 +14923,9 @@
         }
       ],
       "main_sector": [
-        "充电桩",
         "雄安新区",
-        "摘帽"
+        "充电桩",
+        "参股券商"
       ]
     },
     {
@@ -14944,7 +14944,7 @@
       "open_times": null,
       "turnover": 126840685,
       "volume": 4319458,
-      "turnover_ratio": 0.07164061111713078,
+      "turnover_ratio": 0.18721239570917758,
       "main_net_inflow": -26047300.0,
       "concepts": [
         "融资融券",
@@ -15501,11 +15501,11 @@
           "board": "首板",
           "pct": 10.0143,
           "turnover": 105719403,
-          "turnover_ratio": 0.03793486494493906,
+          "turnover_ratio": 0.09777645579060348,
           "main_net_inflow": 4682900.0,
           "shared_sectors": [
-            "注册制次新股",
-            "新股与次新股"
+            "新股与次新股",
+            "注册制次新股"
           ]
         },
         {
@@ -15528,7 +15528,7 @@
           "board": "首板",
           "pct": 10.0083,
           "turnover": 242856060,
-          "turnover_ratio": 0.018260044042391364,
+          "turnover_ratio": 0.05629706795770256,
           "main_net_inflow": 1384000.0,
           "shared_sectors": [
             "智能物流"
@@ -15537,8 +15537,8 @@
       ],
       "main_sector": [
         "智能物流",
-        "注册制次新股",
-        "新股与次新股"
+        "新股与次新股",
+        "注册制次新股"
       ]
     },
     {
@@ -16489,7 +16489,7 @@
           "board": "首板",
           "pct": 10.0015,
           "turnover": 1545684800,
-          "turnover_ratio": 0.054595757194654294,
+          "turnover_ratio": 0.04676137016530019,
           "main_net_inflow": -49014000.0,
           "shared_sectors": [
             "新能源汽车",
@@ -16504,7 +16504,7 @@
           "board": "首板",
           "pct": 10,
           "turnover": 88334198,
-          "turnover_ratio": 0.0096980014803849,
+          "turnover_ratio": 0.03084363434492968,
           "main_net_inflow": 8700700.0,
           "shared_sectors": [
             "新能源汽车",
@@ -16533,7 +16533,7 @@
           "board": "首板",
           "pct": 9.9879,
           "turnover": 437316450,
-          "turnover_ratio": 0.08367072525834944,
+          "turnover_ratio": 0.07220406035106494,
           "main_net_inflow": -21918900.0,
           "shared_sectors": [
             "新能源汽车",
@@ -16589,7 +16589,7 @@
       "open_times": 15,
       "turnover": 130530782,
       "volume": 3684408,
-      "turnover_ratio": 0.1628,
+      "turnover_ratio": 0.1644825,
       "main_net_inflow": -21116400.0,
       "concepts": [
         "融资融券",
@@ -17066,7 +17066,7 @@
           "board": "首板",
           "pct": 9.9879,
           "turnover": 437316450,
-          "turnover_ratio": 0.08367072525834944,
+          "turnover_ratio": 0.07220406035106494,
           "main_net_inflow": -21918900.0,
           "shared_sectors": [
             "农机",
@@ -17080,7 +17080,7 @@
           "board": "3连板",
           "pct": 10.0559,
           "turnover": 200588380,
-          "turnover_ratio": 0.11515714563322377,
+          "turnover_ratio": 0.11726637306828158,
           "main_net_inflow": -9490200.0,
           "shared_sectors": [
             "浙江"
@@ -17093,7 +17093,7 @@
           "board": "2连板",
           "pct": 10.0267,
           "turnover": 1316279810,
-          "turnover_ratio": 0.10567843879501786,
+          "turnover_ratio": 0.15335062592541113,
           "main_net_inflow": -180000000.0,
           "shared_sectors": [
             "冰雪产业"
@@ -17119,7 +17119,7 @@
           "board": "首板",
           "pct": 10.1695,
           "turnover": 91631819,
-          "turnover_ratio": 0.03825215603263642,
+          "turnover_ratio": 0.02892866711432352,
           "main_net_inflow": 9882300.0,
           "shared_sectors": [
             "参股银行"
@@ -17132,7 +17132,7 @@
           "board": "首板",
           "pct": 10,
           "turnover": 80987152,
-          "turnover_ratio": 0.012498039377553968,
+          "turnover_ratio": 0.022259875345688695,
           "main_net_inflow": -10195100.0,
           "shared_sectors": [
             "同花顺全A(沪深)"
@@ -17141,7 +17141,7 @@
       ],
       "main_sector": [
         "浙江",
-        "同花顺全A(沪深)",
+        "农机",
         "冰雪产业"
       ]
     },
@@ -17161,7 +17161,7 @@
       "open_times": null,
       "turnover": 82417691,
       "volume": 1353500,
-      "turnover_ratio": 0.046,
+      "turnover_ratio": 0.047522471176927795,
       "main_net_inflow": -509500.0,
       "concepts": [
         "物联网",
@@ -17501,8 +17501,8 @@
           "turnover_ratio": 0.08731828898547704,
           "main_net_inflow": 143000000.0,
           "shared_sectors": [
-            "充电桩",
-            "物联网"
+            "物联网",
+            "充电桩"
           ]
         },
         {
@@ -17512,7 +17512,7 @@
           "board": "首板",
           "pct": 9.9609,
           "turnover": 148559010,
-          "turnover_ratio": 0.010768811013992949,
+          "turnover_ratio": 0.021826615484990264,
           "main_net_inflow": 31682900.0,
           "shared_sectors": [
             "智能家居",
@@ -17578,7 +17578,7 @@
           "board": "首板",
           "pct": 9.9849,
           "turnover": 1941809700,
-          "turnover_ratio": 0.206448416971569,
+          "turnover_ratio": 0.14244611705038607,
           "main_net_inflow": -125000000.0,
           "shared_sectors": [
             "物联网"
@@ -17591,7 +17591,7 @@
           "board": "首板",
           "pct": 9.9448,
           "turnover": 67276484,
-          "turnover_ratio": 0.01239890218959256,
+          "turnover_ratio": 0.02319672211425333,
           "main_net_inflow": -21557300.0,
           "shared_sectors": [
             "充电桩"
@@ -18487,7 +18487,7 @@
           "board": "首板",
           "pct": 9.9879,
           "turnover": 437316450,
-          "turnover_ratio": 0.08367072525834944,
+          "turnover_ratio": 0.07220406035106494,
           "main_net_inflow": -21918900.0,
           "shared_sectors": [
             "浙江",
@@ -18501,7 +18501,7 @@
           "board": "首板",
           "pct": 10.0575,
           "turnover": 143127730,
-          "turnover_ratio": 0.042285197745651815,
+          "turnover_ratio": 0.03429757046055814,
           "main_net_inflow": -476599.99999999994,
           "shared_sectors": [
             "物联网",
@@ -18554,7 +18554,7 @@
           "board": "3连板",
           "pct": 10.0559,
           "turnover": 200588380,
-          "turnover_ratio": 0.11515714563322377,
+          "turnover_ratio": 0.11726637306828158,
           "main_net_inflow": -9490200.0,
           "shared_sectors": [
             "浙江"
@@ -18580,7 +18580,7 @@
           "board": "2连板",
           "pct": 9.9665,
           "turnover": 701409530,
-          "turnover_ratio": 0.038914016606982696,
+          "turnover_ratio": 0.0784854467647157,
           "main_net_inflow": 107000000.0,
           "shared_sectors": [
             "机器人概念"
@@ -18609,7 +18609,7 @@
       "open_times": 1,
       "turnover": 408523350,
       "volume": 186134240,
-      "turnover_ratio": 0.11996190173611701,
+      "turnover_ratio": 0.17851277420320477,
       "main_net_inflow": 50096300.0,
       "concepts": [
         "云计算",
@@ -19475,8 +19475,8 @@
           "main_net_inflow": -953999999.9999999,
           "shared_sectors": [
             "智能家居",
-            "创投",
-            "新能源汽车"
+            "新能源汽车",
+            "创投"
           ]
         },
         {
@@ -19486,12 +19486,12 @@
           "board": "首板",
           "pct": 10.0067,
           "turnover": 875583750,
-          "turnover_ratio": 0.042783790549382195,
+          "turnover_ratio": 0.07450830237501516,
           "main_net_inflow": 109000000.00000001,
           "shared_sectors": [
             "云计算",
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -19505,8 +19505,8 @@
           "main_net_inflow": 69050000.0,
           "shared_sectors": [
             "云计算",
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -19516,12 +19516,12 @@
           "board": "首板",
           "pct": 10,
           "turnover": 713251540,
-          "turnover_ratio": 0.011897897068567274,
+          "turnover_ratio": 0.027376133014515355,
           "main_net_inflow": -6781799.999999999,
           "shared_sectors": [
             "云计算",
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -19531,12 +19531,12 @@
           "board": "首板",
           "pct": 9.9904,
           "turnover": 480725070,
-          "turnover_ratio": 0.2289821407043264,
+          "turnover_ratio": 0.09240848881125137,
           "main_net_inflow": -35790500.0,
           "shared_sectors": [
             "云计算",
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -19546,12 +19546,12 @@
           "board": "首板",
           "pct": 20.0086,
           "turnover": 401182190,
-          "turnover_ratio": 0.05193518926091519,
+          "turnover_ratio": 0.07233121448188189,
           "main_net_inflow": -268000000.00000003,
           "shared_sectors": [
             "云计算",
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -19564,8 +19564,8 @@
           "turnover_ratio": 0.10941268281537657,
           "main_net_inflow": -15442000.0,
           "shared_sectors": [
-            "智慧城市",
-            "云计算"
+            "云计算",
+            "智慧城市"
           ]
         },
         {
@@ -19578,8 +19578,8 @@
           "turnover_ratio": 0.017001001635294492,
           "main_net_inflow": -176000000.0,
           "shared_sectors": [
-            "智慧城市",
-            "新能源汽车"
+            "新能源汽车",
+            "智慧城市"
           ]
         }
       ],
@@ -19605,7 +19605,7 @@
       "open_times": 2,
       "turnover": 214370760,
       "volume": 34154130,
-      "turnover_ratio": 0.028871411569047132,
+      "turnover_ratio": 0.02112395863768991,
       "main_net_inflow": -7747300.0,
       "concepts": [
         "融资融券",
@@ -20072,7 +20072,7 @@
           "board": "2连板",
           "pct": 9.9665,
           "turnover": 701409530,
-          "turnover_ratio": 0.038914016606982696,
+          "turnover_ratio": 0.0784854467647157,
           "main_net_inflow": 107000000.0,
           "shared_sectors": [
             "人民币贬值受益"
@@ -20085,7 +20085,7 @@
           "board": "首板",
           "pct": 10,
           "turnover": 80987152,
-          "turnover_ratio": 0.012498039377553968,
+          "turnover_ratio": 0.022259875345688695,
           "main_net_inflow": -10195100.0,
           "shared_sectors": [
             "人民币贬值受益"
@@ -20094,8 +20094,8 @@
       ],
       "main_sector": [
         "人民币贬值受益",
-        "仿制药一致性评价",
-        "染料"
+        "生物疫苗",
+        "仿制药一致性评价"
       ]
     },
     {
@@ -20114,7 +20114,7 @@
       "open_times": null,
       "turnover": 1029942420,
       "volume": 97076027,
-      "turnover_ratio": 0.1368576951585428,
+      "turnover_ratio": 0.15976393803455777,
       "main_net_inflow": 209000000.0,
       "concepts": [
         "物联网",
@@ -21379,9 +21379,9 @@
           "turnover_ratio": 0.13947723697547593,
           "main_net_inflow": -74995800.0,
           "shared_sectors": [
-            "互联网金融",
             "物联网",
             "网络安全",
+            "互联网金融",
             "移动支付"
           ]
         },
@@ -21392,12 +21392,12 @@
           "board": "首板",
           "pct": 9.9849,
           "turnover": 1941809700,
-          "turnover_ratio": 0.206448416971569,
+          "turnover_ratio": 0.14244611705038607,
           "main_net_inflow": -125000000.0,
           "shared_sectors": [
+            "网络安全",
             "互联网金融",
-            "物联网",
-            "网络安全"
+            "物联网"
           ]
         },
         {
@@ -21421,7 +21421,7 @@
           "board": "首板",
           "pct": 10.0583,
           "turnover": 1099297210,
-          "turnover_ratio": 0.15098609706101151,
+          "turnover_ratio": 0.12814731344761973,
           "main_net_inflow": 168000000.0,
           "shared_sectors": [
             "互联网金融",
@@ -21435,11 +21435,11 @@
           "board": "首板",
           "pct": 10.0067,
           "turnover": 875583750,
-          "turnover_ratio": 0.042783790549382195,
+          "turnover_ratio": 0.07450830237501516,
           "main_net_inflow": 109000000.00000001,
           "shared_sectors": [
-            "物联网",
-            "网络安全"
+            "网络安全",
+            "物联网"
           ]
         },
         {
@@ -21466,8 +21466,8 @@
           "turnover_ratio": 0.017545453090855333,
           "main_net_inflow": 260000000.0,
           "shared_sectors": [
-            "互联网金融",
-            "网络安全"
+            "网络安全",
+            "互联网金融"
           ]
         },
         {
@@ -21507,7 +21507,7 @@
       "open_times": null,
       "turnover": 2116530900,
       "volume": 504412880,
-      "turnover_ratio": 0.04214649832244208,
+      "turnover_ratio": 0.08615377799829332,
       "main_net_inflow": 146000000.0,
       "concepts": [
         "融资融券",
@@ -22967,8 +22967,8 @@
           "turnover_ratio": 0.12120216025376741,
           "main_net_inflow": -953999999.9999999,
           "shared_sectors": [
-            "创投",
-            "新能源汽车"
+            "新能源汽车",
+            "创投"
           ]
         },
         {
@@ -22978,11 +22978,11 @@
           "board": "首板",
           "pct": 9.8039,
           "turnover": 408523350,
-          "turnover_ratio": 0.11996190173611701,
+          "turnover_ratio": 0.17851277420320477,
           "main_net_inflow": 50096300.0,
           "shared_sectors": [
-            "创投",
-            "新能源汽车"
+            "新能源汽车",
+            "创投"
           ]
         },
         {
@@ -22992,7 +22992,7 @@
           "board": "3连板",
           "pct": 10.0592,
           "turnover": 51003019,
-          "turnover_ratio": 0.12632295096821508,
+          "turnover_ratio": 0.014449741708933934,
           "main_net_inflow": -50117400.0,
           "shared_sectors": [
             "创投"
@@ -23044,7 +23044,7 @@
           "board": "首板",
           "pct": 9.9467,
           "turnover": 150042790,
-          "turnover_ratio": 0.00896651447575699,
+          "turnover_ratio": 0.025580388166886556,
           "main_net_inflow": 34255500.0,
           "shared_sectors": [
             "创投"
@@ -23057,7 +23057,7 @@
           "board": "首板",
           "pct": 9.984,
           "turnover": 4497119600,
-          "turnover_ratio": 0.04226500852462073,
+          "turnover_ratio": 0.10404271586125947,
           "main_net_inflow": 581000000.0,
           "shared_sectors": [
             "海工装备"
@@ -24242,8 +24242,8 @@
           "main_net_inflow": -176000000.0,
           "shared_sectors": [
             "安防",
-            "物联网",
-            "新能源汽车"
+            "新能源汽车",
+            "物联网"
           ]
         },
         {
@@ -24267,11 +24267,11 @@
           "board": "首板",
           "pct": 10.0018,
           "turnover": 82417691,
-          "turnover_ratio": 0.046,
+          "turnover_ratio": 0.047522471176927795,
           "main_net_inflow": -509500.0,
           "shared_sectors": [
-            "充电桩",
-            "物联网"
+            "物联网",
+            "充电桩"
           ]
         },
         {
@@ -24281,7 +24281,7 @@
           "board": "首板",
           "pct": 10.0583,
           "turnover": 1099297210,
-          "turnover_ratio": 0.15098609706101151,
+          "turnover_ratio": 0.12814731344761973,
           "main_net_inflow": 168000000.0,
           "shared_sectors": [
             "智能电网",
@@ -24309,7 +24309,7 @@
           "board": "首板",
           "pct": 10.0116,
           "turnover": 1859173000,
-          "turnover_ratio": 0.3159049348777297,
+          "turnover_ratio": 0.20024042594644068,
           "main_net_inflow": -579000000.0,
           "shared_sectors": [
             "智能电网",
@@ -24323,7 +24323,7 @@
           "board": "首板",
           "pct": 10.0503,
           "turnover": 920471690,
-          "turnover_ratio": 0.01648581724657241,
+          "turnover_ratio": 0.01528265225449963,
           "main_net_inflow": -416000000.0,
           "shared_sectors": [
             "安防",
@@ -24366,7 +24366,7 @@
       "open_times": null,
       "turnover": 1099297210,
       "volume": 149528590,
-      "turnover_ratio": 0.15098609706101151,
+      "turnover_ratio": 0.12814731344761973,
       "main_net_inflow": 168000000.0,
       "concepts": [
         "智能电网",
@@ -25213,7 +25213,7 @@
           "board": "首板",
           "pct": 10.0116,
           "turnover": 1859173000,
-          "turnover_ratio": 0.3159049348777297,
+          "turnover_ratio": 0.20024042594644068,
           "main_net_inflow": -579000000.0,
           "shared_sectors": [
             "智能电网",
@@ -25232,9 +25232,9 @@
           "turnover_ratio": 0.10941268281537657,
           "main_net_inflow": -15442000.0,
           "shared_sectors": [
-            "物联网",
+            "云计算",
             "智慧城市",
-            "云计算"
+            "物联网"
           ]
         },
         {
@@ -25259,7 +25259,7 @@
           "board": "首板",
           "pct": 9.9849,
           "turnover": 1941809700,
-          "turnover_ratio": 0.206448416971569,
+          "turnover_ratio": 0.14244611705038607,
           "main_net_inflow": -125000000.0,
           "shared_sectors": [
             "互联网金融",
@@ -25274,12 +25274,12 @@
           "board": "首板",
           "pct": 10.0067,
           "turnover": 875583750,
-          "turnover_ratio": 0.042783790549382195,
+          "turnover_ratio": 0.07450830237501516,
           "main_net_inflow": 109000000.00000001,
           "shared_sectors": [
-            "物联网",
+            "云计算",
             "智慧城市",
-            "云计算"
+            "物联网"
           ]
         },
         {
@@ -25307,9 +25307,9 @@
           "turnover_ratio": 0.057734115072899723,
           "main_net_inflow": 69050000.0,
           "shared_sectors": [
+            "云计算",
             "互联网金融",
-            "智慧城市",
-            "云计算"
+            "智慧城市"
           ]
         },
         {
@@ -25319,12 +25319,12 @@
           "board": "首板",
           "pct": 10.0503,
           "turnover": 920471690,
-          "turnover_ratio": 0.01648581724657241,
+          "turnover_ratio": 0.01528265225449963,
           "main_net_inflow": -416000000.0,
           "shared_sectors": [
-            "物联网",
+            "云计算",
             "智慧城市",
-            "云计算"
+            "物联网"
           ]
         }
       ],
@@ -25867,11 +25867,11 @@
           "board": "首板",
           "pct": 9.984,
           "turnover": 4497119600,
-          "turnover_ratio": 0.04226500852462073,
+          "turnover_ratio": 0.10404271586125947,
           "main_net_inflow": 581000000.0,
           "shared_sectors": [
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -25881,11 +25881,11 @@
           "board": "首板",
           "pct": 9.9849,
           "turnover": 1941809700,
-          "turnover_ratio": 0.206448416971569,
+          "turnover_ratio": 0.14244611705038607,
           "main_net_inflow": -125000000.0,
           "shared_sectors": [
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -25895,11 +25895,11 @@
           "board": "首板",
           "pct": 9.8039,
           "turnover": 408523350,
-          "turnover_ratio": 0.11996190173611701,
+          "turnover_ratio": 0.17851277420320477,
           "main_net_inflow": 50096300.0,
           "shared_sectors": [
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -25909,11 +25909,11 @@
           "board": "首板",
           "pct": 10.0067,
           "turnover": 875583750,
-          "turnover_ratio": 0.042783790549382195,
+          "turnover_ratio": 0.07450830237501516,
           "main_net_inflow": 109000000.00000001,
           "shared_sectors": [
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -25926,8 +25926,8 @@
           "turnover_ratio": 0.05925706342995979,
           "main_net_inflow": -42702400.0,
           "shared_sectors": [
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -25940,8 +25940,8 @@
           "turnover_ratio": 0.13947723697547593,
           "main_net_inflow": -74995800.0,
           "shared_sectors": [
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -25954,8 +25954,8 @@
           "turnover_ratio": 0.057734115072899723,
           "main_net_inflow": 69050000.0,
           "shared_sectors": [
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -25965,11 +25965,11 @@
           "board": "首板",
           "pct": 10,
           "turnover": 713251540,
-          "turnover_ratio": 0.011897897068567274,
+          "turnover_ratio": 0.027376133014515355,
           "main_net_inflow": -6781799.999999999,
           "shared_sectors": [
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         }
       ],
@@ -25995,7 +25995,7 @@
       "open_times": 1,
       "turnover": 914113160,
       "volume": 41960487,
-      "turnover_ratio": 0.02593104158061258,
+      "turnover_ratio": 0.05463446218466791,
       "main_net_inflow": 133000000.0,
       "concepts": [
         "融资融券",
@@ -26922,11 +26922,11 @@
           "board": "首板",
           "pct": 9.9727,
           "turnover": 242492780,
-          "turnover_ratio": 0.03060425730949396,
+          "turnover_ratio": 0.05098001166463016,
           "main_net_inflow": 8280400.0,
           "shared_sectors": [
-            "智能医疗",
-            "医疗器械概念"
+            "医疗器械概念",
+            "智能医疗"
           ]
         },
         {
@@ -26936,11 +26936,11 @@
           "board": "首板",
           "pct": 10.0204,
           "turnover": 96826724,
-          "turnover_ratio": 0.006022058823529412,
+          "turnover_ratio": 0.03367205882352941,
           "main_net_inflow": -14812300.0,
           "shared_sectors": [
-            "智能医疗",
-            "医疗器械概念"
+            "医疗器械概念",
+            "智能医疗"
           ]
         },
         {
@@ -26963,7 +26963,7 @@
           "board": "2连板",
           "pct": 10.0592,
           "turnover": 78377268,
-          "turnover_ratio": 0.03605493154818622,
+          "turnover_ratio": 0.01583232005190912,
           "main_net_inflow": -65589000.0,
           "shared_sectors": [
             "养老概念"
@@ -27002,7 +27002,7 @@
           "board": "首板",
           "pct": 10.023,
           "turnover": 142582930,
-          "turnover_ratio": 0.03104369350317609,
+          "turnover_ratio": 0.037626952841583905,
           "main_net_inflow": -8235100.0,
           "shared_sectors": [
             "智能医疗"
@@ -27044,7 +27044,7 @@
       "open_times": null,
       "turnover": 38837737,
       "volume": 39383922,
-      "turnover_ratio": 0.0218,
+      "turnover_ratio": 0.02185076447021044,
       "main_net_inflow": 16488300.0,
       "concepts": [
         "新疆振兴",
@@ -27561,7 +27561,7 @@
           "board": "2连板",
           "pct": 10.0592,
           "turnover": 78377268,
-          "turnover_ratio": 0.03605493154818622,
+          "turnover_ratio": 0.01583232005190912,
           "main_net_inflow": -65589000.0,
           "shared_sectors": [
             "旅游概念"
@@ -27574,7 +27574,7 @@
           "board": "2连板",
           "pct": 10.0267,
           "turnover": 1316279810,
-          "turnover_ratio": 0.10567843879501786,
+          "turnover_ratio": 0.15335062592541113,
           "main_net_inflow": -180000000.0,
           "shared_sectors": [
             "旅游概念"
@@ -27600,7 +27600,7 @@
           "board": "首板",
           "pct": 10,
           "turnover": 306437100,
-          "turnover_ratio": 0.017936649705535865,
+          "turnover_ratio": 0.04689587641263889,
           "main_net_inflow": -187000000.0,
           "shared_sectors": [
             "旅游概念"
@@ -27613,7 +27613,7 @@
           "board": "首板",
           "pct": 9.9891,
           "turnover": 162881500,
-          "turnover_ratio": 0.004113067624743774,
+          "turnover_ratio": 0.041365387898391816,
           "main_net_inflow": -46052400.0,
           "shared_sectors": [
             "旅游概念"
@@ -27626,7 +27626,7 @@
           "board": "首板",
           "pct": 10.0093,
           "turnover": 425476120,
-          "turnover_ratio": 0.25157561985401783,
+          "turnover_ratio": 0.07656839236488097,
           "main_net_inflow": -155000000.0,
           "shared_sectors": [
             "水利"
@@ -27639,7 +27639,7 @@
           "board": "首板",
           "pct": 10,
           "turnover": 674836110,
-          "turnover_ratio": 0.21115583038869257,
+          "turnover_ratio": 0.14752279151943462,
           "main_net_inflow": -177000000.0,
           "shared_sectors": [
             "新疆振兴"
@@ -27652,7 +27652,7 @@
           "board": "首板",
           "pct": 9.9904,
           "turnover": 480725070,
-          "turnover_ratio": 0.2289821407043264,
+          "turnover_ratio": 0.09240848881125137,
           "main_net_inflow": -35790500.0,
           "shared_sectors": [
             "新疆振兴"
@@ -27661,8 +27661,8 @@
       ],
       "main_sector": [
         "旅游概念",
-        "水利",
-        "新疆振兴"
+        "新疆振兴",
+        "水利"
       ]
     },
     {
@@ -29051,8 +29051,8 @@
           "turnover_ratio": 0.12120216025376741,
           "main_net_inflow": -953999999.9999999,
           "shared_sectors": [
-            "创投",
-            "智能穿戴"
+            "智能穿戴",
+            "创投"
           ]
         },
         {
@@ -29065,8 +29065,8 @@
           "turnover_ratio": 0.104290844725587,
           "main_net_inflow": 141000000.0,
           "shared_sectors": [
-            "创投",
-            "智能医疗"
+            "智能医疗",
+            "创投"
           ]
         },
         {
@@ -29076,11 +29076,11 @@
           "board": "首板",
           "pct": 9.9727,
           "turnover": 242492780,
-          "turnover_ratio": 0.03060425730949396,
+          "turnover_ratio": 0.05098001166463016,
           "main_net_inflow": 8280400.0,
           "shared_sectors": [
-            "创投",
-            "智能医疗"
+            "智能医疗",
+            "创投"
           ]
         },
         {
@@ -29090,7 +29090,7 @@
           "board": "3连板",
           "pct": 10.0592,
           "turnover": 51003019,
-          "turnover_ratio": 0.12632295096821508,
+          "turnover_ratio": 0.014449741708933934,
           "main_net_inflow": -50117400.0,
           "shared_sectors": [
             "创投"
@@ -29116,7 +29116,7 @@
           "board": "首板",
           "pct": 9.9467,
           "turnover": 150042790,
-          "turnover_ratio": 0.00896651447575699,
+          "turnover_ratio": 0.025580388166886556,
           "main_net_inflow": 34255500.0,
           "shared_sectors": [
             "创投"
@@ -29129,7 +29129,7 @@
           "board": "首板",
           "pct": 9.8039,
           "turnover": 408523350,
-          "turnover_ratio": 0.11996190173611701,
+          "turnover_ratio": 0.17851277420320477,
           "main_net_inflow": 50096300.0,
           "shared_sectors": [
             "创投"
@@ -29142,7 +29142,7 @@
           "board": "首板",
           "pct": 10.1266,
           "turnover": 2116530900,
-          "turnover_ratio": 0.04214649832244208,
+          "turnover_ratio": 0.08615377799829332,
           "main_net_inflow": 146000000.0,
           "shared_sectors": [
             "创投"
@@ -29171,7 +29171,7 @@
       "open_times": null,
       "turnover": 875583750,
       "volume": 54283667,
-      "turnover_ratio": 0.042783790549382195,
+      "turnover_ratio": 0.07450830237501516,
       "main_net_inflow": 109000000.00000001,
       "concepts": [
         "物联网",
@@ -29843,13 +29843,13 @@
           "board": "首板",
           "pct": 20.0086,
           "turnover": 401182190,
-          "turnover_ratio": 0.05193518926091519,
+          "turnover_ratio": 0.07233121448188189,
           "main_net_inflow": -268000000.00000003,
           "shared_sectors": [
-            "物联网",
             "云计算",
+            "网络安全",
             "智慧城市",
-            "网络安全"
+            "物联网"
           ]
         },
         {
@@ -29862,9 +29862,9 @@
           "turnover_ratio": 0.10941268281537657,
           "main_net_inflow": -15442000.0,
           "shared_sectors": [
-            "物联网",
+            "云计算",
             "智慧城市",
-            "云计算"
+            "物联网"
           ]
         },
         {
@@ -29874,12 +29874,12 @@
           "board": "首板",
           "pct": 9.9849,
           "turnover": 1941809700,
-          "turnover_ratio": 0.206448416971569,
+          "turnover_ratio": 0.14244611705038607,
           "main_net_inflow": -125000000.0,
           "shared_sectors": [
-            "物联网",
+            "网络安全",
             "智慧城市",
-            "网络安全"
+            "物联网"
           ]
         },
         {
@@ -29889,12 +29889,12 @@
           "board": "首板",
           "pct": 9.8039,
           "turnover": 408523350,
-          "turnover_ratio": 0.11996190173611701,
+          "turnover_ratio": 0.17851277420320477,
           "main_net_inflow": 50096300.0,
           "shared_sectors": [
             "云计算",
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -29904,12 +29904,12 @@
           "board": "首板",
           "pct": 10.0583,
           "turnover": 1099297210,
-          "turnover_ratio": 0.15098609706101151,
+          "turnover_ratio": 0.12814731344761973,
           "main_net_inflow": 168000000.0,
           "shared_sectors": [
-            "物联网",
+            "云计算",
             "智慧城市",
-            "云计算"
+            "物联网"
           ]
         },
         {
@@ -29922,9 +29922,9 @@
           "turnover_ratio": 0.13947723697547593,
           "main_net_inflow": -74995800.0,
           "shared_sectors": [
-            "物联网",
+            "网络安全",
             "智慧城市",
-            "网络安全"
+            "物联网"
           ]
         },
         {
@@ -29938,8 +29938,8 @@
           "main_net_inflow": 69050000.0,
           "shared_sectors": [
             "云计算",
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -29949,12 +29949,12 @@
           "board": "首板",
           "pct": 10,
           "turnover": 713251540,
-          "turnover_ratio": 0.011897897068567274,
+          "turnover_ratio": 0.027376133014515355,
           "main_net_inflow": -6781799.999999999,
           "shared_sectors": [
             "云计算",
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         }
       ],
@@ -29980,7 +29980,7 @@
       "open_times": null,
       "turnover": 116273782,
       "volume": 119870650,
-      "turnover_ratio": 0.05476092227027338,
+      "turnover_ratio": 0.032023064487262394,
       "main_net_inflow": -58656400.0,
       "concepts": [
         "建筑节能",
@@ -30755,7 +30755,7 @@
           "board": "首板",
           "pct": 9.9467,
           "turnover": 150042790,
-          "turnover_ratio": 0.00896651447575699,
+          "turnover_ratio": 0.025580388166886556,
           "main_net_inflow": 34255500.0,
           "shared_sectors": [
             "深圳国企改革"
@@ -30768,7 +30768,7 @@
           "board": "首板",
           "pct": 10.0018,
           "turnover": 82417691,
-          "turnover_ratio": 0.046,
+          "turnover_ratio": 0.047522471176927795,
           "main_net_inflow": -509500.0,
           "shared_sectors": [
             "智能家居"
@@ -30781,7 +30781,7 @@
           "board": "首板",
           "pct": 9.8039,
           "turnover": 408523350,
-          "turnover_ratio": 0.11996190173611701,
+          "turnover_ratio": 0.17851277420320477,
           "main_net_inflow": 50096300.0,
           "shared_sectors": [
             "智能家居"
@@ -30794,7 +30794,7 @@
           "board": "首板",
           "pct": 9.9609,
           "turnover": 148559010,
-          "turnover_ratio": 0.010768811013992949,
+          "turnover_ratio": 0.021826615484990264,
           "main_net_inflow": 31682900.0,
           "shared_sectors": [
             "智能家居"
@@ -30823,7 +30823,7 @@
       "open_times": 1,
       "turnover": 1005092500,
       "volume": 73386786,
-      "turnover_ratio": 0.04855997897627197,
+      "turnover_ratio": 0.06237886312796009,
       "main_net_inflow": -277000000.0,
       "concepts": [
         "融资融券",
@@ -31575,7 +31575,7 @@
           "board": "首板",
           "pct": 9.9849,
           "turnover": 1941809700,
-          "turnover_ratio": 0.206448416971569,
+          "turnover_ratio": 0.14244611705038607,
           "main_net_inflow": -125000000.0,
           "shared_sectors": [
             "网络安全",
@@ -31589,7 +31589,7 @@
           "board": "首板",
           "pct": 20.0269,
           "turnover": 376986510,
-          "turnover_ratio": 0.02918950526236844,
+          "turnover_ratio": 0.05481155721106972,
           "main_net_inflow": -83136400.0,
           "shared_sectors": [
             "网络安全",
@@ -31616,7 +31616,7 @@
           "board": "首板",
           "pct": 9.984,
           "turnover": 4497119600,
-          "turnover_ratio": 0.04226500852462073,
+          "turnover_ratio": 0.10404271586125947,
           "main_net_inflow": 581000000.0,
           "shared_sectors": [
             "网络安全"
@@ -31629,7 +31629,7 @@
           "board": "首板",
           "pct": 9.8039,
           "turnover": 408523350,
-          "turnover_ratio": 0.11996190173611701,
+          "turnover_ratio": 0.17851277420320477,
           "main_net_inflow": 50096300.0,
           "shared_sectors": [
             "网络安全"
@@ -31642,7 +31642,7 @@
           "board": "首板",
           "pct": 10.0301,
           "turnover": 1029942420,
-          "turnover_ratio": 0.1368576951585428,
+          "turnover_ratio": 0.15976393803455777,
           "main_net_inflow": 209000000.0,
           "shared_sectors": [
             "网络安全"
@@ -31668,7 +31668,7 @@
           "board": "首板",
           "pct": 10.0067,
           "turnover": 875583750,
-          "turnover_ratio": 0.042783790549382195,
+          "turnover_ratio": 0.07450830237501516,
           "main_net_inflow": 109000000.00000001,
           "shared_sectors": [
             "网络安全"
@@ -31678,7 +31678,7 @@
       "main_sector": [
         "网络安全",
         "5G",
-        "长三角一体化"
+        "独角兽概念"
       ]
     },
     {
@@ -32829,7 +32829,7 @@
           "board": "3连板",
           "pct": 10.0559,
           "turnover": 200588380,
-          "turnover_ratio": 0.11515714563322377,
+          "turnover_ratio": 0.11726637306828158,
           "main_net_inflow": -9490200.0,
           "shared_sectors": [
             "光伏概念"
@@ -32868,7 +32868,7 @@
           "board": "首板",
           "pct": 9.9467,
           "turnover": 150042790,
-          "turnover_ratio": 0.00896651447575699,
+          "turnover_ratio": 0.025580388166886556,
           "main_net_inflow": 34255500.0,
           "shared_sectors": [
             "光伏概念"
@@ -32881,7 +32881,7 @@
           "board": "首板",
           "pct": 9.9448,
           "turnover": 67276484,
-          "turnover_ratio": 0.01239890218959256,
+          "turnover_ratio": 0.02319672211425333,
           "main_net_inflow": -21557300.0,
           "shared_sectors": [
             "雄安新区"
@@ -32920,7 +32920,7 @@
           "board": "首板",
           "pct": 9.9678,
           "turnover": 427690500,
-          "turnover_ratio": 0.011328663996049947,
+          "turnover_ratio": 0.04524559803685728,
           "main_net_inflow": 114999999.99999999,
           "shared_sectors": [
             "区块链"
@@ -32929,8 +32929,8 @@
       ],
       "main_sector": [
         "光伏概念",
-        "雄安新区",
-        "区块链"
+        "区块链",
+        "雄安新区"
       ]
     },
     {
@@ -34106,11 +34106,11 @@
           "board": "首板",
           "pct": 9.9678,
           "turnover": 427690500,
-          "turnover_ratio": 0.011328663996049947,
+          "turnover_ratio": 0.04524559803685728,
           "main_net_inflow": 114999999.99999999,
           "shared_sectors": [
-            "智慧城市",
-            "区块链"
+            "区块链",
+            "智慧城市"
           ]
         },
         {
@@ -34120,7 +34120,7 @@
           "board": "首板",
           "pct": 10,
           "turnover": 713251540,
-          "turnover_ratio": 0.011897897068567274,
+          "turnover_ratio": 0.027376133014515355,
           "main_net_inflow": -6781799.999999999,
           "shared_sectors": [
             "智慧城市",
@@ -34134,7 +34134,7 @@
           "board": "首板",
           "pct": 10.0575,
           "turnover": 143127730,
-          "turnover_ratio": 0.042285197745651815,
+          "turnover_ratio": 0.03429757046055814,
           "main_net_inflow": -476599.99999999994,
           "shared_sectors": [
             "智慧城市",
@@ -34187,7 +34187,7 @@
           "board": "2连板",
           "pct": 10.0592,
           "turnover": 78377268,
-          "turnover_ratio": 0.03605493154818622,
+          "turnover_ratio": 0.01583232005190912,
           "main_net_inflow": -65589000.0,
           "shared_sectors": [
             "养老概念"
@@ -34229,7 +34229,7 @@
       "open_times": 11,
       "turnover": 129103600,
       "volume": 8704400,
-      "turnover_ratio": 0.03202225766835496,
+      "turnover_ratio": 0.07025091101858229,
       "main_net_inflow": 25953300.0,
       "concepts": [
         "粤港澳大湾区",
@@ -34867,7 +34867,7 @@
           "board": "首板",
           "pct": 9.98,
           "turnover": 1002289840,
-          "turnover_ratio": 0.13552098053752168,
+          "turnover_ratio": 0.17113186402131816,
           "main_net_inflow": 14980900.0,
           "shared_sectors": [
             "国企改革"
@@ -34880,7 +34880,7 @@
           "board": "首板",
           "pct": 10.3704,
           "turnover": 72521931,
-          "turnover_ratio": 0.0454,
+          "turnover_ratio": 0.04574172634510711,
           "main_net_inflow": 15997600.0,
           "shared_sectors": [
             "ST板块"
@@ -34906,7 +34906,7 @@
           "board": "首板",
           "pct": 9.9937,
           "turnover": 508947200,
-          "turnover_ratio": 0.053156938433553826,
+          "turnover_ratio": 0.06811543341485571,
           "main_net_inflow": -57471100.0,
           "shared_sectors": [
             "国企改革"
@@ -34916,7 +34916,7 @@
       "main_sector": [
         "ST板块",
         "国企改革",
-        "新型城镇化"
+        "深圳"
       ]
     },
     {
@@ -34935,7 +34935,7 @@
       "open_times": 1,
       "turnover": 135854410,
       "volume": 11284784,
-      "turnover_ratio": 0.03254718337059121,
+      "turnover_ratio": 0.04783080052423052,
       "main_net_inflow": -49404900.0,
       "concepts": [
         "文化传媒概念",
@@ -35332,11 +35332,11 @@
           "board": "首板",
           "pct": 10.3704,
           "turnover": 72521931,
-          "turnover_ratio": 0.0454,
+          "turnover_ratio": 0.04574172634510711,
           "main_net_inflow": 15997600.0,
           "shared_sectors": [
-            "体育产业",
-            "阿里巴巴概念"
+            "阿里巴巴概念",
+            "体育产业"
           ]
         },
         {
@@ -35360,7 +35360,7 @@
           "board": "2连板",
           "pct": 10.0592,
           "turnover": 78377268,
-          "turnover_ratio": 0.03605493154818622,
+          "turnover_ratio": 0.01583232005190912,
           "main_net_inflow": -65589000.0,
           "shared_sectors": [
             "体育产业"
@@ -35373,7 +35373,7 @@
           "board": "2连板",
           "pct": 10.0267,
           "turnover": 1316279810,
-          "turnover_ratio": 0.10567843879501786,
+          "turnover_ratio": 0.15335062592541113,
           "main_net_inflow": -180000000.0,
           "shared_sectors": [
             "体育产业"
@@ -35386,7 +35386,7 @@
           "board": "首板",
           "pct": 10.1266,
           "turnover": 2116530900,
-          "turnover_ratio": 0.04214649832244208,
+          "turnover_ratio": 0.08615377799829332,
           "main_net_inflow": 146000000.0,
           "shared_sectors": [
             "文化传媒概念"
@@ -36059,8 +36059,8 @@
           "turnover_ratio": 0.12120216025376741,
           "main_net_inflow": -953999999.9999999,
           "shared_sectors": [
-            "新能源汽车",
-            "苹果概念"
+            "苹果概念",
+            "新能源汽车"
           ]
         },
         {
@@ -36073,8 +36073,8 @@
           "turnover_ratio": 0.0576375613268633,
           "main_net_inflow": -8164700.0,
           "shared_sectors": [
-            "军工",
-            "新能源汽车"
+            "新能源汽车",
+            "军工"
           ]
         },
         {
@@ -36098,11 +36098,11 @@
           "board": "2连板",
           "pct": 9.9665,
           "turnover": 701409530,
-          "turnover_ratio": 0.038914016606982696,
+          "turnover_ratio": 0.0784854467647157,
           "main_net_inflow": 107000000.0,
           "shared_sectors": [
-            "芯片概念",
-            "机器人概念"
+            "机器人概念",
+            "芯片概念"
           ]
         },
         {
@@ -36140,7 +36140,7 @@
           "board": "首板",
           "pct": 10.0015,
           "turnover": 1545684800,
-          "turnover_ratio": 0.054595757194654294,
+          "turnover_ratio": 0.04676137016530019,
           "main_net_inflow": -49014000.0,
           "shared_sectors": [
             "新能源汽车",
@@ -36154,7 +36154,7 @@
           "board": "首板",
           "pct": 10,
           "turnover": 88334198,
-          "turnover_ratio": 0.0096980014803849,
+          "turnover_ratio": 0.03084363434492968,
           "main_net_inflow": 8700700.0,
           "shared_sectors": [
             "新能源汽车",
@@ -36184,7 +36184,7 @@
       "open_times": null,
       "turnover": 142582930,
       "volume": 6103951,
-      "turnover_ratio": 0.03104369350317609,
+      "turnover_ratio": 0.037626952841583905,
       "main_net_inflow": -8235100.0,
       "concepts": [
         "融资融券",
@@ -36655,7 +36655,7 @@
           "board": "首板",
           "pct": 9.8039,
           "turnover": 408523350,
-          "turnover_ratio": 0.11996190173611701,
+          "turnover_ratio": 0.17851277420320477,
           "main_net_inflow": 50096300.0,
           "shared_sectors": [
             "云计算",
@@ -36669,7 +36669,7 @@
           "board": "首板",
           "pct": 10.0067,
           "turnover": 875583750,
-          "turnover_ratio": 0.042783790549382195,
+          "turnover_ratio": 0.07450830237501516,
           "main_net_inflow": 109000000.00000001,
           "shared_sectors": [
             "云计算",
@@ -36697,7 +36697,7 @@
           "board": "首板",
           "pct": 10,
           "turnover": 713251540,
-          "turnover_ratio": 0.011897897068567274,
+          "turnover_ratio": 0.027376133014515355,
           "main_net_inflow": -6781799.999999999,
           "shared_sectors": [
             "云计算",
@@ -36711,7 +36711,7 @@
           "board": "首板",
           "pct": 10.0116,
           "turnover": 1859173000,
-          "turnover_ratio": 0.3159049348777297,
+          "turnover_ratio": 0.20024042594644068,
           "main_net_inflow": -579000000.0,
           "shared_sectors": [
             "云计算",
@@ -36725,7 +36725,7 @@
           "board": "首板",
           "pct": 9.9609,
           "turnover": 148559010,
-          "turnover_ratio": 0.010768811013992949,
+          "turnover_ratio": 0.021826615484990264,
           "main_net_inflow": 31682900.0,
           "shared_sectors": [
             "云计算",
@@ -37577,7 +37577,7 @@
           "board": "首板",
           "pct": 10.0301,
           "turnover": 1029942420,
-          "turnover_ratio": 0.1368576951585428,
+          "turnover_ratio": 0.15976393803455777,
           "main_net_inflow": 209000000.0,
           "shared_sectors": [
             "互联网金融",
@@ -37608,8 +37608,8 @@
           "turnover_ratio": 0.022061102389383292,
           "main_net_inflow": 99631299.99999999,
           "shared_sectors": [
-            "人工智能",
-            "移动支付"
+            "移动支付",
+            "人工智能"
           ]
         },
         {
@@ -37619,7 +37619,7 @@
           "board": "首板",
           "pct": 9.9678,
           "turnover": 427690500,
-          "turnover_ratio": 0.011328663996049947,
+          "turnover_ratio": 0.04524559803685728,
           "main_net_inflow": 114999999.99999999,
           "shared_sectors": [
             "互联网金融",
@@ -37633,7 +37633,7 @@
           "board": "首板",
           "pct": 9.9704,
           "turnover": 185174300,
-          "turnover_ratio": 0.08221335224611934,
+          "turnover_ratio": 0.03724688928137095,
           "main_net_inflow": -742600.0,
           "shared_sectors": [
             "互联网金融",
@@ -37647,7 +37647,7 @@
           "board": "首板",
           "pct": 9.9809,
           "turnover": 108773388,
-          "turnover_ratio": 0.01941476340252139,
+          "turnover_ratio": 0.02958723657438321,
           "main_net_inflow": -22145700.0,
           "shared_sectors": [
             "互联网金融",
@@ -37674,7 +37674,7 @@
           "board": "2连板",
           "pct": 10.0592,
           "turnover": 78377268,
-          "turnover_ratio": 0.03605493154818622,
+          "turnover_ratio": 0.01583232005190912,
           "main_net_inflow": -65589000.0,
           "shared_sectors": [
             "互联网金融"
@@ -38259,8 +38259,8 @@
           "main_net_inflow": -74995800.0,
           "shared_sectors": [
             "安防",
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -38273,8 +38273,8 @@
           "turnover_ratio": 0.057734115072899723,
           "main_net_inflow": 69050000.0,
           "shared_sectors": [
-            "智慧城市",
             "网络安全",
+            "智慧城市",
             "智能医疗"
           ]
         },
@@ -38299,11 +38299,11 @@
           "board": "首板",
           "pct": 9.984,
           "turnover": 4497119600,
-          "turnover_ratio": 0.04226500852462073,
+          "turnover_ratio": 0.10404271586125947,
           "main_net_inflow": 581000000.0,
           "shared_sectors": [
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -38313,11 +38313,11 @@
           "board": "首板",
           "pct": 9.9849,
           "turnover": 1941809700,
-          "turnover_ratio": 0.206448416971569,
+          "turnover_ratio": 0.14244611705038607,
           "main_net_inflow": -125000000.0,
           "shared_sectors": [
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -38327,11 +38327,11 @@
           "board": "首板",
           "pct": 9.8039,
           "turnover": 408523350,
-          "turnover_ratio": 0.11996190173611701,
+          "turnover_ratio": 0.17851277420320477,
           "main_net_inflow": 50096300.0,
           "shared_sectors": [
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -38344,8 +38344,8 @@
           "turnover_ratio": 0.007852107749913415,
           "main_net_inflow": -5699000.0,
           "shared_sectors": [
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         }
       ],
@@ -38789,13 +38789,13 @@
           "board": "首板",
           "pct": 9.9849,
           "turnover": 1941809700,
-          "turnover_ratio": 0.206448416971569,
+          "turnover_ratio": 0.14244611705038607,
           "main_net_inflow": -125000000.0,
           "shared_sectors": [
+            "网络安全",
             "互联网金融",
-            "物联网",
             "智慧城市",
-            "网络安全"
+            "物联网"
           ]
         },
         {
@@ -38805,12 +38805,12 @@
           "board": "首板",
           "pct": 10.0301,
           "turnover": 1029942420,
-          "turnover_ratio": 0.1368576951585428,
+          "turnover_ratio": 0.15976393803455777,
           "main_net_inflow": 209000000.0,
           "shared_sectors": [
-            "互联网金融",
             "物联网",
             "网络安全",
+            "互联网金融",
             "移动支付"
           ]
         },
@@ -38836,7 +38836,7 @@
           "board": "首板",
           "pct": 10.0583,
           "turnover": 1099297210,
-          "turnover_ratio": 0.15098609706101151,
+          "turnover_ratio": 0.12814731344761973,
           "main_net_inflow": 168000000.0,
           "shared_sectors": [
             "互联网金融",
@@ -38851,12 +38851,12 @@
           "board": "首板",
           "pct": 10.0067,
           "turnover": 875583750,
-          "turnover_ratio": 0.042783790549382195,
+          "turnover_ratio": 0.07450830237501516,
           "main_net_inflow": 109000000.00000001,
           "shared_sectors": [
-            "物联网",
+            "网络安全",
             "智慧城市",
-            "网络安全"
+            "物联网"
           ]
         },
         {
@@ -38870,8 +38870,8 @@
           "main_net_inflow": -42702400.0,
           "shared_sectors": [
             "安防",
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -38884,9 +38884,9 @@
           "turnover_ratio": 0.057734115072899723,
           "main_net_inflow": 69050000.0,
           "shared_sectors": [
+            "网络安全",
             "互联网金融",
-            "智慧城市",
-            "网络安全"
+            "智慧城市"
           ]
         }
       ],
@@ -40194,7 +40194,7 @@
           "board": "首板",
           "pct": 10.3704,
           "turnover": 72521931,
-          "turnover_ratio": 0.0454,
+          "turnover_ratio": 0.04574172634510711,
           "main_net_inflow": 15997600.0,
           "shared_sectors": [
             "阿里巴巴概念",
@@ -40208,7 +40208,7 @@
           "board": "首板",
           "pct": 10.0448,
           "turnover": 135854410,
-          "turnover_ratio": 0.03254718337059121,
+          "turnover_ratio": 0.04783080052423052,
           "main_net_inflow": -49404900.0,
           "shared_sectors": [
             "阿里巴巴概念",
@@ -40222,7 +40222,7 @@
           "board": "首板",
           "pct": 10.0135,
           "turnover": 233395040,
-          "turnover_ratio": 0.07598297966401414,
+          "turnover_ratio": 0.054017094017094015,
           "main_net_inflow": -1473700.0,
           "shared_sectors": [
             "特色小镇",
@@ -40236,11 +40236,11 @@
           "board": "首板",
           "pct": 9.9809,
           "turnover": 108773388,
-          "turnover_ratio": 0.01941476340252139,
+          "turnover_ratio": 0.02958723657438321,
           "main_net_inflow": -22145700.0,
           "shared_sectors": [
-            "腾讯概念",
-            "阿里巴巴概念"
+            "阿里巴巴概念",
+            "腾讯概念"
           ]
         },
         {
@@ -40250,7 +40250,7 @@
           "board": "2连板",
           "pct": 10.0592,
           "turnover": 78377268,
-          "turnover_ratio": 0.03605493154818622,
+          "turnover_ratio": 0.01583232005190912,
           "main_net_inflow": -65589000.0,
           "shared_sectors": [
             "旅游概念"
@@ -40263,7 +40263,7 @@
           "board": "2连板",
           "pct": 10.0267,
           "turnover": 1316279810,
-          "turnover_ratio": 0.10567843879501786,
+          "turnover_ratio": 0.15335062592541113,
           "main_net_inflow": -180000000.0,
           "shared_sectors": [
             "旅游概念"
@@ -41320,11 +41320,11 @@
           "board": "首板",
           "pct": 9.9809,
           "turnover": 108773388,
-          "turnover_ratio": 0.01941476340252139,
+          "turnover_ratio": 0.02958723657438321,
           "main_net_inflow": -22145700.0,
           "shared_sectors": [
-            "互联网金融",
             "阿里巴巴概念",
+            "互联网金融",
             "机器人概念"
           ]
         },
@@ -41335,11 +41335,11 @@
           "board": "首板",
           "pct": 9.9849,
           "turnover": 1941809700,
-          "turnover_ratio": 0.206448416971569,
+          "turnover_ratio": 0.14244611705038607,
           "main_net_inflow": -125000000.0,
           "shared_sectors": [
-            "互联网金融",
-            "网络安全"
+            "网络安全",
+            "互联网金融"
           ]
         },
         {
@@ -41349,11 +41349,11 @@
           "board": "首板",
           "pct": 10.0301,
           "turnover": 1029942420,
-          "turnover_ratio": 0.1368576951585428,
+          "turnover_ratio": 0.15976393803455777,
           "main_net_inflow": 209000000.0,
           "shared_sectors": [
-            "互联网金融",
-            "网络安全"
+            "网络安全",
+            "互联网金融"
           ]
         },
         {
@@ -41366,8 +41366,8 @@
           "turnover_ratio": 0.13947723697547593,
           "main_net_inflow": -74995800.0,
           "shared_sectors": [
-            "互联网金融",
-            "网络安全"
+            "网络安全",
+            "互联网金融"
           ]
         },
         {
@@ -41380,8 +41380,8 @@
           "turnover_ratio": 0.07553198615380875,
           "main_net_inflow": -82122500.0,
           "shared_sectors": [
-            "互联网金融",
-            "阿里巴巴概念"
+            "阿里巴巴概念",
+            "互联网金融"
           ]
         },
         {
@@ -41394,8 +41394,8 @@
           "turnover_ratio": 0.057734115072899723,
           "main_net_inflow": 69050000.0,
           "shared_sectors": [
-            "互联网金融",
-            "网络安全"
+            "网络安全",
+            "互联网金融"
           ]
         },
         {
@@ -41405,7 +41405,7 @@
           "board": "首板",
           "pct": 10,
           "turnover": 713251540,
-          "turnover_ratio": 0.011897897068567274,
+          "turnover_ratio": 0.027376133014515355,
           "main_net_inflow": -6781799.999999999,
           "shared_sectors": [
             "网络安全",
@@ -41419,11 +41419,11 @@
           "board": "首板",
           "pct": 9.9704,
           "turnover": 185174300,
-          "turnover_ratio": 0.08221335224611934,
+          "turnover_ratio": 0.03724688928137095,
           "main_net_inflow": -742600.0,
           "shared_sectors": [
-            "互联网金融",
-            "阿里巴巴概念"
+            "阿里巴巴概念",
+            "互联网金融"
           ]
         }
       ],
@@ -42085,7 +42085,7 @@
           "board": "首板",
           "pct": 10.0093,
           "turnover": 425476120,
-          "turnover_ratio": 0.25157561985401783,
+          "turnover_ratio": 0.07656839236488097,
           "main_net_inflow": -155000000.0,
           "shared_sectors": [
             "光伏概念",
@@ -42099,7 +42099,7 @@
           "board": "首板",
           "pct": 10,
           "turnover": 88334198,
-          "turnover_ratio": 0.0096980014803849,
+          "turnover_ratio": 0.03084363434492968,
           "main_net_inflow": 8700700.0,
           "shared_sectors": [
             "锂电池概念",
@@ -42113,7 +42113,7 @@
           "board": "首板",
           "pct": 10.0049,
           "turnover": 295033100,
-          "turnover_ratio": 0.022188246464131253,
+          "turnover_ratio": 0.02902431315298868,
           "main_net_inflow": -46794300.0,
           "shared_sectors": [
             "光伏概念",
@@ -42127,7 +42127,7 @@
           "board": "首板",
           "pct": 9.9809,
           "turnover": 108773388,
-          "turnover_ratio": 0.01941476340252139,
+          "turnover_ratio": 0.02958723657438321,
           "main_net_inflow": -22145700.0,
           "shared_sectors": [
             "人工智能",
@@ -42141,7 +42141,7 @@
           "board": "3连板",
           "pct": 10.0592,
           "turnover": 51003019,
-          "turnover_ratio": 0.12632295096821508,
+          "turnover_ratio": 0.014449741708933934,
           "main_net_inflow": -50117400.0,
           "shared_sectors": [
             "锂电池概念"
@@ -42154,7 +42154,7 @@
           "board": "3连板",
           "pct": 10.0559,
           "turnover": 200588380,
-          "turnover_ratio": 0.11515714563322377,
+          "turnover_ratio": 0.11726637306828158,
           "main_net_inflow": -9490200.0,
           "shared_sectors": [
             "光伏概念"
@@ -43280,7 +43280,7 @@
           "board": "首板",
           "pct": 10.0301,
           "turnover": 1029942420,
-          "turnover_ratio": 0.1368576951585428,
+          "turnover_ratio": 0.15976393803455777,
           "main_net_inflow": 209000000.0,
           "shared_sectors": [
             "物联网",
@@ -43297,8 +43297,8 @@
           "turnover_ratio": 0.016308739373414986,
           "main_net_inflow": 98850300.0,
           "shared_sectors": [
-            "人工智能",
-            "移动支付"
+            "移动支付",
+            "人工智能"
           ]
         },
         {
@@ -43322,11 +43322,11 @@
           "board": "首板",
           "pct": 9.9609,
           "turnover": 148559010,
-          "turnover_ratio": 0.010768811013992949,
+          "turnover_ratio": 0.021826615484990264,
           "main_net_inflow": 31682900.0,
           "shared_sectors": [
-            "物联网",
-            "文化传媒概念"
+            "文化传媒概念",
+            "物联网"
           ]
         },
         {
@@ -43336,11 +43336,11 @@
           "board": "首板",
           "pct": 10.0503,
           "turnover": 920471690,
-          "turnover_ratio": 0.01648581724657241,
+          "turnover_ratio": 0.01528265225449963,
           "main_net_inflow": -416000000.0,
           "shared_sectors": [
-            "物联网",
-            "文化传媒概念"
+            "文化传媒概念",
+            "物联网"
           ]
         },
         {
@@ -44172,7 +44172,7 @@
           "board": "首板",
           "pct": 10,
           "turnover": 88334198,
-          "turnover_ratio": 0.0096980014803849,
+          "turnover_ratio": 0.03084363434492968,
           "main_net_inflow": 8700700.0,
           "shared_sectors": [
             "锂电池概念",
@@ -44218,7 +44218,7 @@
           "board": "首板",
           "pct": 10.0015,
           "turnover": 1545684800,
-          "turnover_ratio": 0.054595757194654294,
+          "turnover_ratio": 0.04676137016530019,
           "main_net_inflow": -49014000.0,
           "shared_sectors": [
             "新能源汽车",
@@ -44261,7 +44261,7 @@
           "board": "首板",
           "pct": 10.0143,
           "turnover": 105719403,
-          "turnover_ratio": 0.03793486494493906,
+          "turnover_ratio": 0.09777645579060348,
           "main_net_inflow": 4682900.0,
           "shared_sectors": [
             "新能源汽车",
@@ -44275,7 +44275,7 @@
           "board": "首板",
           "pct": 9.9879,
           "turnover": 437316450,
-          "turnover_ratio": 0.08367072525834944,
+          "turnover_ratio": 0.07220406035106494,
           "main_net_inflow": -21918900.0,
           "shared_sectors": [
             "新能源汽车",
@@ -45112,12 +45112,12 @@
           "board": "首板",
           "pct": 9.9704,
           "turnover": 185174300,
-          "turnover_ratio": 0.08221335224611934,
+          "turnover_ratio": 0.03724688928137095,
           "main_net_inflow": -742600.0,
           "shared_sectors": [
+            "阿里巴巴概念",
             "互联网金融",
-            "创投",
-            "阿里巴巴概念"
+            "创投"
           ]
         },
         {
@@ -45127,12 +45127,12 @@
           "board": "首板",
           "pct": 10,
           "turnover": 306437100,
-          "turnover_ratio": 0.017936649705535865,
+          "turnover_ratio": 0.04689587641263889,
           "main_net_inflow": -187000000.0,
           "shared_sectors": [
+            "云计算",
             "互联网金融",
-            "创投",
-            "云计算"
+            "创投"
           ]
         },
         {
@@ -45142,11 +45142,11 @@
           "board": "首板",
           "pct": 9.8039,
           "turnover": 408523350,
-          "turnover_ratio": 0.11996190173611701,
+          "turnover_ratio": 0.17851277420320477,
           "main_net_inflow": 50096300.0,
           "shared_sectors": [
-            "创投",
-            "云计算"
+            "云计算",
+            "创投"
           ]
         },
         {
@@ -45156,11 +45156,11 @@
           "board": "首板",
           "pct": 10.0583,
           "turnover": 1099297210,
-          "turnover_ratio": 0.15098609706101151,
+          "turnover_ratio": 0.12814731344761973,
           "main_net_inflow": 168000000.0,
           "shared_sectors": [
-            "互联网金融",
-            "云计算"
+            "云计算",
+            "互联网金融"
           ]
         },
         {
@@ -45173,8 +45173,8 @@
           "turnover_ratio": 0.017545453090855333,
           "main_net_inflow": 260000000.0,
           "shared_sectors": [
-            "互联网金融",
-            "阿里巴巴概念"
+            "阿里巴巴概念",
+            "互联网金融"
           ]
         },
         {
@@ -45187,8 +45187,8 @@
           "turnover_ratio": 0.057734115072899723,
           "main_net_inflow": 69050000.0,
           "shared_sectors": [
-            "互联网金融",
-            "云计算"
+            "云计算",
+            "互联网金融"
           ]
         },
         {
@@ -45198,7 +45198,7 @@
           "board": "首板",
           "pct": 9.9974,
           "turnover": 221105670,
-          "turnover_ratio": 0.011067530611742097,
+          "turnover_ratio": 0.01337535046441154,
           "main_net_inflow": -30653300.0,
           "shared_sectors": [
             "云计算",
@@ -45212,11 +45212,11 @@
           "board": "首板",
           "pct": 9.9809,
           "turnover": 108773388,
-          "turnover_ratio": 0.01941476340252139,
+          "turnover_ratio": 0.02958723657438321,
           "main_net_inflow": -22145700.0,
           "shared_sectors": [
-            "互联网金融",
-            "阿里巴巴概念"
+            "阿里巴巴概念",
+            "互联网金融"
           ]
         }
       ],
@@ -46287,8 +46287,8 @@
           "turnover_ratio": 0.10941268281537657,
           "main_net_inflow": -15442000.0,
           "shared_sectors": [
-            "智慧城市",
             "云计算",
+            "智慧城市",
             "智能医疗"
           ]
         },
@@ -46299,12 +46299,12 @@
           "board": "首板",
           "pct": 9.9849,
           "turnover": 1941809700,
-          "turnover_ratio": 0.206448416971569,
+          "turnover_ratio": 0.14244611705038607,
           "main_net_inflow": -125000000.0,
           "shared_sectors": [
+            "网络安全",
             "互联网金融",
-            "智慧城市",
-            "网络安全"
+            "智慧城市"
           ]
         },
         {
@@ -46314,12 +46314,12 @@
           "board": "首板",
           "pct": 9.8039,
           "turnover": 408523350,
-          "turnover_ratio": 0.11996190173611701,
+          "turnover_ratio": 0.17851277420320477,
           "main_net_inflow": 50096300.0,
           "shared_sectors": [
             "云计算",
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -46329,12 +46329,12 @@
           "board": "首板",
           "pct": 10.0583,
           "turnover": 1099297210,
-          "turnover_ratio": 0.15098609706101151,
+          "turnover_ratio": 0.12814731344761973,
           "main_net_inflow": 168000000.0,
           "shared_sectors": [
+            "云计算",
             "互联网金融",
-            "智慧城市",
-            "云计算"
+            "智慧城市"
           ]
         },
         {
@@ -46344,12 +46344,12 @@
           "board": "首板",
           "pct": 10.0067,
           "turnover": 875583750,
-          "turnover_ratio": 0.042783790549382195,
+          "turnover_ratio": 0.07450830237501516,
           "main_net_inflow": 109000000.00000001,
           "shared_sectors": [
             "云计算",
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -46359,7 +46359,7 @@
           "board": "首板",
           "pct": 10.023,
           "turnover": 142582930,
-          "turnover_ratio": 0.03104369350317609,
+          "turnover_ratio": 0.037626952841583905,
           "main_net_inflow": -8235100.0,
           "shared_sectors": [
             "云计算",
@@ -46377,8 +46377,8 @@
           "turnover_ratio": 0.05925706342995979,
           "main_net_inflow": -42702400.0,
           "shared_sectors": [
-            "智慧城市",
             "网络安全",
+            "智慧城市",
             "智能医疗"
           ]
         },
@@ -46392,9 +46392,9 @@
           "turnover_ratio": 0.13947723697547593,
           "main_net_inflow": -74995800.0,
           "shared_sectors": [
+            "网络安全",
             "互联网金融",
-            "智慧城市",
-            "网络安全"
+            "智慧城市"
           ]
         }
       ],
@@ -47146,8 +47146,8 @@
           "main_net_inflow": 141000000.0,
           "shared_sectors": [
             "细胞免疫治疗",
-            "人工智能",
-            "智能医疗"
+            "智能医疗",
+            "人工智能"
           ]
         },
         {
@@ -47157,11 +47157,11 @@
           "board": "首板",
           "pct": 9.9727,
           "turnover": 242492780,
-          "turnover_ratio": 0.03060425730949396,
+          "turnover_ratio": 0.05098001166463016,
           "main_net_inflow": 8280400.0,
           "shared_sectors": [
-            "人工智能",
-            "智能医疗"
+            "智能医疗",
+            "人工智能"
           ]
         },
         {
@@ -47171,11 +47171,11 @@
           "board": "首板",
           "pct": 20,
           "turnover": 1533966400,
-          "turnover_ratio": 0.012047574977672245,
+          "turnover_ratio": 0.06884925352691566,
           "main_net_inflow": -98686000.0,
           "shared_sectors": [
-            "人工智能",
-            "智能医疗"
+            "智能医疗",
+            "人工智能"
           ]
         },
         {
@@ -47185,7 +47185,7 @@
           "board": "首板",
           "pct": 20,
           "turnover": 1155332490,
-          "turnover_ratio": 0.10568425597540002,
+          "turnover_ratio": 0.1419302988625744,
           "main_net_inflow": 156000000.0,
           "shared_sectors": [
             "细胞免疫治疗",
@@ -47212,7 +47212,7 @@
           "board": "首板",
           "pct": 9.9802,
           "turnover": 914113160,
-          "turnover_ratio": 0.02593104158061258,
+          "turnover_ratio": 0.05463446218466791,
           "main_net_inflow": 133000000.0,
           "shared_sectors": [
             "智能医疗"
@@ -47238,7 +47238,7 @@
           "board": "首板",
           "pct": 10.023,
           "turnover": 142582930,
-          "turnover_ratio": 0.03104369350317609,
+          "turnover_ratio": 0.037626952841583905,
           "main_net_inflow": -8235100.0,
           "shared_sectors": [
             "智能医疗"
@@ -48383,8 +48383,8 @@
           "main_net_inflow": 5931200.0,
           "shared_sectors": [
             "细胞免疫治疗",
-            "人工智能",
-            "智能医疗"
+            "智能医疗",
+            "人工智能"
           ]
         },
         {
@@ -48394,12 +48394,12 @@
           "board": "首板",
           "pct": 9.9727,
           "turnover": 242492780,
-          "turnover_ratio": 0.03060425730949396,
+          "turnover_ratio": 0.05098001166463016,
           "main_net_inflow": 8280400.0,
           "shared_sectors": [
-            "创投",
+            "智能医疗",
             "人工智能",
-            "智能医疗"
+            "创投"
           ]
         },
         {
@@ -48412,8 +48412,8 @@
           "turnover_ratio": 0.13833897609970805,
           "main_net_inflow": -543000000.0,
           "shared_sectors": [
-            "创投",
-            "智能医疗"
+            "智能医疗",
+            "创投"
           ]
         },
         {
@@ -48423,11 +48423,11 @@
           "board": "首板",
           "pct": 20,
           "turnover": 1533966400,
-          "turnover_ratio": 0.012047574977672245,
+          "turnover_ratio": 0.06884925352691566,
           "main_net_inflow": -98686000.0,
           "shared_sectors": [
-            "人工智能",
-            "智能医疗"
+            "智能医疗",
+            "人工智能"
           ]
         },
         {
@@ -48437,7 +48437,7 @@
           "board": "首板",
           "pct": 20,
           "turnover": 1155332490,
-          "turnover_ratio": 0.10568425597540002,
+          "turnover_ratio": 0.1419302988625744,
           "main_net_inflow": 156000000.0,
           "shared_sectors": [
             "细胞免疫治疗",
@@ -48464,7 +48464,7 @@
           "board": "3连板",
           "pct": 10.0592,
           "turnover": 51003019,
-          "turnover_ratio": 0.12632295096821508,
+          "turnover_ratio": 0.014449741708933934,
           "main_net_inflow": -50117400.0,
           "shared_sectors": [
             "创投"
@@ -48506,7 +48506,7 @@
       "open_times": null,
       "turnover": 91631819,
       "volume": 36413697,
-      "turnover_ratio": 0.03825215603263642,
+      "turnover_ratio": 0.02892866711432352,
       "main_net_inflow": 9882300.0,
       "concepts": [
         "摘帽",
@@ -49143,7 +49143,7 @@
           "board": "首板",
           "pct": 9.9448,
           "turnover": 67276484,
-          "turnover_ratio": 0.01239890218959256,
+          "turnover_ratio": 0.02319672211425333,
           "main_net_inflow": -21557300.0,
           "shared_sectors": [
             "摘帽"
@@ -49156,7 +49156,7 @@
           "board": "首板",
           "pct": 10,
           "turnover": 130530782,
-          "turnover_ratio": 0.1628,
+          "turnover_ratio": 0.1644825,
           "main_net_inflow": -21116400.0,
           "shared_sectors": [
             "参股银行"
@@ -49169,7 +49169,7 @@
           "board": "首板",
           "pct": 10,
           "turnover": 674836110,
-          "turnover_ratio": 0.21115583038869257,
+          "turnover_ratio": 0.14752279151943462,
           "main_net_inflow": -177000000.0,
           "shared_sectors": [
             "西部大开发"
@@ -49198,7 +49198,7 @@
       "open_times": 1,
       "turnover": 16658959,
       "volume": 1034540,
-      "turnover_ratio": 0.0032641201585063453,
+      "turnover_ratio": 0.003940789904050828,
       "main_net_inflow": -13088300.0,
       "concepts": [
         "文化传媒概念",
@@ -49535,7 +49535,7 @@
           "board": "3连板",
           "pct": 10.0592,
           "turnover": 51003019,
-          "turnover_ratio": 0.12632295096821508,
+          "turnover_ratio": 0.014449741708933934,
           "main_net_inflow": -50117400.0,
           "shared_sectors": [
             "物业管理"
@@ -49548,7 +49548,7 @@
           "board": "首板",
           "pct": 10.1266,
           "turnover": 2116530900,
-          "turnover_ratio": 0.04214649832244208,
+          "turnover_ratio": 0.08615377799829332,
           "main_net_inflow": 146000000.0,
           "shared_sectors": [
             "文化传媒概念"
@@ -49574,7 +49574,7 @@
           "board": "首板",
           "pct": 10.0448,
           "turnover": 135854410,
-          "turnover_ratio": 0.03254718337059121,
+          "turnover_ratio": 0.04783080052423052,
           "main_net_inflow": -49404900.0,
           "shared_sectors": [
             "文化传媒概念"
@@ -49613,7 +49613,7 @@
           "board": "首板",
           "pct": 9.9609,
           "turnover": 148559010,
-          "turnover_ratio": 0.010768811013992949,
+          "turnover_ratio": 0.021826615484990264,
           "main_net_inflow": 31682900.0,
           "shared_sectors": [
             "文化传媒概念"
@@ -49626,7 +49626,7 @@
           "board": "首板",
           "pct": 10.0503,
           "turnover": 920471690,
-          "turnover_ratio": 0.01648581724657241,
+          "turnover_ratio": 0.01528265225449963,
           "main_net_inflow": -416000000.0,
           "shared_sectors": [
             "文化传媒概念"
@@ -49636,7 +49636,7 @@
       "main_sector": [
         "文化传媒概念",
         "物业管理",
-        "抖音概念(字节概念)"
+        "算力租赁"
       ]
     },
     {
@@ -49655,7 +49655,7 @@
       "open_times": 1,
       "turnover": 600840650,
       "volume": 16758601,
-      "turnover_ratio": 0.018414296356737025,
+      "turnover_ratio": 0.05076373893147167,
       "main_net_inflow": -59919300.0,
       "concepts": [
         "融资融券",
@@ -50719,7 +50719,7 @@
           "board": "首板",
           "pct": 9.9548,
           "turnover": 304090300,
-          "turnover_ratio": 0.03976629658367926,
+          "turnover_ratio": 0.05146370970918868,
           "main_net_inflow": 14527500.0,
           "shared_sectors": [
             "高端装备"
@@ -50748,7 +50748,7 @@
       "open_times": null,
       "turnover": 427690500,
       "volume": 42588210,
-      "turnover_ratio": 0.011328663996049947,
+      "turnover_ratio": 0.04524559803685728,
       "main_net_inflow": 114999999.99999999,
       "concepts": [
         "融资融券",
@@ -51869,7 +51869,7 @@
           "board": "首板",
           "pct": 9.9849,
           "turnover": 1941809700,
-          "turnover_ratio": 0.206448416971569,
+          "turnover_ratio": 0.14244611705038607,
           "main_net_inflow": -125000000.0,
           "shared_sectors": [
             "互联网金融",
@@ -51883,7 +51883,7 @@
           "board": "首板",
           "pct": 10.0583,
           "turnover": 1099297210,
-          "turnover_ratio": 0.15098609706101151,
+          "turnover_ratio": 0.12814731344761973,
           "main_net_inflow": 168000000.0,
           "shared_sectors": [
             "互联网金融",
@@ -51900,8 +51900,8 @@
           "turnover_ratio": 0.008781076203976734,
           "main_net_inflow": 40154300.0,
           "shared_sectors": [
-            "智慧城市",
-            "区块链"
+            "区块链",
+            "智慧城市"
           ]
         },
         {
@@ -51953,7 +51953,7 @@
           "board": "首板",
           "pct": 9.9974,
           "turnover": 221105670,
-          "turnover_ratio": 0.011067530611742097,
+          "turnover_ratio": 0.01337535046441154,
           "main_net_inflow": -30653300.0,
           "shared_sectors": [
             "智慧城市",
@@ -51983,7 +51983,7 @@
       "open_times": 1,
       "turnover": 713251540,
       "volume": 23096036,
-      "turnover_ratio": 0.011897897068567274,
+      "turnover_ratio": 0.027376133014515355,
       "main_net_inflow": -6781799.999999999,
       "concepts": [
         "融资融券",
@@ -52720,12 +52720,12 @@
           "board": "首板",
           "pct": 9.8039,
           "turnover": 408523350,
-          "turnover_ratio": 0.11996190173611701,
+          "turnover_ratio": 0.17851277420320477,
           "main_net_inflow": 50096300.0,
           "shared_sectors": [
             "云计算",
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -52735,12 +52735,12 @@
           "board": "首板",
           "pct": 10.0067,
           "turnover": 875583750,
-          "turnover_ratio": 0.042783790549382195,
+          "turnover_ratio": 0.07450830237501516,
           "main_net_inflow": 109000000.00000001,
           "shared_sectors": [
             "云计算",
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -52754,8 +52754,8 @@
           "main_net_inflow": 69050000.0,
           "shared_sectors": [
             "云计算",
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -52765,12 +52765,12 @@
           "board": "首板",
           "pct": 9.9904,
           "turnover": 480725070,
-          "turnover_ratio": 0.2289821407043264,
+          "turnover_ratio": 0.09240848881125137,
           "main_net_inflow": -35790500.0,
           "shared_sectors": [
             "云计算",
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -52780,12 +52780,12 @@
           "board": "首板",
           "pct": 20.0086,
           "turnover": 401182190,
-          "turnover_ratio": 0.05193518926091519,
+          "turnover_ratio": 0.07233121448188189,
           "main_net_inflow": -268000000.00000003,
           "shared_sectors": [
             "云计算",
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -52798,8 +52798,8 @@
           "turnover_ratio": 0.10941268281537657,
           "main_net_inflow": -15442000.0,
           "shared_sectors": [
-            "智慧城市",
-            "云计算"
+            "云计算",
+            "智慧城市"
           ]
         },
         {
@@ -52809,11 +52809,11 @@
           "board": "首板",
           "pct": 9.984,
           "turnover": 4497119600,
-          "turnover_ratio": 0.04226500852462073,
+          "turnover_ratio": 0.10404271586125947,
           "main_net_inflow": 581000000.0,
           "shared_sectors": [
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -52823,11 +52823,11 @@
           "board": "首板",
           "pct": 9.9849,
           "turnover": 1941809700,
-          "turnover_ratio": 0.206448416971569,
+          "turnover_ratio": 0.14244611705038607,
           "main_net_inflow": -125000000.0,
           "shared_sectors": [
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         }
       ],
@@ -52853,7 +52853,7 @@
       "open_times": null,
       "turnover": 185174300,
       "volume": 17049827,
-      "turnover_ratio": 0.08221335224611934,
+      "turnover_ratio": 0.03724688928137095,
       "main_net_inflow": -742600.0,
       "concepts": [
         "移动支付",
@@ -53273,9 +53273,9 @@
           "turnover_ratio": 0.07553198615380875,
           "main_net_inflow": -82122500.0,
           "shared_sectors": [
+            "阿里巴巴概念",
             "互联网金融",
-            "创投",
-            "阿里巴巴概念"
+            "创投"
           ]
         },
         {
@@ -53285,7 +53285,7 @@
           "board": "首板",
           "pct": 10.0301,
           "turnover": 1029942420,
-          "turnover_ratio": 0.1368576951585428,
+          "turnover_ratio": 0.15976393803455777,
           "main_net_inflow": 209000000.0,
           "shared_sectors": [
             "互联网金融",
@@ -53330,8 +53330,8 @@
           "turnover_ratio": 0.017545453090855333,
           "main_net_inflow": 260000000.0,
           "shared_sectors": [
-            "互联网金融",
-            "阿里巴巴概念"
+            "阿里巴巴概念",
+            "互联网金融"
           ]
         },
         {
@@ -53341,7 +53341,7 @@
           "board": "首板",
           "pct": 10,
           "turnover": 306437100,
-          "turnover_ratio": 0.017936649705535865,
+          "turnover_ratio": 0.04689587641263889,
           "main_net_inflow": -187000000.0,
           "shared_sectors": [
             "互联网金融",
@@ -53355,11 +53355,11 @@
           "board": "首板",
           "pct": 9.9809,
           "turnover": 108773388,
-          "turnover_ratio": 0.01941476340252139,
+          "turnover_ratio": 0.02958723657438321,
           "main_net_inflow": -22145700.0,
           "shared_sectors": [
-            "互联网金融",
-            "阿里巴巴概念"
+            "阿里巴巴概念",
+            "互联网金融"
           ]
         },
         {
@@ -53398,7 +53398,7 @@
       "open_times": null,
       "turnover": 306437100,
       "volume": 73313091,
-      "turnover_ratio": 0.017936649705535865,
+      "turnover_ratio": 0.04689587641263889,
       "main_net_inflow": -187000000.0,
       "concepts": [
         "融资融券",
@@ -54153,9 +54153,9 @@
           "turnover_ratio": 0.07553198615380875,
           "main_net_inflow": -82122500.0,
           "shared_sectors": [
+            "云计算",
             "互联网金融",
-            "创投",
-            "云计算"
+            "创投"
           ]
         },
         {
@@ -54165,7 +54165,7 @@
           "board": "2连板",
           "pct": 10.0592,
           "turnover": 78377268,
-          "turnover_ratio": 0.03605493154818622,
+          "turnover_ratio": 0.01583232005190912,
           "main_net_inflow": -65589000.0,
           "shared_sectors": [
             "互联网金融",
@@ -54179,11 +54179,11 @@
           "board": "首板",
           "pct": 9.8039,
           "turnover": 408523350,
-          "turnover_ratio": 0.11996190173611701,
+          "turnover_ratio": 0.17851277420320477,
           "main_net_inflow": 50096300.0,
           "shared_sectors": [
-            "创投",
-            "云计算"
+            "云计算",
+            "创投"
           ]
         },
         {
@@ -54193,11 +54193,11 @@
           "board": "首板",
           "pct": 10.0583,
           "turnover": 1099297210,
-          "turnover_ratio": 0.15098609706101151,
+          "turnover_ratio": 0.12814731344761973,
           "main_net_inflow": 168000000.0,
           "shared_sectors": [
-            "互联网金融",
-            "云计算"
+            "云计算",
+            "互联网金融"
           ]
         },
         {
@@ -54210,8 +54210,8 @@
           "turnover_ratio": 0.057734115072899723,
           "main_net_inflow": 69050000.0,
           "shared_sectors": [
-            "互联网金融",
-            "云计算"
+            "云计算",
+            "互联网金融"
           ]
         },
         {
@@ -54221,7 +54221,7 @@
           "board": "首板",
           "pct": 9.9704,
           "turnover": 185174300,
-          "turnover_ratio": 0.08221335224611934,
+          "turnover_ratio": 0.03724688928137095,
           "main_net_inflow": -742600.0,
           "shared_sectors": [
             "互联网金融",
@@ -54248,7 +54248,7 @@
           "board": "3连板",
           "pct": 10.0592,
           "turnover": 51003019,
-          "turnover_ratio": 0.12632295096821508,
+          "turnover_ratio": 0.014449741708933934,
           "main_net_inflow": -50117400.0,
           "shared_sectors": [
             "创投"
@@ -54277,7 +54277,7 @@
       "open_times": 3,
       "turnover": 162881500,
       "volume": 16155669,
-      "turnover_ratio": 0.004113067624743774,
+      "turnover_ratio": 0.041365387898391816,
       "main_net_inflow": -46052400.0,
       "concepts": [
         "上海自贸区",
@@ -54929,7 +54929,7 @@
           "board": "2连板",
           "pct": 10.0592,
           "turnover": 78377268,
-          "turnover_ratio": 0.03605493154818622,
+          "turnover_ratio": 0.01583232005190912,
           "main_net_inflow": -65589000.0,
           "shared_sectors": [
             "旅游概念"
@@ -54942,7 +54942,7 @@
           "board": "2连板",
           "pct": 10.0267,
           "turnover": 1316279810,
-          "turnover_ratio": 0.10567843879501786,
+          "turnover_ratio": 0.15335062592541113,
           "main_net_inflow": -180000000.0,
           "shared_sectors": [
             "旅游概念"
@@ -54955,7 +54955,7 @@
           "board": "首板",
           "pct": 9.9448,
           "turnover": 67276484,
-          "turnover_ratio": 0.01239890218959256,
+          "turnover_ratio": 0.02319672211425333,
           "main_net_inflow": -21557300.0,
           "shared_sectors": [
             "参股券商"
@@ -54968,7 +54968,7 @@
           "board": "首板",
           "pct": 9.8901,
           "turnover": 38837737,
-          "turnover_ratio": 0.0218,
+          "turnover_ratio": 0.02185076447021044,
           "main_net_inflow": 16488300.0,
           "shared_sectors": [
             "旅游概念"
@@ -54994,7 +54994,7 @@
           "board": "首板",
           "pct": 10,
           "turnover": 306437100,
-          "turnover_ratio": 0.017936649705535865,
+          "turnover_ratio": 0.04689587641263889,
           "main_net_inflow": -187000000.0,
           "shared_sectors": [
             "旅游概念"
@@ -55007,7 +55007,7 @@
           "board": "首板",
           "pct": 9.9964,
           "turnover": 487487690,
-          "turnover_ratio": 0.03567916108879964,
+          "turnover_ratio": 0.037129857206604194,
           "main_net_inflow": -3289300.0,
           "shared_sectors": [
             "上海国企改革"
@@ -55020,7 +55020,7 @@
           "board": "首板",
           "pct": 10.0135,
           "turnover": 233395040,
-          "turnover_ratio": 0.07598297966401414,
+          "turnover_ratio": 0.054017094017094015,
           "main_net_inflow": -1473700.0,
           "shared_sectors": [
             "旅游概念"
@@ -55049,7 +55049,7 @@
       "open_times": 1,
       "turnover": 1859173000,
       "volume": 205752320,
-      "turnover_ratio": 0.3159049348777297,
+      "turnover_ratio": 0.20024042594644068,
       "main_net_inflow": -579000000.0,
       "concepts": [
         "智能电网",
@@ -56004,10 +56004,10 @@
           "turnover_ratio": 0.10941268281537657,
           "main_net_inflow": -15442000.0,
           "shared_sectors": [
-            "物联网",
+            "智能医疗",
             "智慧城市",
             "云计算",
-            "智能医疗"
+            "物联网"
           ]
         },
         {
@@ -56017,7 +56017,7 @@
           "board": "首板",
           "pct": 10.0583,
           "turnover": 1099297210,
-          "turnover_ratio": 0.15098609706101151,
+          "turnover_ratio": 0.12814731344761973,
           "main_net_inflow": 168000000.0,
           "shared_sectors": [
             "智能电网",
@@ -56033,12 +56033,12 @@
           "board": "首板",
           "pct": 10.0067,
           "turnover": 875583750,
-          "turnover_ratio": 0.042783790549382195,
+          "turnover_ratio": 0.07450830237501516,
           "main_net_inflow": 109000000.00000001,
           "shared_sectors": [
-            "物联网",
+            "云计算",
             "智慧城市",
-            "云计算"
+            "物联网"
           ]
         },
         {
@@ -56051,8 +56051,8 @@
           "turnover_ratio": 0.057734115072899723,
           "main_net_inflow": 69050000.0,
           "shared_sectors": [
-            "智慧城市",
             "云计算",
+            "智慧城市",
             "智能医疗"
           ]
         },
@@ -56063,12 +56063,12 @@
           "board": "首板",
           "pct": 9.9609,
           "turnover": 148559010,
-          "turnover_ratio": 0.010768811013992949,
+          "turnover_ratio": 0.021826615484990264,
           "main_net_inflow": 31682900.0,
           "shared_sectors": [
-            "物联网",
+            "智能医疗",
             "云计算",
-            "智能医疗"
+            "物联网"
           ]
         },
         {
@@ -56078,12 +56078,12 @@
           "board": "首板",
           "pct": 10.0503,
           "turnover": 920471690,
-          "turnover_ratio": 0.01648581724657241,
+          "turnover_ratio": 0.01528265225449963,
           "main_net_inflow": -416000000.0,
           "shared_sectors": [
-            "物联网",
+            "云计算",
             "智慧城市",
-            "云计算"
+            "物联网"
           ]
         },
         {
@@ -56093,12 +56093,12 @@
           "board": "首板",
           "pct": 20.0086,
           "turnover": 401182190,
-          "turnover_ratio": 0.05193518926091519,
+          "turnover_ratio": 0.07233121448188189,
           "main_net_inflow": -268000000.00000003,
           "shared_sectors": [
-            "物联网",
+            "云计算",
             "智慧城市",
-            "云计算"
+            "物联网"
           ]
         },
         {
@@ -56138,7 +56138,7 @@
       "open_times": null,
       "turnover": 148559010,
       "volume": 27213421,
-      "turnover_ratio": 0.010768811013992949,
+      "turnover_ratio": 0.021826615484990264,
       "main_net_inflow": 31682900.0,
       "concepts": [
         "物联网",
@@ -56938,9 +56938,9 @@
           "turnover_ratio": 0.10941268281537657,
           "main_net_inflow": -15442000.0,
           "shared_sectors": [
-            "物联网",
+            "智能医疗",
             "云计算",
-            "智能医疗"
+            "物联网"
           ]
         },
         {
@@ -56950,12 +56950,12 @@
           "board": "首板",
           "pct": 10.0116,
           "turnover": 1859173000,
-          "turnover_ratio": 0.3159049348777297,
+          "turnover_ratio": 0.20024042594644068,
           "main_net_inflow": -579000000.0,
           "shared_sectors": [
+            "智能医疗",
             "云计算",
-            "物联网",
-            "智能医疗"
+            "物联网"
           ]
         },
         {
@@ -56965,12 +56965,12 @@
           "board": "首板",
           "pct": 10.0503,
           "turnover": 920471690,
-          "turnover_ratio": 0.01648581724657241,
+          "turnover_ratio": 0.01528265225449963,
           "main_net_inflow": -416000000.0,
           "shared_sectors": [
-            "物联网",
             "云计算",
-            "文化传媒概念"
+            "文化传媒概念",
+            "物联网"
           ]
         },
         {
@@ -56980,7 +56980,7 @@
           "board": "首板",
           "pct": 10.0018,
           "turnover": 82417691,
-          "turnover_ratio": 0.046,
+          "turnover_ratio": 0.047522471176927795,
           "main_net_inflow": -509500.0,
           "shared_sectors": [
             "智能家居",
@@ -56994,7 +56994,7 @@
           "board": "首板",
           "pct": 9.8039,
           "turnover": 408523350,
-          "turnover_ratio": 0.11996190173611701,
+          "turnover_ratio": 0.17851277420320477,
           "main_net_inflow": 50096300.0,
           "shared_sectors": [
             "智能家居",
@@ -57008,7 +57008,7 @@
           "board": "首板",
           "pct": 10.0583,
           "turnover": 1099297210,
-          "turnover_ratio": 0.15098609706101151,
+          "turnover_ratio": 0.12814731344761973,
           "main_net_inflow": 168000000.0,
           "shared_sectors": [
             "云计算",
@@ -57022,11 +57022,11 @@
           "board": "首板",
           "pct": 10.0067,
           "turnover": 875583750,
-          "turnover_ratio": 0.042783790549382195,
+          "turnover_ratio": 0.07450830237501516,
           "main_net_inflow": 109000000.00000001,
           "shared_sectors": [
-            "物联网",
-            "云计算"
+            "云计算",
+            "物联网"
           ]
         },
         {
@@ -57036,7 +57036,7 @@
           "board": "首板",
           "pct": 10.023,
           "turnover": 142582930,
-          "turnover_ratio": 0.03104369350317609,
+          "turnover_ratio": 0.037626952841583905,
           "main_net_inflow": -8235100.0,
           "shared_sectors": [
             "云计算",
@@ -57066,7 +57066,7 @@
       "open_times": null,
       "turnover": 920471690,
       "volume": 106971809,
-      "turnover_ratio": 0.01648581724657241,
+      "turnover_ratio": 0.01528265225449963,
       "main_net_inflow": -416000000.0,
       "concepts": [
         "物联网",
@@ -57907,9 +57907,9 @@
           "main_net_inflow": -15442000.0,
           "shared_sectors": [
             "安防",
-            "物联网",
             "智慧城市",
-            "云计算"
+            "云计算",
+            "物联网"
           ]
         },
         {
@@ -57934,7 +57934,7 @@
           "board": "首板",
           "pct": 10.0583,
           "turnover": 1099297210,
-          "turnover_ratio": 0.15098609706101151,
+          "turnover_ratio": 0.12814731344761973,
           "main_net_inflow": 168000000.0,
           "shared_sectors": [
             "云计算",
@@ -57949,12 +57949,12 @@
           "board": "首板",
           "pct": 10.0067,
           "turnover": 875583750,
-          "turnover_ratio": 0.042783790549382195,
+          "turnover_ratio": 0.07450830237501516,
           "main_net_inflow": 109000000.00000001,
           "shared_sectors": [
-            "物联网",
+            "云计算",
             "智慧城市",
-            "云计算"
+            "物联网"
           ]
         },
         {
@@ -57979,7 +57979,7 @@
           "board": "首板",
           "pct": 10.0116,
           "turnover": 1859173000,
-          "turnover_ratio": 0.3159049348777297,
+          "turnover_ratio": 0.20024042594644068,
           "main_net_inflow": -579000000.0,
           "shared_sectors": [
             "云计算",
@@ -57994,12 +57994,12 @@
           "board": "首板",
           "pct": 9.9609,
           "turnover": 148559010,
-          "turnover_ratio": 0.010768811013992949,
+          "turnover_ratio": 0.021826615484990264,
           "main_net_inflow": 31682900.0,
           "shared_sectors": [
-            "物联网",
             "云计算",
-            "文化传媒概念"
+            "文化传媒概念",
+            "物联网"
           ]
         },
         {
@@ -58009,12 +58009,12 @@
           "board": "首板",
           "pct": 20.0086,
           "turnover": 401182190,
-          "turnover_ratio": 0.05193518926091519,
+          "turnover_ratio": 0.07233121448188189,
           "main_net_inflow": -268000000.00000003,
           "shared_sectors": [
-            "物联网",
+            "云计算",
             "智慧城市",
-            "云计算"
+            "物联网"
           ]
         }
       ],
@@ -58040,7 +58040,7 @@
       "open_times": null,
       "turnover": 487487690,
       "volume": 16641602,
-      "turnover_ratio": 0.03567916108879964,
+      "turnover_ratio": 0.037129857206604194,
       "main_net_inflow": -3289300.0,
       "concepts": [
         "文化传媒概念",
@@ -58627,7 +58627,7 @@
           "board": "2连板",
           "pct": 10.0592,
           "turnover": 78377268,
-          "turnover_ratio": 0.03605493154818622,
+          "turnover_ratio": 0.01583232005190912,
           "main_net_inflow": -65589000.0,
           "shared_sectors": [
             "乡村振兴"
@@ -58640,7 +58640,7 @@
           "board": "首板",
           "pct": 9.98,
           "turnover": 1002289840,
-          "turnover_ratio": 0.13552098053752168,
+          "turnover_ratio": 0.17113186402131816,
           "main_net_inflow": 14980900.0,
           "shared_sectors": [
             "乡村振兴"
@@ -58653,7 +58653,7 @@
           "board": "首板",
           "pct": 10.1266,
           "turnover": 2116530900,
-          "turnover_ratio": 0.04214649832244208,
+          "turnover_ratio": 0.08615377799829332,
           "main_net_inflow": 146000000.0,
           "shared_sectors": [
             "文化传媒概念"
@@ -58679,7 +58679,7 @@
           "board": "首板",
           "pct": 10.0448,
           "turnover": 135854410,
-          "turnover_ratio": 0.03254718337059121,
+          "turnover_ratio": 0.04783080052423052,
           "main_net_inflow": -49404900.0,
           "shared_sectors": [
             "文化传媒概念"
@@ -58718,7 +58718,7 @@
           "board": "首板",
           "pct": 10,
           "turnover": 16658959,
-          "turnover_ratio": 0.0032641201585063453,
+          "turnover_ratio": 0.003940789904050828,
           "main_net_inflow": -13088300.0,
           "shared_sectors": [
             "文化传媒概念"
@@ -58747,7 +58747,7 @@
       "open_times": 3,
       "turnover": 721543160,
       "volume": 21302279,
-      "turnover_ratio": 0.01894851508916879,
+      "turnover_ratio": 0.069244370480732,
       "main_net_inflow": -49558800.0,
       "concepts": [
         "融资融券",
@@ -59729,7 +59729,7 @@
           "board": "首板",
           "pct": 10.0083,
           "turnover": 242856060,
-          "turnover_ratio": 0.018260044042391364,
+          "turnover_ratio": 0.05629706795770256,
           "main_net_inflow": 1384000.0,
           "shared_sectors": [
             "腾讯概念",
@@ -59743,7 +59743,7 @@
           "board": "首板",
           "pct": 9.9809,
           "turnover": 108773388,
-          "turnover_ratio": 0.01941476340252139,
+          "turnover_ratio": 0.02958723657438321,
           "main_net_inflow": -22145700.0,
           "shared_sectors": [
             "腾讯概念",
@@ -59851,7 +59851,7 @@
       "open_times": null,
       "turnover": 425476120,
       "volume": 12375971,
-      "turnover_ratio": 0.25157561985401783,
+      "turnover_ratio": 0.07656839236488097,
       "main_net_inflow": -155000000.0,
       "concepts": [
         "融资融券",
@@ -60315,7 +60315,7 @@
           "board": "3连板",
           "pct": 10.0592,
           "turnover": 51003019,
-          "turnover_ratio": 0.12632295096821508,
+          "turnover_ratio": 0.014449741708933934,
           "main_net_inflow": -50117400.0,
           "shared_sectors": [
             "锂电池概念"
@@ -60328,7 +60328,7 @@
           "board": "3连板",
           "pct": 10.0559,
           "turnover": 200588380,
-          "turnover_ratio": 0.11515714563322377,
+          "turnover_ratio": 0.11726637306828158,
           "main_net_inflow": -9490200.0,
           "shared_sectors": [
             "光伏概念"
@@ -60367,7 +60367,7 @@
           "board": "首板",
           "pct": 9.9467,
           "turnover": 150042790,
-          "turnover_ratio": 0.00896651447575699,
+          "turnover_ratio": 0.025580388166886556,
           "main_net_inflow": 34255500.0,
           "shared_sectors": [
             "光伏概念"
@@ -60380,7 +60380,7 @@
           "board": "首板",
           "pct": 9.8901,
           "turnover": 38837737,
-          "turnover_ratio": 0.0218,
+          "turnover_ratio": 0.02185076447021044,
           "main_net_inflow": 16488300.0,
           "shared_sectors": [
             "水利"
@@ -60409,11 +60409,11 @@
       "open_times": 3,
       "turnover": 674836110,
       "volume": 20874475,
-      "turnover_ratio": 0.21115583038869257,
+      "turnover_ratio": 0.14752279151943462,
       "main_net_inflow": -177000000.0,
       "concepts": [
         "新疆振兴",
-        "商品天然气",
+        "天然气",
         "股权转让(并购重组)",
         "氢能源",
         "西部大开发",
@@ -61109,7 +61109,7 @@
           "board": "首板",
           "pct": 9.8901,
           "turnover": 38837737,
-          "turnover_ratio": 0.0218,
+          "turnover_ratio": 0.02185076447021044,
           "main_net_inflow": 16488300.0,
           "shared_sectors": [
             "新疆振兴"
@@ -61122,7 +61122,7 @@
           "board": "首板",
           "pct": 10.1695,
           "turnover": 91631819,
-          "turnover_ratio": 0.03825215603263642,
+          "turnover_ratio": 0.02892866711432352,
           "main_net_inflow": 9882300.0,
           "shared_sectors": [
             "西部大开发"
@@ -61135,7 +61135,7 @@
           "board": "首板",
           "pct": 9.9904,
           "turnover": 480725070,
-          "turnover_ratio": 0.2289821407043264,
+          "turnover_ratio": 0.09240848881125137,
           "main_net_inflow": -35790500.0,
           "shared_sectors": [
             "新疆振兴"
@@ -61164,7 +61164,7 @@
       "open_times": 1,
       "turnover": 242492780,
       "volume": 30822710,
-      "turnover_ratio": 0.03060425730949396,
+      "turnover_ratio": 0.05098001166463016,
       "main_net_inflow": 8280400.0,
       "concepts": [
         "融资融券",
@@ -61724,9 +61724,9 @@
           "turnover_ratio": 0.104290844725587,
           "main_net_inflow": 141000000.0,
           "shared_sectors": [
-            "创投",
+            "智能医疗",
             "人工智能",
-            "智能医疗"
+            "创投"
           ]
         },
         {
@@ -61736,11 +61736,11 @@
           "board": "首板",
           "pct": 9.9802,
           "turnover": 914113160,
-          "turnover_ratio": 0.02593104158061258,
+          "turnover_ratio": 0.05463446218466791,
           "main_net_inflow": 133000000.0,
           "shared_sectors": [
-            "智能医疗",
-            "医疗器械概念"
+            "医疗器械概念",
+            "智能医疗"
           ]
         },
         {
@@ -61753,8 +61753,8 @@
           "turnover_ratio": 0.13833897609970805,
           "main_net_inflow": -543000000.0,
           "shared_sectors": [
-            "创投",
-            "智能医疗"
+            "智能医疗",
+            "创投"
           ]
         },
         {
@@ -61767,8 +61767,8 @@
           "turnover_ratio": 0.048230632620648466,
           "main_net_inflow": 5931200.0,
           "shared_sectors": [
-            "人工智能",
-            "智能医疗"
+            "智能医疗",
+            "人工智能"
           ]
         },
         {
@@ -61778,11 +61778,11 @@
           "board": "首板",
           "pct": 10.0204,
           "turnover": 96826724,
-          "turnover_ratio": 0.006022058823529412,
+          "turnover_ratio": 0.03367205882352941,
           "main_net_inflow": -14812300.0,
           "shared_sectors": [
-            "智能医疗",
-            "医疗器械概念"
+            "医疗器械概念",
+            "智能医疗"
           ]
         },
         {
@@ -61792,11 +61792,11 @@
           "board": "首板",
           "pct": 20,
           "turnover": 1533966400,
-          "turnover_ratio": 0.012047574977672245,
+          "turnover_ratio": 0.06884925352691566,
           "main_net_inflow": -98686000.0,
           "shared_sectors": [
-            "人工智能",
-            "智能医疗"
+            "智能医疗",
+            "人工智能"
           ]
         },
         {
@@ -61819,7 +61819,7 @@
           "board": "3连板",
           "pct": 10.0592,
           "turnover": 51003019,
-          "turnover_ratio": 0.12632295096821508,
+          "turnover_ratio": 0.014449741708933934,
           "main_net_inflow": -50117400.0,
           "shared_sectors": [
             "创投"
@@ -61848,7 +61848,7 @@
       "open_times": 1,
       "turnover": 1545684800,
       "volume": 22111580,
-      "turnover_ratio": 0.054595757194654294,
+      "turnover_ratio": 0.04676137016530019,
       "main_net_inflow": -49014000.0,
       "concepts": [
         "融资融券",
@@ -62740,7 +62740,7 @@
           "board": "首板",
           "pct": 10,
           "turnover": 88334198,
-          "turnover_ratio": 0.0096980014803849,
+          "turnover_ratio": 0.03084363434492968,
           "main_net_inflow": 8700700.0,
           "shared_sectors": [
             "新能源汽车",
@@ -62769,7 +62769,7 @@
           "board": "首板",
           "pct": 9.9879,
           "turnover": 437316450,
-          "turnover_ratio": 0.08367072525834944,
+          "turnover_ratio": 0.07220406035106494,
           "main_net_inflow": -21918900.0,
           "shared_sectors": [
             "新能源汽车",
@@ -62825,7 +62825,7 @@
       "open_times": null,
       "turnover": 304090300,
       "volume": 32398365,
-      "turnover_ratio": 0.03976629658367926,
+      "turnover_ratio": 0.05146370970918868,
       "main_net_inflow": 14527500.0,
       "concepts": [
         "融资融券",
@@ -63730,7 +63730,7 @@
           "board": "首板",
           "pct": 9.997,
           "turnover": 600840650,
-          "turnover_ratio": 0.018414296356737025,
+          "turnover_ratio": 0.05076373893147167,
           "main_net_inflow": -59919300.0,
           "shared_sectors": [
             "高端装备"
@@ -63743,7 +63743,7 @@
           "board": "首板",
           "pct": 10.0204,
           "turnover": 96826724,
-          "turnover_ratio": 0.006022058823529412,
+          "turnover_ratio": 0.03367205882352941,
           "main_net_inflow": -14812300.0,
           "shared_sectors": [
             "中俄贸易概念"
@@ -63753,7 +63753,7 @@
       "main_sector": [
         "高端装备",
         "中俄贸易概念",
-        "数字经济"
+        "新型工业化"
       ]
     },
     {
@@ -63772,7 +63772,7 @@
       "open_times": 1,
       "turnover": 221105670,
       "volume": 5428921,
-      "turnover_ratio": 0.011067530611742097,
+      "turnover_ratio": 0.01337535046441154,
       "main_net_inflow": -30653300.0,
       "concepts": [
         "融资融券",
@@ -64257,8 +64257,8 @@
           "turnover_ratio": 0.10941268281537657,
           "main_net_inflow": -15442000.0,
           "shared_sectors": [
-            "智慧城市",
-            "云计算"
+            "云计算",
+            "智慧城市"
           ]
         },
         {
@@ -64268,11 +64268,11 @@
           "board": "首板",
           "pct": 9.8039,
           "turnover": 408523350,
-          "turnover_ratio": 0.11996190173611701,
+          "turnover_ratio": 0.17851277420320477,
           "main_net_inflow": 50096300.0,
           "shared_sectors": [
-            "智慧城市",
-            "云计算"
+            "云计算",
+            "智慧城市"
           ]
         },
         {
@@ -64282,11 +64282,11 @@
           "board": "首板",
           "pct": 10.0583,
           "turnover": 1099297210,
-          "turnover_ratio": 0.15098609706101151,
+          "turnover_ratio": 0.12814731344761973,
           "main_net_inflow": 168000000.0,
           "shared_sectors": [
-            "智慧城市",
-            "云计算"
+            "云计算",
+            "智慧城市"
           ]
         },
         {
@@ -64296,11 +64296,11 @@
           "board": "首板",
           "pct": 10.0067,
           "turnover": 875583750,
-          "turnover_ratio": 0.042783790549382195,
+          "turnover_ratio": 0.07450830237501516,
           "main_net_inflow": 109000000.00000001,
           "shared_sectors": [
-            "智慧城市",
-            "云计算"
+            "云计算",
+            "智慧城市"
           ]
         },
         {
@@ -64313,8 +64313,8 @@
           "turnover_ratio": 0.07553198615380875,
           "main_net_inflow": -82122500.0,
           "shared_sectors": [
-            "云计算",
-            "阿里巴巴概念"
+            "阿里巴巴概念",
+            "云计算"
           ]
         },
         {
@@ -64327,8 +64327,8 @@
           "turnover_ratio": 0.057734115072899723,
           "main_net_inflow": 69050000.0,
           "shared_sectors": [
-            "智慧城市",
-            "云计算"
+            "云计算",
+            "智慧城市"
           ]
         },
         {
@@ -64338,7 +64338,7 @@
           "board": "首板",
           "pct": 9.9678,
           "turnover": 427690500,
-          "turnover_ratio": 0.011328663996049947,
+          "turnover_ratio": 0.04524559803685728,
           "main_net_inflow": 114999999.99999999,
           "shared_sectors": [
             "智慧城市",
@@ -64352,11 +64352,11 @@
           "board": "首板",
           "pct": 10,
           "turnover": 713251540,
-          "turnover_ratio": 0.011897897068567274,
+          "turnover_ratio": 0.027376133014515355,
           "main_net_inflow": -6781799.999999999,
           "shared_sectors": [
-            "智慧城市",
-            "云计算"
+            "云计算",
+            "智慧城市"
           ]
         }
       ],
@@ -64382,7 +64382,7 @@
       "open_times": null,
       "turnover": 80987152,
       "volume": 5392900,
-      "turnover_ratio": 0.012498039377553968,
+      "turnover_ratio": 0.022259875345688695,
       "main_net_inflow": -10195100.0,
       "concepts": [
         "人民币贬值受益",
@@ -64914,7 +64914,7 @@
           "board": "2连板",
           "pct": 9.9665,
           "turnover": 701409530,
-          "turnover_ratio": 0.038914016606982696,
+          "turnover_ratio": 0.0784854467647157,
           "main_net_inflow": 107000000.0,
           "shared_sectors": [
             "人民币贬值受益"
@@ -64927,7 +64927,7 @@
           "board": "首板",
           "pct": 10,
           "turnover": 130530782,
-          "turnover_ratio": 0.1628,
+          "turnover_ratio": 0.1644825,
           "main_net_inflow": -21116400.0,
           "shared_sectors": [
             "同花顺全A(沪深)"
@@ -64940,7 +64940,7 @@
           "board": "首板",
           "pct": 10.0855,
           "turnover": 214370760,
-          "turnover_ratio": 0.028871411569047132,
+          "turnover_ratio": 0.02112395863768991,
           "main_net_inflow": -7747300.0,
           "shared_sectors": [
             "人民币贬值受益"
@@ -64950,7 +64950,7 @@
       "main_sector": [
         "人民币贬值受益",
         "同花顺全A(沪深)",
-        "同花顺全A(沪深京)"
+        "股东户数增加"
       ]
     },
     {
@@ -64969,7 +64969,7 @@
       "open_times": null,
       "turnover": 480725070,
       "volume": 21374083,
-      "turnover_ratio": 0.2289821407043264,
+      "turnover_ratio": 0.09240848881125137,
       "main_net_inflow": -35790500.0,
       "concepts": [
         "移动支付",
@@ -65476,12 +65476,12 @@
           "board": "首板",
           "pct": 9.8039,
           "turnover": 408523350,
-          "turnover_ratio": 0.11996190173611701,
+          "turnover_ratio": 0.17851277420320477,
           "main_net_inflow": 50096300.0,
           "shared_sectors": [
             "云计算",
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -65491,12 +65491,12 @@
           "board": "首板",
           "pct": 10.0067,
           "turnover": 875583750,
-          "turnover_ratio": 0.042783790549382195,
+          "turnover_ratio": 0.07450830237501516,
           "main_net_inflow": 109000000.00000001,
           "shared_sectors": [
             "云计算",
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -65509,8 +65509,8 @@
           "turnover_ratio": 0.13947723697547593,
           "main_net_inflow": -74995800.0,
           "shared_sectors": [
-            "智慧城市",
             "网络安全",
+            "智慧城市",
             "移动支付"
           ]
         },
@@ -65525,8 +65525,8 @@
           "main_net_inflow": 69050000.0,
           "shared_sectors": [
             "云计算",
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -65536,12 +65536,12 @@
           "board": "首板",
           "pct": 10,
           "turnover": 713251540,
-          "turnover_ratio": 0.011897897068567274,
+          "turnover_ratio": 0.027376133014515355,
           "main_net_inflow": -6781799.999999999,
           "shared_sectors": [
             "云计算",
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -65551,12 +65551,12 @@
           "board": "首板",
           "pct": 20.0086,
           "turnover": 401182190,
-          "turnover_ratio": 0.05193518926091519,
+          "turnover_ratio": 0.07233121448188189,
           "main_net_inflow": -268000000.00000003,
           "shared_sectors": [
             "云计算",
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -65569,8 +65569,8 @@
           "turnover_ratio": 0.10941268281537657,
           "main_net_inflow": -15442000.0,
           "shared_sectors": [
-            "智慧城市",
-            "云计算"
+            "云计算",
+            "智慧城市"
           ]
         },
         {
@@ -65580,11 +65580,11 @@
           "board": "首板",
           "pct": 9.984,
           "turnover": 4497119600,
-          "turnover_ratio": 0.04226500852462073,
+          "turnover_ratio": 0.10404271586125947,
           "main_net_inflow": 581000000.0,
           "shared_sectors": [
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         }
       ],
@@ -65610,7 +65610,7 @@
       "open_times": null,
       "turnover": 105719403,
       "volume": 3502170,
-      "turnover_ratio": 0.03793486494493906,
+      "turnover_ratio": 0.09777645579060348,
       "main_net_inflow": 4682900.0,
       "concepts": [
         "融资融券",
@@ -66057,11 +66057,11 @@
           "board": "首板",
           "pct": 9.9963,
           "turnover": 126840685,
-          "turnover_ratio": 0.07164061111713078,
+          "turnover_ratio": 0.18721239570917758,
           "main_net_inflow": -26047300.0,
           "shared_sectors": [
-            "注册制次新股",
-            "新股与次新股"
+            "新股与次新股",
+            "注册制次新股"
           ]
         },
         {
@@ -66150,7 +66150,7 @@
           "board": "首板",
           "pct": 9.8039,
           "turnover": 408523350,
-          "turnover_ratio": 0.11996190173611701,
+          "turnover_ratio": 0.17851277420320477,
           "main_net_inflow": 50096300.0,
           "shared_sectors": [
             "新能源汽车"
@@ -66159,8 +66159,8 @@
       ],
       "main_sector": [
         "新能源汽车",
-        "注册制次新股",
-        "汽车电子"
+        "汽车电子",
+        "新股与次新股"
       ]
     },
     {
@@ -66179,7 +66179,7 @@
       "open_times": 1,
       "turnover": 475829560,
       "volume": 39278583,
-      "turnover_ratio": 0.04108664248704663,
+      "turnover_ratio": 0.05087899352331606,
       "main_net_inflow": -4501200.0,
       "concepts": [
         "融资融券",
@@ -66904,7 +66904,7 @@
           "board": "首板",
           "pct": 10.023,
           "turnover": 142582930,
-          "turnover_ratio": 0.03104369350317609,
+          "turnover_ratio": 0.037626952841583905,
           "main_net_inflow": -8235100.0,
           "shared_sectors": [
             "无人机"
@@ -66930,7 +66930,7 @@
           "board": "首板",
           "pct": 9.9959,
           "turnover": 117958246,
-          "turnover_ratio": 0.02524821305627604,
+          "turnover_ratio": 0.010966359599724605,
           "main_net_inflow": -64811700.0,
           "shared_sectors": [
             "无人机"
@@ -66958,7 +66958,7 @@
       "open_times": null,
       "turnover": 242856060,
       "volume": 18827100,
-      "turnover_ratio": 0.018260044042391364,
+      "turnover_ratio": 0.05629706795770256,
       "main_net_inflow": 1384000.0,
       "concepts": [
         "融资融券",
@@ -67685,7 +67685,7 @@
           "board": "首板",
           "pct": 10.0095,
           "turnover": 721543160,
-          "turnover_ratio": 0.01894851508916879,
+          "turnover_ratio": 0.069244370480732,
           "main_net_inflow": -49558800.0,
           "shared_sectors": [
             "腾讯概念",
@@ -67699,7 +67699,7 @@
           "board": "首板",
           "pct": 9.9809,
           "turnover": 108773388,
-          "turnover_ratio": 0.01941476340252139,
+          "turnover_ratio": 0.02958723657438321,
           "main_net_inflow": -22145700.0,
           "shared_sectors": [
             "腾讯概念",
@@ -67713,7 +67713,7 @@
           "board": "首板",
           "pct": 9.9963,
           "turnover": 126840685,
-          "turnover_ratio": 0.07164061111713078,
+          "turnover_ratio": 0.18721239570917758,
           "main_net_inflow": -26047300.0,
           "shared_sectors": [
             "智能物流"
@@ -67807,7 +67807,7 @@
       "open_times": 1,
       "turnover": 88334198,
       "volume": 3333580,
-      "turnover_ratio": 0.0096980014803849,
+      "turnover_ratio": 0.03084363434492968,
       "main_net_inflow": 8700700.0,
       "concepts": [
         "新能源汽车",
@@ -68450,7 +68450,7 @@
           "board": "首板",
           "pct": 10.0015,
           "turnover": 1545684800,
-          "turnover_ratio": 0.054595757194654294,
+          "turnover_ratio": 0.04676137016530019,
           "main_net_inflow": -49014000.0,
           "shared_sectors": [
             "新能源汽车",
@@ -68493,7 +68493,7 @@
           "board": "首板",
           "pct": 9.9879,
           "turnover": 437316450,
-          "turnover_ratio": 0.08367072525834944,
+          "turnover_ratio": 0.07220406035106494,
           "main_net_inflow": -21918900.0,
           "shared_sectors": [
             "新能源汽车",
@@ -68507,11 +68507,11 @@
           "board": "首板",
           "pct": 10.008,
           "turnover": 2413609800,
-          "turnover_ratio": 0.12563606182765857,
+          "turnover_ratio": 0.1507558719886862,
           "main_net_inflow": -137000000.0,
           "shared_sectors": [
-            "华为概念",
-            "机器人概念"
+            "机器人概念",
+            "华为概念"
           ]
         }
       ],
@@ -68537,7 +68537,7 @@
       "open_times": 1,
       "turnover": 437316450,
       "volume": 16667485,
-      "turnover_ratio": 0.08367072525834944,
+      "turnover_ratio": 0.07220406035106494,
       "main_net_inflow": -21918900.0,
       "concepts": [
         "新能源汽车",
@@ -69452,7 +69452,7 @@
           "board": "首板",
           "pct": 10,
           "turnover": 130530782,
-          "turnover_ratio": 0.1628,
+          "turnover_ratio": 0.1644825,
           "main_net_inflow": -21116400.0,
           "shared_sectors": [
             "农机",
@@ -69508,7 +69508,7 @@
           "board": "首板",
           "pct": 10.0015,
           "turnover": 1545684800,
-          "turnover_ratio": 0.054595757194654294,
+          "turnover_ratio": 0.04676137016530019,
           "main_net_inflow": -49014000.0,
           "shared_sectors": [
             "新能源汽车",
@@ -69522,7 +69522,7 @@
           "board": "首板",
           "pct": 10,
           "turnover": 88334198,
-          "turnover_ratio": 0.0096980014803849,
+          "turnover_ratio": 0.03084363434492968,
           "main_net_inflow": 8700700.0,
           "shared_sectors": [
             "新能源汽车",
@@ -69552,7 +69552,7 @@
       "open_times": null,
       "turnover": 233395040,
       "volume": 7331200,
-      "turnover_ratio": 0.07598297966401414,
+      "turnover_ratio": 0.054017094017094015,
       "main_net_inflow": -1473700.0,
       "concepts": [
         "旅游概念",
@@ -70043,7 +70043,7 @@
           "board": "2连板",
           "pct": 10.0592,
           "turnover": 78377268,
-          "turnover_ratio": 0.03605493154818622,
+          "turnover_ratio": 0.01583232005190912,
           "main_net_inflow": -65589000.0,
           "shared_sectors": [
             "旅游概念"
@@ -70056,7 +70056,7 @@
           "board": "2连板",
           "pct": 10.0267,
           "turnover": 1316279810,
-          "turnover_ratio": 0.10567843879501786,
+          "turnover_ratio": 0.15335062592541113,
           "main_net_inflow": -180000000.0,
           "shared_sectors": [
             "旅游概念"
@@ -70082,7 +70082,7 @@
           "board": "2连板",
           "pct": 9.9665,
           "turnover": 701409530,
-          "turnover_ratio": 0.038914016606982696,
+          "turnover_ratio": 0.0784854467647157,
           "main_net_inflow": 107000000.0,
           "shared_sectors": [
             "机器人概念"
@@ -70095,7 +70095,7 @@
           "board": "首板",
           "pct": 9.9448,
           "turnover": 67276484,
-          "turnover_ratio": 0.01239890218959256,
+          "turnover_ratio": 0.02319672211425333,
           "main_net_inflow": -21557300.0,
           "shared_sectors": [
             "雄安新区"
@@ -70150,7 +70150,7 @@
       "open_times": null,
       "turnover": 143127730,
       "volume": 19546401,
-      "turnover_ratio": 0.042285197745651815,
+      "turnover_ratio": 0.03429757046055814,
       "main_net_inflow": -476599.99999999994,
       "concepts": [
         "物联网",
@@ -70929,7 +70929,7 @@
           "board": "首板",
           "pct": 9.9849,
           "turnover": 1941809700,
-          "turnover_ratio": 0.206448416971569,
+          "turnover_ratio": 0.14244611705038607,
           "main_net_inflow": -125000000.0,
           "shared_sectors": [
             "智慧城市",
@@ -70957,7 +70957,7 @@
           "board": "首板",
           "pct": 10.0583,
           "turnover": 1099297210,
-          "turnover_ratio": 0.15098609706101151,
+          "turnover_ratio": 0.12814731344761973,
           "main_net_inflow": 168000000.0,
           "shared_sectors": [
             "智慧城市",
@@ -70971,7 +70971,7 @@
           "board": "首板",
           "pct": 10.0067,
           "turnover": 875583750,
-          "turnover_ratio": 0.042783790549382195,
+          "turnover_ratio": 0.07450830237501516,
           "main_net_inflow": 109000000.00000001,
           "shared_sectors": [
             "智慧城市",
@@ -71015,7 +71015,7 @@
       "open_times": null,
       "turnover": 117958246,
       "volume": 4483799,
-      "turnover_ratio": 0.02524821305627604,
+      "turnover_ratio": 0.010966359599724605,
       "main_net_inflow": -64811700.0,
       "concepts": [
         "安防",
@@ -71494,7 +71494,7 @@
           "board": "2连板",
           "pct": 9.9665,
           "turnover": 701409530,
-          "turnover_ratio": 0.038914016606982696,
+          "turnover_ratio": 0.0784854467647157,
           "main_net_inflow": 107000000.0,
           "shared_sectors": [
             "机器人概念"
@@ -71562,7 +71562,7 @@
       "open_times": 3,
       "turnover": 96826724,
       "volume": 4579400,
-      "turnover_ratio": 0.006022058823529412,
+      "turnover_ratio": 0.03367205882352941,
       "main_net_inflow": -14812300.0,
       "concepts": [
         "智能医疗",
@@ -72219,11 +72219,11 @@
           "board": "首板",
           "pct": 9.9802,
           "turnover": 914113160,
-          "turnover_ratio": 0.02593104158061258,
+          "turnover_ratio": 0.05463446218466791,
           "main_net_inflow": 133000000.0,
           "shared_sectors": [
-            "智能医疗",
-            "医疗器械概念"
+            "医疗器械概念",
+            "智能医疗"
           ]
         },
         {
@@ -72233,11 +72233,11 @@
           "board": "首板",
           "pct": 9.9727,
           "turnover": 242492780,
-          "turnover_ratio": 0.03060425730949396,
+          "turnover_ratio": 0.05098001166463016,
           "main_net_inflow": 8280400.0,
           "shared_sectors": [
-            "智能医疗",
-            "医疗器械概念"
+            "医疗器械概念",
+            "智能医疗"
           ]
         },
         {
@@ -72273,7 +72273,7 @@
           "board": "2连板",
           "pct": 9.9665,
           "turnover": 701409530,
-          "turnover_ratio": 0.038914016606982696,
+          "turnover_ratio": 0.0784854467647157,
           "main_net_inflow": 107000000.0,
           "shared_sectors": [
             "机器人概念"
@@ -72341,7 +72341,7 @@
       "open_times": 1,
       "turnover": 295033100,
       "volume": 4425740,
-      "turnover_ratio": 0.022188246464131253,
+      "turnover_ratio": 0.02902431315298868,
       "main_net_inflow": -46794300.0,
       "concepts": [
         "智慧城市",
@@ -73017,7 +73017,7 @@
           "board": "首板",
           "pct": 9.9678,
           "turnover": 427690500,
-          "turnover_ratio": 0.011328663996049947,
+          "turnover_ratio": 0.04524559803685728,
           "main_net_inflow": 114999999.99999999,
           "shared_sectors": [
             "智慧城市",
@@ -73031,7 +73031,7 @@
           "board": "首板",
           "pct": 9.9974,
           "turnover": 221105670,
-          "turnover_ratio": 0.011067530611742097,
+          "turnover_ratio": 0.01337535046441154,
           "main_net_inflow": -30653300.0,
           "shared_sectors": [
             "智慧城市",
@@ -73084,7 +73084,7 @@
           "board": "3连板",
           "pct": 10.0559,
           "turnover": 200588380,
-          "turnover_ratio": 0.11515714563322377,
+          "turnover_ratio": 0.11726637306828158,
           "main_net_inflow": -9490200.0,
           "shared_sectors": [
             "光伏概念"
@@ -73126,7 +73126,7 @@
       "open_times": 5,
       "turnover": 108773388,
       "volume": 4814328,
-      "turnover_ratio": 0.01941476340252139,
+      "turnover_ratio": 0.02958723657438321,
       "main_net_inflow": -22145700.0,
       "concepts": [
         "互联网金融",
@@ -73561,8 +73561,8 @@
           "turnover_ratio": 0.017545453090855333,
           "main_net_inflow": 260000000.0,
           "shared_sectors": [
-            "互联网金融",
             "阿里巴巴概念",
+            "互联网金融",
             "机器人概念"
           ]
         },
@@ -73590,8 +73590,8 @@
           "turnover_ratio": 0.05991403473317725,
           "main_net_inflow": 60077299.99999999,
           "shared_sectors": [
-            "腾讯概念",
-            "阿里巴巴概念"
+            "阿里巴巴概念",
+            "腾讯概念"
           ]
         },
         {
@@ -73618,8 +73618,8 @@
           "turnover_ratio": 0.07553198615380875,
           "main_net_inflow": -82122500.0,
           "shared_sectors": [
-            "互联网金融",
-            "阿里巴巴概念"
+            "阿里巴巴概念",
+            "互联网金融"
           ]
         },
         {
@@ -73629,7 +73629,7 @@
           "board": "首板",
           "pct": 9.9678,
           "turnover": 427690500,
-          "turnover_ratio": 0.011328663996049947,
+          "turnover_ratio": 0.04524559803685728,
           "main_net_inflow": 114999999.99999999,
           "shared_sectors": [
             "互联网金融",
@@ -73643,11 +73643,11 @@
           "board": "首板",
           "pct": 9.9704,
           "turnover": 185174300,
-          "turnover_ratio": 0.08221335224611934,
+          "turnover_ratio": 0.03724688928137095,
           "main_net_inflow": -742600.0,
           "shared_sectors": [
-            "互联网金融",
-            "阿里巴巴概念"
+            "阿里巴巴概念",
+            "互联网金融"
           ]
         },
         {
@@ -73657,7 +73657,7 @@
           "board": "首板",
           "pct": 10.0095,
           "turnover": 721543160,
-          "turnover_ratio": 0.01894851508916879,
+          "turnover_ratio": 0.069244370480732,
           "main_net_inflow": -49558800.0,
           "shared_sectors": [
             "腾讯概念",
@@ -73687,7 +73687,7 @@
       "open_times": 4,
       "turnover": 2413609800,
       "volume": 44997409,
-      "turnover_ratio": 0.12563606182765857,
+      "turnover_ratio": 0.1507558719886862,
       "main_net_inflow": -137000000.0,
       "concepts": [
         "苹果概念",
@@ -74953,11 +74953,11 @@
           "board": "首板",
           "pct": 10,
           "turnover": 88334198,
-          "turnover_ratio": 0.0096980014803849,
+          "turnover_ratio": 0.03084363434492968,
           "main_net_inflow": 8700700.0,
           "shared_sectors": [
-            "华为概念",
-            "机器人概念"
+            "机器人概念",
+            "华为概念"
           ]
         },
         {
@@ -74980,7 +74980,7 @@
           "board": "3连板",
           "pct": 10.0559,
           "turnover": 200588380,
-          "turnover_ratio": 0.11515714563322377,
+          "turnover_ratio": 0.11726637306828158,
           "main_net_inflow": -9490200.0,
           "shared_sectors": [
             "专精特新"
@@ -75006,7 +75006,7 @@
           "board": "2连板",
           "pct": 9.9665,
           "turnover": 701409530,
-          "turnover_ratio": 0.038914016606982696,
+          "turnover_ratio": 0.0784854467647157,
           "main_net_inflow": 107000000.0,
           "shared_sectors": [
             "机器人概念"
@@ -75042,7 +75042,7 @@
       "main_sector": [
         "机器人概念",
         "苹果概念",
-        "华为概念"
+        "专精特新"
       ]
     },
     {
@@ -75061,7 +75061,7 @@
       "open_times": 1,
       "turnover": 508947200,
       "volume": 30273526,
-      "turnover_ratio": 0.053156938433553826,
+      "turnover_ratio": 0.06811543341485571,
       "main_net_inflow": -57471100.0,
       "concepts": [
         "文化传媒概念",
@@ -75797,7 +75797,7 @@
           "board": "首板",
           "pct": 9.98,
           "turnover": 1002289840,
-          "turnover_ratio": 0.13552098053752168,
+          "turnover_ratio": 0.17113186402131816,
           "main_net_inflow": 14980900.0,
           "shared_sectors": [
             "国企改革"
@@ -75810,7 +75810,7 @@
           "board": "首板",
           "pct": 10.1266,
           "turnover": 2116530900,
-          "turnover_ratio": 0.04214649832244208,
+          "turnover_ratio": 0.08615377799829332,
           "main_net_inflow": 146000000.0,
           "shared_sectors": [
             "文化传媒概念"
@@ -75823,7 +75823,7 @@
           "board": "首板",
           "pct": 10,
           "turnover": 129103600,
-          "turnover_ratio": 0.03202225766835496,
+          "turnover_ratio": 0.07025091101858229,
           "main_net_inflow": 25953300.0,
           "shared_sectors": [
             "国企改革"
@@ -75836,7 +75836,7 @@
           "board": "首板",
           "pct": 10.0448,
           "turnover": 135854410,
-          "turnover_ratio": 0.03254718337059121,
+          "turnover_ratio": 0.04783080052423052,
           "main_net_inflow": -49404900.0,
           "shared_sectors": [
             "文化传媒概念"
@@ -75875,7 +75875,7 @@
           "board": "首板",
           "pct": 10,
           "turnover": 16658959,
-          "turnover_ratio": 0.0032641201585063453,
+          "turnover_ratio": 0.003940789904050828,
           "main_net_inflow": -13088300.0,
           "shared_sectors": [
             "文化传媒概念"
@@ -75904,7 +75904,7 @@
       "open_times": null,
       "turnover": 401182190,
       "volume": 7375115,
-      "turnover_ratio": 0.05193518926091519,
+      "turnover_ratio": 0.07233121448188189,
       "main_net_inflow": -268000000.00000003,
       "concepts": [
         "物联网",
@@ -76446,13 +76446,13 @@
           "board": "首板",
           "pct": 10.0067,
           "turnover": 875583750,
-          "turnover_ratio": 0.042783790549382195,
+          "turnover_ratio": 0.07450830237501516,
           "main_net_inflow": 109000000.00000001,
           "shared_sectors": [
-            "物联网",
             "云计算",
+            "网络安全",
             "智慧城市",
-            "网络安全"
+            "物联网"
           ]
         },
         {
@@ -76465,9 +76465,9 @@
           "turnover_ratio": 0.10941268281537657,
           "main_net_inflow": -15442000.0,
           "shared_sectors": [
-            "物联网",
+            "云计算",
             "智慧城市",
-            "云计算"
+            "物联网"
           ]
         },
         {
@@ -76477,12 +76477,12 @@
           "board": "首板",
           "pct": 9.9849,
           "turnover": 1941809700,
-          "turnover_ratio": 0.206448416971569,
+          "turnover_ratio": 0.14244611705038607,
           "main_net_inflow": -125000000.0,
           "shared_sectors": [
-            "物联网",
+            "网络安全",
             "智慧城市",
-            "网络安全"
+            "物联网"
           ]
         },
         {
@@ -76492,12 +76492,12 @@
           "board": "首板",
           "pct": 9.8039,
           "turnover": 408523350,
-          "turnover_ratio": 0.11996190173611701,
+          "turnover_ratio": 0.17851277420320477,
           "main_net_inflow": 50096300.0,
           "shared_sectors": [
             "云计算",
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -76507,12 +76507,12 @@
           "board": "首板",
           "pct": 10.0583,
           "turnover": 1099297210,
-          "turnover_ratio": 0.15098609706101151,
+          "turnover_ratio": 0.12814731344761973,
           "main_net_inflow": 168000000.0,
           "shared_sectors": [
-            "物联网",
+            "云计算",
             "智慧城市",
-            "云计算"
+            "物联网"
           ]
         },
         {
@@ -76525,9 +76525,9 @@
           "turnover_ratio": 0.13947723697547593,
           "main_net_inflow": -74995800.0,
           "shared_sectors": [
-            "物联网",
+            "网络安全",
             "智慧城市",
-            "网络安全"
+            "物联网"
           ]
         },
         {
@@ -76541,8 +76541,8 @@
           "main_net_inflow": 69050000.0,
           "shared_sectors": [
             "云计算",
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -76552,12 +76552,12 @@
           "board": "首板",
           "pct": 10,
           "turnover": 713251540,
-          "turnover_ratio": 0.011897897068567274,
+          "turnover_ratio": 0.027376133014515355,
           "main_net_inflow": -6781799.999999999,
           "shared_sectors": [
             "云计算",
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         }
       ],
@@ -76583,7 +76583,7 @@
       "open_times": 2,
       "turnover": 1533966400,
       "volume": 14681044,
-      "turnover_ratio": 0.012047574977672245,
+      "turnover_ratio": 0.06884925352691566,
       "main_net_inflow": -98686000.0,
       "concepts": [
         "融资融券",
@@ -77648,8 +77648,8 @@
           "turnover_ratio": 0.048230632620648466,
           "main_net_inflow": 5931200.0,
           "shared_sectors": [
-            "人工智能",
-            "智能医疗"
+            "智能医疗",
+            "人工智能"
           ]
         },
         {
@@ -77662,8 +77662,8 @@
           "turnover_ratio": 0.104290844725587,
           "main_net_inflow": 141000000.0,
           "shared_sectors": [
-            "人工智能",
-            "智能医疗"
+            "智能医疗",
+            "人工智能"
           ]
         },
         {
@@ -77673,11 +77673,11 @@
           "board": "首板",
           "pct": 9.9727,
           "turnover": 242492780,
-          "turnover_ratio": 0.03060425730949396,
+          "turnover_ratio": 0.05098001166463016,
           "main_net_inflow": 8280400.0,
           "shared_sectors": [
-            "人工智能",
-            "智能医疗"
+            "智能医疗",
+            "人工智能"
           ]
         },
         {
@@ -77687,11 +77687,11 @@
           "board": "首板",
           "pct": 20,
           "turnover": 1155332490,
-          "turnover_ratio": 0.10568425597540002,
+          "turnover_ratio": 0.1419302988625744,
           "main_net_inflow": 156000000.0,
           "shared_sectors": [
-            "CRO概念",
-            "智能医疗"
+            "智能医疗",
+            "CRO概念"
           ]
         },
         {
@@ -77714,7 +77714,7 @@
           "board": "3连板",
           "pct": 10.0559,
           "turnover": 200588380,
-          "turnover_ratio": 0.11515714563322377,
+          "turnover_ratio": 0.11726637306828158,
           "main_net_inflow": -9490200.0,
           "shared_sectors": [
             "专精特新"
@@ -77727,7 +77727,7 @@
           "board": "首板",
           "pct": 9.9802,
           "turnover": 914113160,
-          "turnover_ratio": 0.02593104158061258,
+          "turnover_ratio": 0.05463446218466791,
           "main_net_inflow": 133000000.0,
           "shared_sectors": [
             "智能医疗"
@@ -77769,7 +77769,7 @@
       "open_times": null,
       "turnover": 1155332490,
       "volume": 9923405,
-      "turnover_ratio": 0.10568425597540002,
+      "turnover_ratio": 0.1419302988625744,
       "main_net_inflow": 156000000.0,
       "concepts": [
         "融资融券",
@@ -78699,11 +78699,11 @@
           "board": "首板",
           "pct": 20,
           "turnover": 1533966400,
-          "turnover_ratio": 0.012047574977672245,
+          "turnover_ratio": 0.06884925352691566,
           "main_net_inflow": -98686000.0,
           "shared_sectors": [
-            "CRO概念",
-            "智能医疗"
+            "智能医疗",
+            "CRO概念"
           ]
         },
         {
@@ -78726,7 +78726,7 @@
           "board": "首板",
           "pct": 9.9802,
           "turnover": 914113160,
-          "turnover_ratio": 0.02593104158061258,
+          "turnover_ratio": 0.05463446218466791,
           "main_net_inflow": 133000000.0,
           "shared_sectors": [
             "智能医疗"
@@ -78752,7 +78752,7 @@
           "board": "首板",
           "pct": 10.023,
           "turnover": 142582930,
-          "turnover_ratio": 0.03104369350317609,
+          "turnover_ratio": 0.037626952841583905,
           "main_net_inflow": -8235100.0,
           "shared_sectors": [
             "智能医疗"
@@ -78794,7 +78794,7 @@
       "open_times": 2,
       "turnover": 376986510,
       "volume": 21925171,
-      "turnover_ratio": 0.02918950526236844,
+      "turnover_ratio": 0.05481155721106972,
       "main_net_inflow": -83136400.0,
       "concepts": [
         "融资融券",
@@ -79331,7 +79331,7 @@
           "board": "首板",
           "pct": 9.9849,
           "turnover": 1941809700,
-          "turnover_ratio": 0.206448416971569,
+          "turnover_ratio": 0.14244611705038607,
           "main_net_inflow": -125000000.0,
           "shared_sectors": [
             "网络安全",
@@ -79346,11 +79346,11 @@
           "board": "首板",
           "pct": 9.984,
           "turnover": 4497119600,
-          "turnover_ratio": 0.04226500852462073,
+          "turnover_ratio": 0.10404271586125947,
           "main_net_inflow": 581000000.0,
           "shared_sectors": [
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -79360,11 +79360,11 @@
           "board": "首板",
           "pct": 9.8039,
           "turnover": 408523350,
-          "turnover_ratio": 0.11996190173611701,
+          "turnover_ratio": 0.17851277420320477,
           "main_net_inflow": 50096300.0,
           "shared_sectors": [
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -79377,8 +79377,8 @@
           "turnover_ratio": 0.007852107749913415,
           "main_net_inflow": -5699000.0,
           "shared_sectors": [
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -79388,11 +79388,11 @@
           "board": "首板",
           "pct": 10.0067,
           "turnover": 875583750,
-          "turnover_ratio": 0.042783790549382195,
+          "turnover_ratio": 0.07450830237501516,
           "main_net_inflow": 109000000.00000001,
           "shared_sectors": [
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -79402,7 +79402,7 @@
           "board": "首板",
           "pct": 10.0235,
           "turnover": 1005092500,
-          "turnover_ratio": 0.04855997897627197,
+          "turnover_ratio": 0.06237886312796009,
           "main_net_inflow": -277000000.0,
           "shared_sectors": [
             "网络安全",
@@ -79419,8 +79419,8 @@
           "turnover_ratio": 0.05925706342995979,
           "main_net_inflow": -42702400.0,
           "shared_sectors": [
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         },
         {
@@ -79433,8 +79433,8 @@
           "turnover_ratio": 0.13947723697547593,
           "main_net_inflow": -74995800.0,
           "shared_sectors": [
-            "智慧城市",
-            "网络安全"
+            "网络安全",
+            "智慧城市"
           ]
         }
       ],
@@ -79460,7 +79460,7 @@
       "open_times": 2,
       "turnover": 469922830,
       "volume": 8590035,
-      "turnover_ratio": 0.09033094018831887,
+      "turnover_ratio": 0.05104685834697742,
       "main_net_inflow": -71932300.0,
       "concepts": [
         "物联网",
@@ -79922,11 +79922,11 @@
           "board": "首板",
           "pct": 9.9849,
           "turnover": 1941809700,
-          "turnover_ratio": 0.206448416971569,
+          "turnover_ratio": 0.14244611705038607,
           "main_net_inflow": -125000000.0,
           "shared_sectors": [
-            "物联网",
-            "网络安全"
+            "网络安全",
+            "物联网"
           ]
         },
         {
@@ -79936,11 +79936,11 @@
           "board": "首板",
           "pct": 10.0301,
           "turnover": 1029942420,
-          "turnover_ratio": 0.1368576951585428,
+          "turnover_ratio": 0.15976393803455777,
           "main_net_inflow": 209000000.0,
           "shared_sectors": [
-            "物联网",
-            "网络安全"
+            "网络安全",
+            "物联网"
           ]
         },
         {
@@ -79950,11 +79950,11 @@
           "board": "首板",
           "pct": 10.0067,
           "turnover": 875583750,
-          "turnover_ratio": 0.042783790549382195,
+          "turnover_ratio": 0.07450830237501516,
           "main_net_inflow": 109000000.00000001,
           "shared_sectors": [
-            "物联网",
-            "网络安全"
+            "网络安全",
+            "物联网"
           ]
         },
         {
@@ -79967,8 +79967,8 @@
           "turnover_ratio": 0.13947723697547593,
           "main_net_inflow": -74995800.0,
           "shared_sectors": [
-            "物联网",
-            "网络安全"
+            "网络安全",
+            "物联网"
           ]
         },
         {
@@ -79981,8 +79981,8 @@
           "turnover_ratio": 0.017545453090855333,
           "main_net_inflow": 260000000.0,
           "shared_sectors": [
-            "网络安全",
-            "阿里巴巴概念"
+            "阿里巴巴概念",
+            "网络安全"
           ]
         },
         {
@@ -79992,11 +79992,11 @@
           "board": "首板",
           "pct": 20.0086,
           "turnover": 401182190,
-          "turnover_ratio": 0.05193518926091519,
+          "turnover_ratio": 0.07233121448188189,
           "main_net_inflow": -268000000.00000003,
           "shared_sectors": [
-            "物联网",
-            "网络安全"
+            "网络安全",
+            "物联网"
           ]
         },
         {
