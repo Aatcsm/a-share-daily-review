@@ -12,6 +12,13 @@ import urllib.request
 import urllib.parse
 from datetime import datetime, timezone, timedelta
 
+# 游资席位映射库（知名游资别名/席位 → 风格/手法）
+try:
+    from hot_money_seats import annotate_alias, annotate_seat
+except ImportError:
+    annotate_alias = lambda x: None
+    annotate_seat = lambda x: None
+
 BASE_URL = "https://fuyao.aicubes.cn"
 SH_TZ = timezone(timedelta(hours=8))
 
@@ -256,34 +263,8 @@ def analyze():
     out["sector_top_gainers"] = sector_rows[:15]
     out["sector_top_losers"] = sector_rows[-15:][::-1]
 
-    # ============ 6. 龙虎榜 ============
-    dt = raw.get("dragon_tiger_all") or {}
-    dt_items = dt.get("stock_items", [])
-    # 按净买入排序取前10
-    dt_sorted = sorted(dt_items, key=lambda x: -(x.get("net_value") or 0))[:10]
-    out["dragon_tiger"] = {
-        "trade_date": dt.get("trade_date"),
-        "stock_count": dt.get("stock_count"),
-        "top_net_buy": [
-            {
-                "name": it.get("name"),
-                "ticker": it.get("ticker"),
-                "net_value": it.get("net_value"),
-                "org_net_value": it.get("org_net_value"),
-                "change": it.get("change"),
-                "reason": it.get("limit_reason"),
-            } for it in dt_sorted
-        ],
-    }
-    # 游资榜
-    hm = raw.get("dragon_tiger_hot_money") or {}
-    hm_items = hm.get("hot_money_items", [])
-    hm_sorted = sorted(hm_items, key=lambda x: -(x.get("buying") or 0))[:10]
-    out["hot_money"] = [
-        {"name": it.get("name"), "buying": it.get("buying"),
-         "stocks": [r.get("name") for r in (it.get("rows") or [])[:3]]}
-        for it in hm_sorted
-    ]
+    # ============ 6. 龙虎榜（深度分析） ============
+    out["dragon_tiger"] = build_longhu_analysis(raw)
 
     # ============ 7. 热股榜 ============
     hs = raw.get("hot_stock_list") or {}
@@ -376,6 +357,113 @@ def analyze():
     print(f"  涨停 {out['limit_stats']['limit_up_count']} / 跌停 {out['limit_stats']['limit_down_count']} / 炸板 {out['limit_stats']['limit_break_count']}")
     print(f"  最高连板: {max_board}板")
     return out
+
+
+def build_longhu_analysis(raw):
+    """龙虎榜深度分析：进出情况、板块概念聚合、游资席位识别、机构/游资结构。"""
+    dt = raw.get("dragon_tiger_all") or {}
+    dt_items = dt.get("stock_items", [])
+    hm = raw.get("dragon_tiger_hot_money") or {}
+    hm_items = hm.get("hot_money_items", [])
+
+    result = {
+        "trade_date": dt.get("trade_date") or hm.get("trade_date"),
+        "stock_count": dt.get("stock_count") or len(dt_items),
+    }
+
+    # ---------- 1. 上榜个股明细（含概念、进出、机构/游资结构、席位标注） ----------
+    stocks = []
+    for it in dt_items:
+        concepts = [c.get("name") for c in (it.get("concept_list") or []) if c.get("name")]
+        stocks.append({
+            "thscode": it.get("thscode"),
+            "ticker": it.get("ticker"),
+            "name": it.get("name"),
+            "change": it.get("change"),               # 涨跌幅（小数）
+            "range_days": it.get("range_days"),       # 上榜天数/连板
+            "concepts": concepts,
+            "limit_reason": it.get("limit_reason"),
+            "net_value": it.get("net_value"),         # 龙虎榜净买入
+            "net_rate": it.get("net_rate"),           # 净买占比
+            "buy_value": it.get("buy_value"),         # 买入总额
+            "sell_value": it.get("sell_value"),       # 卖出总额
+            "org_net_value": it.get("org_net_value"),  # 机构净买入
+            "hot_money_net_value": it.get("hot_money_net_value"),  # 游资净买入
+            "hot_rank": it.get("hot_rank"),           # 热度排名
+        })
+    # 按净买入额降序
+    stocks.sort(key=lambda x: -(x.get("net_value") or 0))
+    result["stocks"] = stocks
+
+    # 净买入前10 / 净卖出前10
+    result["top_net_buy"] = [s for s in stocks if (s.get("net_value") or 0) > 0][:10]
+    result["top_net_sell"] = [s for s in stocks if (s.get("net_value") or 0) < 0][-10:][::-1]
+
+    # ---------- 2. 板块概念聚合（上榜股的概念出现次数 + 净买入合计） ----------
+    concept_map = {}
+    for s in stocks:
+        for c in s["concepts"]:
+            if c not in concept_map:
+                concept_map[c] = {"name": c, "count": 0, "net_value": 0.0}
+            concept_map[c]["count"] += 1
+            concept_map[c]["net_value"] += (s.get("net_value") or 0)
+    concept_rank = sorted(concept_map.values(),
+                          key=lambda x: (-x["count"], -(x["net_value"] or 0)))
+    result["concept_rank"] = concept_rank[:20]
+
+    # ---------- 3. 游资席位分析（识别知名游资 + 风格备注 + 操作标的） ----------
+    hot_money = []
+    for it in hm_items:
+        name = it.get("name") or ""
+        annot = annotate_alias(name)  # 优先按别名匹配
+        rows = it.get("rows") or []
+        # 每只操作标的标注买卖结构与概念
+        stock_rows = []
+        for r in rows:
+            stock_rows.append({
+                "name": r.get("name"),
+                "ticker": r.get("ticker"),
+                "thscode": r.get("thscode"),
+                "change": r.get("change"),
+                "net_value": r.get("net_value"),
+                "buy_value": r.get("buy_value"),
+                "sell_value": r.get("sell_value"),
+                "org_net_value": r.get("org_net_value"),
+                "hot_money_net_value": r.get("hot_money_net_value"),
+                "concepts": [c.get("name") for c in (r.get("concept_list") or []) if c.get("name")],
+                "limit_reason": r.get("limit_reason"),
+            })
+        hot_money.append({
+            "name": name,
+            "buying": it.get("buying"),       # 该席位当日买入总额
+            "alias": annot["alias"] if annot else None,
+            "style": annot["style"] if annot else None,
+            "type": annot["type"] if annot else "未识别",
+            "desc": annot["desc"] if annot else None,
+            "known": annot is not None,       # 是否识别为知名游资
+            "stocks": stock_rows,
+        })
+    # 按买入额降序
+    hot_money.sort(key=lambda x: -(x.get("buying") or 0))
+    result["hot_money"] = hot_money
+    result["hot_money_known_count"] = sum(1 for h in hot_money if h["known"])
+
+    # ---------- 4. 汇总统计 ----------
+    total_net = sum((s.get("net_value") or 0) for s in stocks)
+    total_org = sum((s.get("org_net_value") or 0) for s in stocks if s.get("org_net_value") is not None)
+    org_buy_cnt = sum(1 for s in stocks if (s.get("org_net_value") or 0) > 0)
+    org_sell_cnt = sum(1 for s in stocks if (s.get("org_net_value") or 0) < 0)
+    result["summary"] = {
+        "stock_count": len(stocks),
+        "total_net_value": total_net,
+        "total_org_net_value": total_org,
+        "org_buy_count": org_buy_cnt,
+        "org_sell_count": org_sell_cnt,
+        "up_count": sum(1 for s in stocks if (s.get("change") or 0) > 0),
+        "down_count": sum(1 for s in stocks if (s.get("change") or 0) < 0),
+    }
+
+    return result
 
 
 def build_suggestion(o):
