@@ -40,6 +40,11 @@ jobs:
           HITHINK_FINANCE_API_KEY: ${{ secrets.HITHINK_API_KEY }}
         run: python fetch_intraday.py
 
+      - name: 采集游资近3日进出资金
+        env:
+          HITHINK_FINANCE_API_KEY: ${{ secrets.HITHINK_API_KEY }}
+        run: python fetch_hot_money_3d.py
+
       - name: 运行分析引擎
         env:
           HITHINK_FINANCE_API_KEY: ${{ secrets.HITHINK_API_KEY }}
@@ -49,7 +54,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -f data/analysis.json
+          git add -f data/analysis.json data/hot_money_3d.json
           git diff --cached --quiet && echo "数据无变化，跳过提交" || git commit -m "chore: 更新 $(date +%Y-%m-%d) 复盘数据"
           git push
 
@@ -60,4 +65,4 @@ jobs:
           publish_dir: .
           publish_branch: gh-pages
           keep_files: true
-          exclude_assets: '.github,.gitignore,.env,*.py,run_dashboard.bat,README.md,data/raw_snapshot.json'
+          exclude_assets: '.github,.gitignore,.env,*.py,run_dashboard.bat,README.md,data/raw_snapshot.json,data/hot_money_3d.json'

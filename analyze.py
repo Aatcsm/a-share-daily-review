@@ -265,6 +265,8 @@ def analyze():
 
     # ============ 6. 龙虎榜（深度分析） ============
     out["dragon_tiger"] = build_longhu_analysis(raw)
+    # 游资席位近3天进出资金统计
+    out["dragon_tiger"]["hot_money_3d"] = build_hot_money_3d(raw)
 
     # ============ 7. 热股榜 ============
     hs = raw.get("hot_stock_list") or {}
@@ -625,6 +627,119 @@ def build_longhu_analysis(raw):
     }
 
     return result
+
+
+def build_hot_money_3d(raw):
+    """游资席位近3天进出个股资金统计。
+
+    读取 data/hot_money_3d.json（由 fetch_hot_money_3d.py 采集），
+    按席位别名聚合近3个交易日：净买入总额、买入/卖出、上榜次数、操作个股明细、偏好概念。
+    口径：个股进出资金用 hot_money_item_net_value（该游资在个股上的净买入）。
+    """
+    import glob as _glob
+    # 优先用独立采集的 hot_money_3d.json
+    path = os.path.join(DATA_DIR, "hot_money_3d.json")
+    if not os.path.exists(path):
+        return {"days": [], "seats": [], "seat_count": 0, "note": "无近3日游资数据"}
+
+    with open(path, "r", encoding="utf-8") as f:
+        data3 = json.load(f)
+
+    days = data3.get("days", []) or []
+    daily = data3.get("daily", {}) or {}
+
+    # 按席位名聚合：{ name: {buy, sell, net, rows_by_date} }
+    agg = {}
+    for d in days:
+        day_data = daily.get(d, {})
+        seats = day_data.get("seats", [])
+        for s in seats:
+            name = (s.get("name") or "").strip()
+            if not name:
+                continue
+            entry = agg.setdefault(name, {
+                "name": name, "buy": 0.0, "sell": 0.0, "net": 0.0,
+                "days_on_board": 0, "stock_count": 0,
+                "daily_net": {},       # {date: net}
+                "stocks": [],          # 近3天操作个股明细（去重按 ticker）
+                "concepts": {},        # 概念偏好计数
+            })
+            entry["days_on_board"] += 1
+            day_net = 0.0
+            seen_tickers = set(x["ticker"] for x in entry["stocks"])
+            for r in s.get("rows", []):
+                item_net = r.get("hot_money_item_net_value") or 0.0
+                # 若 item 字段缺失，退回 hot_money_net_value
+                if item_net == 0.0 and r.get("hot_money_net_value"):
+                    item_net = r.get("hot_money_net_value")
+                buy = max(item_net, 0.0)
+                sell = max(-item_net, 0.0)
+                entry["buy"] += buy
+                entry["sell"] += sell
+                entry["net"] += item_net
+                day_net += item_net
+                # 概念偏好
+                for c in (r.get("concepts") or []):
+                    if c:
+                        entry["concepts"][c] = entry["concepts"].get(c, 0) + 1
+                # 个股明细（按 ticker 去重，合并多日）
+                ticker = r.get("ticker") or r.get("name")
+                if ticker not in seen_tickers:
+                    seen_tickers.add(ticker)
+                    entry["stocks"].append({
+                        "name": r.get("name"),
+                        "ticker": r.get("ticker"),
+                        "change": r.get("change"),
+                        "net_value": item_net,
+                        "concepts": (r.get("concepts") or [])[:3],
+                        "limit_reason": r.get("limit_reason"),
+                        "first_date": d,
+                    })
+                else:
+                    # 已在列表，累加净买并记录出现日期
+                    for st in entry["stocks"]:
+                        if st["ticker"] == ticker:
+                            st["net_value"] = (st.get("net_value") or 0.0) + item_net
+                            break
+            entry["daily_net"][d] = round(day_net, 2)
+            entry["stock_count"] = len(entry["stocks"])
+
+    # 转列表，标注知名游资，排序
+    seats_out = []
+    for name, e in agg.items():
+        annot = annotate_alias(name)
+        top_concepts = sorted(e["concepts"].items(), key=lambda x: -x[1])[:5]
+        seats_out.append({
+            "name": name,
+            "buy": round(e["buy"], 2),
+            "sell": round(e["sell"], 2),
+            "net": round(e["net"], 2),
+            "days_on_board": e["days_on_board"],
+            "stock_count": e["stock_count"],
+            "daily_net": e["daily_net"],
+            "stocks": sorted(e["stocks"], key=lambda x: -(x.get("net_value") or 0))[:8],
+            "concepts": [{"name": k, "count": v} for k, v in top_concepts],
+            "alias": annot["alias"] if annot else None,
+            "style": annot["style"] if annot else None,
+            "type": annot["type"] if annot else "未识别",
+            "desc": annot["desc"] if annot else None,
+            "known": annot is not None,
+        })
+    # 按近3天净买入额降序
+    seats_out.sort(key=lambda x: -x["net"])
+
+    # 汇总：净买前10、净卖前10
+    net_buy = [s for s in seats_out if s["net"] > 0][:10]
+    net_sell = sorted([s for s in seats_out if s["net"] < 0], key=lambda x: x["net"])[:10]
+
+    return {
+        "days": days,
+        "seat_count": len(seats_out),
+        "known_count": sum(1 for s in seats_out if s["known"]),
+        "seats": seats_out,
+        "top_net_buy": net_buy,
+        "top_net_sell": net_sell,
+    }
 
 
 def build_suggestion(o):

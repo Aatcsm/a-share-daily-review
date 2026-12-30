@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 02:01:30",
+  "generated_at": "2026-12-31 02:14:36",
   "target_date": null,
   "indices": [
     {
@@ -3174,6 +3174,3522 @@
       "org_sell_count": 18,
       "up_count": 38,
       "down_count": 29
+    },
+    "hot_money_3d": {
+      "days": [
+        "2026-12-30",
+        "2026-12-29",
+        "2026-12-28"
+      ],
+      "seat_count": 27,
+      "known_count": 20,
+      "seats": [
+        {
+          "name": "温州帮",
+          "buy": 584192113.35,
+          "sell": 107085237.0,
+          "net": 477106876.35,
+          "days_on_board": 3,
+          "stock_count": 36,
+          "daily_net": {
+            "2026-12-30": 386306679.97,
+            "2026-12-29": 24597574.32,
+            "2026-12-28": 66202622.06
+          },
+          "stocks": [
+            {
+              "name": "启明星辰",
+              "ticker": "002439",
+              "change": 0.100207,
+              "net_value": 217181979.0,
+              "concepts": [
+                "华为欧拉",
+                "数据安全",
+                "华为鲲鹏"
+              ],
+              "limit_reason": "AI安全+网络安全+中国移动协同",
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "奇安信",
+              "ticker": "688561",
+              "change": 0.2,
+              "net_value": 68694560.92,
+              "concepts": [
+                "华为鲲鹏",
+                "数据安全",
+                "华为欧拉"
+              ],
+              "limit_reason": "AI安全+网络安全+AI攻击风险雷达",
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "海科新源",
+              "ticker": "301292",
+              "change": 0.199894,
+              "net_value": 54639512.0,
+              "concepts": [
+                "锂电池概念",
+                "钠离子电池",
+                "固态电池"
+              ],
+              "limit_reason": "固态电池+电解液溶剂+锂电材料",
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "吉大正元",
+              "ticker": "003029",
+              "change": 0.100154,
+              "net_value": 49013047.0,
+              "concepts": [
+                "电子身份证",
+                "数字水印",
+                "华为鲲鹏"
+              ],
+              "limit_reason": "抗量子密码+商用密码+数据安全+产业基金分配",
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "榕基软件",
+              "ticker": "002474",
+              "change": 0.099855,
+              "net_value": 36528846.4,
+              "concepts": [
+                "华为鲲鹏",
+                "云办公",
+                "Web3.0"
+              ],
+              "limit_reason": "数据要素+信息安全+智能政务一体机+信创",
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "华宏科技",
+              "ticker": "002645",
+              "change": 0.099705,
+              "net_value": 34573993.0,
+              "concepts": [
+                "稀土永磁",
+                "消费电子概念",
+                "2026中报预增"
+              ],
+              "limit_reason": "稀土永磁+稀土氧化物+机器人",
+              "first_date": "2026-12-28"
+            },
+            {
+              "name": "威派格",
+              "ticker": "603956",
+              "change": 0.067064,
+              "net_value": 25852874.9,
+              "concepts": [
+                "空间计算",
+                "智谱AI",
+                "华为昇腾"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-28"
+            },
+            {
+              "name": "长进光子",
+              "ticker": "688635",
+              "change": 0.199985,
+              "net_value": 20533793.16,
+              "concepts": [
+                "光纤概念",
+                "科创次新股",
+                "注册制次新股"
+              ],
+              "limit_reason": "特种光纤+光纤概念+商业航天",
+              "first_date": "2026-12-28"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "ST板块",
+              "count": 8
+            },
+            {
+              "name": "华为鲲鹏",
+              "count": 4
+            },
+            {
+              "name": "新型城镇化",
+              "count": 4
+            },
+            {
+              "name": "光伏建筑一体化",
+              "count": 4
+            },
+            {
+              "name": "稀土永磁",
+              "count": 3
+            }
+          ],
+          "alias": "温州帮",
+          "style": "区域短庄",
+          "type": "短庄",
+          "desc": "小市值冷门股吸筹-连板-断头铡刀出货，多席位联动",
+          "known": true
+        },
+        {
+          "name": "中山东路",
+          "buy": 101411165.16,
+          "sell": 195329.0,
+          "net": 101215836.16,
+          "days_on_board": 1,
+          "stock_count": 3,
+          "daily_net": {
+            "2026-12-29": 101215836.16
+          },
+          "stocks": [
+            {
+              "name": "英洛华",
+              "ticker": "000795",
+              "change": 0.099718,
+              "net_value": 60523273.0,
+              "concepts": [
+                "养老概念",
+                "减速器",
+                "医疗器械概念"
+              ],
+              "limit_reason": "稀土永磁+磁材扩产+机器人",
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "通鼎互联",
+              "ticker": "002491",
+              "change": 0.099919,
+              "net_value": 40887892.16,
+              "concepts": [
+                "光纤概念",
+                "5G",
+                "数据中心(AIDC)"
+              ],
+              "limit_reason": "光纤光缆+网络安全+零碳工厂",
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "兰石重装",
+              "ticker": "603169",
+              "change": 0.100318,
+              "net_value": -195329.0,
+              "concepts": [
+                "煤化工概念",
+                "超超临界发电",
+                "新疆振兴"
+              ],
+              "limit_reason": "核氢储+压缩空气储能+机器人+甘肃国资",
+              "first_date": "2026-12-29"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "养老概念",
+              "count": 1
+            },
+            {
+              "name": "减速器",
+              "count": 1
+            },
+            {
+              "name": "医疗器械概念",
+              "count": 1
+            },
+            {
+              "name": "光纤概念",
+              "count": 1
+            },
+            {
+              "name": "5G",
+              "count": 1
+            }
+          ],
+          "alias": "中山东路",
+          "style": "—",
+          "type": "活跃游资",
+          "desc": "南京/苏州中山东路系席位，短线资金出没",
+          "known": true
+        },
+        {
+          "name": "章盟主",
+          "buy": 72989100.0,
+          "sell": 6057642.0,
+          "net": 66931458.0,
+          "days_on_board": 2,
+          "stock_count": 2,
+          "daily_net": {
+            "2026-12-29": 59486264.0,
+            "2026-12-28": 7445194.0
+          },
+          "stocks": [
+            {
+              "name": "永茂泰",
+              "ticker": "605208",
+              "change": -0.04717,
+              "net_value": 72989100.0,
+              "concepts": [
+                "比亚迪概念",
+                "人形机器人",
+                "新能源汽车"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "ST欢瑞",
+              "ticker": "000892",
+              "change": -0.102273,
+              "net_value": -6057642.0,
+              "concepts": [
+                "文化传媒概念",
+                "短剧游戏",
+                "AI视频"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-28"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "比亚迪概念",
+              "count": 2
+            },
+            {
+              "name": "人形机器人",
+              "count": 2
+            },
+            {
+              "name": "新能源汽车",
+              "count": 2
+            },
+            {
+              "name": "文化传媒概念",
+              "count": 1
+            },
+            {
+              "name": "短剧游戏",
+              "count": 1
+            }
+          ],
+          "alias": "章盟主",
+          "style": "格局型/趋势型",
+          "type": "顶级游资",
+          "desc": "百亿级，大票主升浪重仓长拿，善庄，偏妖股二波加速",
+          "known": true
+        },
+        {
+          "name": "佛山系",
+          "buy": 66932687.0,
+          "sell": 2712727.28,
+          "net": 64219959.72,
+          "days_on_board": 2,
+          "stock_count": 3,
+          "daily_net": {
+            "2026-12-30": 66932687.0,
+            "2026-12-29": -2712727.28
+          },
+          "stocks": [
+            {
+              "name": "二六三",
+              "ticker": "002467",
+              "change": 0.011438,
+              "net_value": 38585710.0,
+              "concepts": [
+                "云办公",
+                "Web3.0",
+                "智慧政务"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "荣联科技",
+              "ticker": "002642",
+              "change": -0.099905,
+              "net_value": 28346977.0,
+              "concepts": [
+                "智慧政务",
+                "区块链",
+                "华为鲲鹏"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "福星股份",
+              "ticker": "000926",
+              "change": -0.088889,
+              "net_value": -2712727.28,
+              "concepts": [
+                "新型城镇化",
+                "装配式建筑",
+                "碳中和"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "智慧政务",
+              "count": 2
+            },
+            {
+              "name": "云办公",
+              "count": 1
+            },
+            {
+              "name": "Web3.0",
+              "count": 1
+            },
+            {
+              "name": "区块链",
+              "count": 1
+            },
+            {
+              "name": "华为鲲鹏",
+              "count": 1
+            }
+          ],
+          "alias": "佛山系",
+          "style": "首板套利/撬跌停",
+          "type": "顶级游资",
+          "desc": "低位首板直线封板，专撬连续跌停板（撬板王），次日出",
+          "known": true
+        },
+        {
+          "name": "低位挖掘",
+          "buy": 78845397.65,
+          "sell": 18318823.94,
+          "net": 60526573.71,
+          "days_on_board": 2,
+          "stock_count": 6,
+          "daily_net": {
+            "2026-12-29": 60542490.65,
+            "2026-12-28": -15916.94
+          },
+          "stocks": [
+            {
+              "name": "奇安信",
+              "ticker": "688561",
+              "change": 0.2,
+              "net_value": 44469179.84,
+              "concepts": [
+                "华为鲲鹏",
+                "数据安全",
+                "华为欧拉"
+              ],
+              "limit_reason": "AI安全+网络安全+AI攻击风险雷达",
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "盛邦安全",
+              "ticker": "688651",
+              "change": 0.2,
+              "net_value": 22120353.56,
+              "concepts": [
+                "网络安全",
+                "数据安全",
+                "空间计算"
+              ],
+              "limit_reason": "抗量子密码+卫星互联网安全+AI安全网关",
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "绿地控股",
+              "ticker": "600606",
+              "change": -0.094595,
+              "net_value": 9951786.25,
+              "concepts": [
+                "特色小镇",
+                "物业管理",
+                "新型城镇化"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "ST国晟",
+              "ticker": "603778",
+              "change": 0.061728,
+              "net_value": 2304078.0,
+              "concepts": [
+                "HJT电池",
+                "TOPCON电池",
+                "硅能源"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "ST晨鸣B",
+              "ticker": "200488",
+              "change": 0.09375,
+              "net_value": -15916.94,
+              "concepts": [],
+              "limit_reason": null,
+              "first_date": "2026-12-28"
+            },
+            {
+              "name": "飞天诚信",
+              "ticker": "300386",
+              "change": 0.147752,
+              "net_value": -18302907.0,
+              "concepts": [
+                "跨境支付(CIPS)",
+                "移动支付",
+                "数字货币"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "数据安全",
+              "count": 2
+            },
+            {
+              "name": "华为鲲鹏",
+              "count": 1
+            },
+            {
+              "name": "华为欧拉",
+              "count": 1
+            },
+            {
+              "name": "网络安全",
+              "count": 1
+            },
+            {
+              "name": "空间计算",
+              "count": 1
+            }
+          ],
+          "alias": "低位挖掘",
+          "style": "补涨挖掘",
+          "type": "活跃游资",
+          "desc": "低位首板/跟风板挖掘，高位分歧即离场",
+          "known": true
+        },
+        {
+          "name": "成都系",
+          "buy": 21678970.1,
+          "sell": 2555972.0,
+          "net": 19122998.1,
+          "days_on_board": 2,
+          "stock_count": 5,
+          "daily_net": {
+            "2026-12-30": 21091775.1,
+            "2026-12-29": -1968777.0
+          },
+          "stocks": [
+            {
+              "name": "金融街",
+              "ticker": "000402",
+              "change": 0.10119,
+              "net_value": 21628528.1,
+              "concepts": [
+                "物业管理",
+                "特色小镇",
+                "装配式建筑"
+              ],
+              "limit_reason": "房地产+城市更新+融资担保+北京国资",
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "山鹰国际",
+              "ticker": "600567",
+              "change": -0.106383,
+              "net_value": 50442.0,
+              "concepts": [
+                "生物质能发电",
+                "碳交易",
+                "固废处理"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "宏图转债",
+              "ticker": "118027",
+              "change": 0.075407,
+              "net_value": -6640.0,
+              "concepts": [],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "锡装股份",
+              "ticker": "001332",
+              "change": 0.066034,
+              "net_value": -536753.0,
+              "concepts": [
+                "核电",
+                "光伏概念",
+                "固态电池"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "通鼎互联",
+              "ticker": "002491",
+              "change": 0.099919,
+              "net_value": -2012579.0,
+              "concepts": [
+                "光纤概念",
+                "5G",
+                "数据中心(AIDC)"
+              ],
+              "limit_reason": "光纤光缆+网络安全+零碳工厂",
+              "first_date": "2026-12-29"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "物业管理",
+              "count": 1
+            },
+            {
+              "name": "特色小镇",
+              "count": 1
+            },
+            {
+              "name": "装配式建筑",
+              "count": 1
+            },
+            {
+              "name": "核电",
+              "count": 1
+            },
+            {
+              "name": "光伏概念",
+              "count": 1
+            }
+          ],
+          "alias": "成都系",
+          "style": "首板套利",
+          "type": "活跃游资",
+          "desc": "超跌急拉首板，常做尾盘股与跟风股，次日出货",
+          "known": true
+        },
+        {
+          "name": "bike770",
+          "buy": 16583078.0,
+          "sell": 0.0,
+          "net": 16583078.0,
+          "days_on_board": 1,
+          "stock_count": 1,
+          "daily_net": {
+            "2026-12-28": 16583078.0
+          },
+          "stocks": [
+            {
+              "name": "楚天龙",
+              "ticker": "003040",
+              "change": 0.024718,
+              "net_value": 16583078.0,
+              "concepts": [
+                "移动支付",
+                "数字货币",
+                "电子身份证"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-28"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "移动支付",
+              "count": 1
+            },
+            {
+              "name": "数字货币",
+              "count": 1
+            },
+            {
+              "name": "电子身份证",
+              "count": 1
+            }
+          ],
+          "alias": null,
+          "style": null,
+          "type": "未识别",
+          "desc": null,
+          "known": false
+        },
+        {
+          "name": "炒股养家",
+          "buy": 55495194.0,
+          "sell": 39055223.66,
+          "net": 16439970.34,
+          "days_on_board": 2,
+          "stock_count": 2,
+          "daily_net": {
+            "2026-12-30": 55495194.0,
+            "2026-12-29": -39055223.66
+          },
+          "stocks": [
+            {
+              "name": "天融信",
+              "ticker": "002212",
+              "change": 0.017561,
+              "net_value": 55495194.0,
+              "concepts": [
+                "华为鲲鹏",
+                "EDR概念",
+                "财税数字化"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "奇安信",
+              "ticker": "688561",
+              "change": 0.2,
+              "net_value": -39055223.66,
+              "concepts": [
+                "华为鲲鹏",
+                "数据安全",
+                "华为欧拉"
+              ],
+              "limit_reason": "AI安全+网络安全+AI攻击风险雷达",
+              "first_date": "2026-12-29"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "华为鲲鹏",
+              "count": 2
+            },
+            {
+              "name": "EDR概念",
+              "count": 1
+            },
+            {
+              "name": "财税数字化",
+              "count": 1
+            },
+            {
+              "name": "数据安全",
+              "count": 1
+            },
+            {
+              "name": "华为欧拉",
+              "count": 1
+            }
+          ],
+          "alias": "炒股养家",
+          "style": "一字板/通道",
+          "type": "顶级游资",
+          "desc": "养家心法，通道排一字/首板，情绪周期鼻祖",
+          "known": true
+        },
+        {
+          "name": "北京帮",
+          "buy": 10020955.24,
+          "sell": 519674.5,
+          "net": 9501280.74,
+          "days_on_board": 2,
+          "stock_count": 4,
+          "daily_net": {
+            "2026-12-30": 2704077.34,
+            "2026-12-29": 6797203.4
+          },
+          "stocks": [
+            {
+              "name": "永泰能源",
+              "ticker": "600157",
+              "change": -0.094737,
+              "net_value": 8452650.34,
+              "concepts": [
+                "超超临界发电",
+                "煤炭概念",
+                "煤化工概念"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "*ST九鼎",
+              "ticker": "600053",
+              "change": -0.099448,
+              "net_value": 1328838.0,
+              "concepts": [
+                "PPP概念",
+                "ST板块",
+                "跨境电商"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "供销大集",
+              "ticker": "000564",
+              "change": -0.103448,
+              "net_value": 239466.9,
+              "concepts": [
+                "农村电商",
+                "粮食概念",
+                "供销社"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "*ST航图",
+              "ticker": "688066",
+              "change": 0.2,
+              "net_value": -519674.5,
+              "concepts": [
+                "碳中和",
+                "钙钛矿电池",
+                "ST板块"
+              ],
+              "limit_reason": "退市博弈+卫星遥感+华为昇腾",
+              "first_date": "2026-12-30"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "超超临界发电",
+              "count": 2
+            },
+            {
+              "name": "煤炭概念",
+              "count": 2
+            },
+            {
+              "name": "煤化工概念",
+              "count": 2
+            },
+            {
+              "name": "ST板块",
+              "count": 2
+            },
+            {
+              "name": "碳中和",
+              "count": 1
+            }
+          ],
+          "alias": "北京帮",
+          "style": "弱市低活跃",
+          "type": "短庄",
+          "desc": "实力雄厚，弱市时活跃度下降",
+          "known": true
+        },
+        {
+          "name": "敢死队",
+          "buy": 7298353.37,
+          "sell": 2283090.5,
+          "net": 5015262.87,
+          "days_on_board": 3,
+          "stock_count": 4,
+          "daily_net": {
+            "2026-12-30": 2900623.67,
+            "2026-12-29": 3768566.2,
+            "2026-12-28": -1653927.0
+          },
+          "stocks": [
+            {
+              "name": "神驰机电",
+              "ticker": "603109",
+              "change": -0.03978,
+              "net_value": 4397729.7,
+              "concepts": [
+                "新能源汽车",
+                "机器人概念",
+                "农机"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "*ST仕净",
+              "ticker": "301030",
+              "change": -0.2,
+              "net_value": 2417898.0,
+              "concepts": [
+                "光伏概念",
+                "TOPCON电池",
+                "ST板块"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "*ST航图",
+              "ticker": "688066",
+              "change": 0.2,
+              "net_value": -146437.83000000002,
+              "concepts": [
+                "碳中和",
+                "钙钛矿电池",
+                "ST板块"
+              ],
+              "limit_reason": "退市博弈+卫星遥感+华为昇腾",
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "汇金股份",
+              "ticker": "300368",
+              "change": -0.163408,
+              "net_value": -1653927.0,
+              "concepts": [
+                "无人零售",
+                "互联网金融",
+                "信创"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-28"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "ST板块",
+              "count": 3
+            },
+            {
+              "name": "碳中和",
+              "count": 2
+            },
+            {
+              "name": "钙钛矿电池",
+              "count": 2
+            },
+            {
+              "name": "光伏概念",
+              "count": 1
+            },
+            {
+              "name": "TOPCON电池",
+              "count": 1
+            }
+          ],
+          "alias": "敢死队",
+          "style": "敢死队",
+          "type": "活跃游资",
+          "desc": "宁波敢死队，万手联排打板，隔日为主",
+          "known": true
+        },
+        {
+          "name": "新生代",
+          "buy": 3426013.72,
+          "sell": 0.0,
+          "net": 3426013.72,
+          "days_on_board": 2,
+          "stock_count": 1,
+          "daily_net": {
+            "2026-12-29": 1520208.94,
+            "2026-12-28": 1905804.78
+          },
+          "stocks": [
+            {
+              "name": "浙商沪杭甬REIT",
+              "ticker": "508001",
+              "change": -0.097757,
+              "net_value": 3426013.7199999997,
+              "concepts": [],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            }
+          ],
+          "concepts": [],
+          "alias": null,
+          "style": null,
+          "type": "未识别",
+          "desc": null,
+          "known": false
+        },
+        {
+          "name": "消闲派",
+          "buy": 7014997.0,
+          "sell": 3911395.0,
+          "net": 3103602.0,
+          "days_on_board": 2,
+          "stock_count": 2,
+          "daily_net": {
+            "2026-12-30": 120392.0,
+            "2026-12-29": 2983210.0
+          },
+          "stocks": [
+            {
+              "name": "中铝国际",
+              "ticker": "601068",
+              "change": 0.10084,
+              "net_value": 4031787.0,
+              "concepts": [
+                "中字头股票",
+                "盐湖提锂",
+                "央企国企改革"
+              ],
+              "limit_reason": "中字头+拟收购九冶股权+有色金属产业链+央企",
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "天普股份",
+              "ticker": "605255",
+              "change": 0.1,
+              "net_value": -928185.0,
+              "concepts": [
+                "汽车热管理",
+                "新能源汽车",
+                "长安汽车概念"
+              ],
+              "limit_reason": "超跌修复+澄清无人工智能业务+汽车胶管",
+              "first_date": "2026-12-30"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "汽车热管理",
+              "count": 2
+            },
+            {
+              "name": "新能源汽车",
+              "count": 2
+            },
+            {
+              "name": "长安汽车概念",
+              "count": 2
+            },
+            {
+              "name": "中字头股票",
+              "count": 1
+            },
+            {
+              "name": "盐湖提锂",
+              "count": 1
+            }
+          ],
+          "alias": "消闲派",
+          "style": "20cm首板套利",
+          "type": "活跃游资",
+          "desc": "派神，首板胜率最高之一，主做20cm首板",
+          "known": true
+        },
+        {
+          "name": "湖滨四季",
+          "buy": 543972.0,
+          "sell": 0.0,
+          "net": 543972.0,
+          "days_on_board": 1,
+          "stock_count": 1,
+          "daily_net": {
+            "2026-12-29": 543972.0
+          },
+          "stocks": [
+            {
+              "name": "*ST西旅",
+              "ticker": "000610",
+              "change": 0.09965,
+              "net_value": 543972.0,
+              "concepts": [
+                "旅游概念",
+                "国企改革",
+                "ST板块"
+              ],
+              "limit_reason": "重整转增完成+股票复牌+文旅+科技",
+              "first_date": "2026-12-29"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "旅游概念",
+              "count": 1
+            },
+            {
+              "name": "国企改革",
+              "count": 1
+            },
+            {
+              "name": "ST板块",
+              "count": 1
+            }
+          ],
+          "alias": null,
+          "style": null,
+          "type": "未识别",
+          "desc": null,
+          "known": false
+        },
+        {
+          "name": "深圳帮",
+          "buy": 215000.0,
+          "sell": 0.0,
+          "net": 215000.0,
+          "days_on_board": 2,
+          "stock_count": 1,
+          "daily_net": {
+            "2026-12-30": 131000.0,
+            "2026-12-29": 84000.0
+          },
+          "stocks": [
+            {
+              "name": "山鹰国际",
+              "ticker": "600567",
+              "change": -0.095238,
+              "net_value": 215000.0,
+              "concepts": [
+                "固废处理",
+                "生物质能发电",
+                "碳交易"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-30"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "固废处理",
+              "count": 2
+            },
+            {
+              "name": "生物质能发电",
+              "count": 2
+            },
+            {
+              "name": "碳交易",
+              "count": 2
+            }
+          ],
+          "alias": "深圳帮",
+          "style": "本地短庄",
+          "type": "短庄",
+          "desc": "深圳本地席位联动",
+          "known": true
+        },
+        {
+          "name": "Asking",
+          "buy": 68471.88,
+          "sell": 0.0,
+          "net": 68471.88,
+          "days_on_board": 1,
+          "stock_count": 1,
+          "daily_net": {
+            "2026-12-29": 68471.88
+          },
+          "stocks": [
+            {
+              "name": "深深房B",
+              "ticker": "200029",
+              "change": -0.098305,
+              "net_value": 68471.88,
+              "concepts": [],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            }
+          ],
+          "concepts": [],
+          "alias": null,
+          "style": null,
+          "type": "未识别",
+          "desc": null,
+          "known": false
+        },
+        {
+          "name": "南京帮",
+          "buy": 128586.1,
+          "sell": 400000.0,
+          "net": -271413.9,
+          "days_on_board": 3,
+          "stock_count": 2,
+          "daily_net": {
+            "2026-12-30": 106745.19,
+            "2026-12-29": -210000.0,
+            "2026-12-28": -168159.09
+          },
+          "stocks": [
+            {
+              "name": "ST晨鸣B",
+              "ticker": "200488",
+              "change": -0.088235,
+              "net_value": 128586.1,
+              "concepts": [],
+              "limit_reason": null,
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "ST龙元",
+              "ticker": "600491",
+              "change": 0.105263,
+              "net_value": -400000.0,
+              "concepts": [
+                "新型城镇化",
+                "ST板块",
+                "光伏建筑一体化"
+              ],
+              "limit_reason": "要约收购+董高增持+预重整",
+              "first_date": "2026-12-29"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "新型城镇化",
+              "count": 2
+            },
+            {
+              "name": "ST板块",
+              "count": 2
+            },
+            {
+              "name": "光伏建筑一体化",
+              "count": 2
+            }
+          ],
+          "alias": "南京帮",
+          "style": "本地短庄",
+          "type": "短庄",
+          "desc": "江苏本地席位联动，短庄风格",
+          "known": true
+        },
+        {
+          "name": "湖里大道",
+          "buy": 44805.56,
+          "sell": 334058.96,
+          "net": -289253.4,
+          "days_on_board": 3,
+          "stock_count": 3,
+          "daily_net": {
+            "2026-12-30": 14977.34,
+            "2026-12-29": -239830.74,
+            "2026-12-28": -64400.0
+          },
+          "stocks": [
+            {
+              "name": "三江转债",
+              "ticker": "123273",
+              "change": -0.2,
+              "net_value": 44805.56,
+              "concepts": [],
+              "limit_reason": null,
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "惠城转债",
+              "ticker": "123118",
+              "change": 0.2,
+              "net_value": -82808.95999999999,
+              "concepts": [],
+              "limit_reason": null,
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "宏图转债",
+              "ticker": "118027",
+              "change": 0.075407,
+              "net_value": -251250.0,
+              "concepts": [],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            }
+          ],
+          "concepts": [],
+          "alias": null,
+          "style": null,
+          "type": "未识别",
+          "desc": null,
+          "known": false
+        },
+        {
+          "name": "涅盘重升",
+          "buy": 0.0,
+          "sell": 2422739.47,
+          "net": -2422739.47,
+          "days_on_board": 1,
+          "stock_count": 1,
+          "daily_net": {
+            "2026-12-29": -2422739.47
+          },
+          "stocks": [
+            {
+              "name": "*ST实达",
+              "ticker": "600734",
+              "change": 0.059701,
+              "net_value": -2422739.47,
+              "concepts": [
+                "ST板块",
+                "国企改革",
+                "国资云"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "ST板块",
+              "count": 1
+            },
+            {
+              "name": "国企改革",
+              "count": 1
+            },
+            {
+              "name": "国资云",
+              "count": 1
+            }
+          ],
+          "alias": null,
+          "style": null,
+          "type": "未识别",
+          "desc": null,
+          "known": false
+        },
+        {
+          "name": "欢乐海岸",
+          "buy": 0.0,
+          "sell": 4056463.8,
+          "net": -4056463.8,
+          "days_on_board": 1,
+          "stock_count": 1,
+          "daily_net": {
+            "2026-12-28": -4056463.8
+          },
+          "stocks": [
+            {
+              "name": "九阳股份",
+              "ticker": "002242",
+              "change": -0.1,
+              "net_value": -4056463.8,
+              "concepts": [
+                "智能家居",
+                "净水概念",
+                "绿色电力"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-28"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "智能家居",
+              "count": 1
+            },
+            {
+              "name": "净水概念",
+              "count": 1
+            },
+            {
+              "name": "绿色电力",
+              "count": 1
+            }
+          ],
+          "alias": "欢乐海岸",
+          "style": "高位接力/锁仓",
+          "type": "顶级游资",
+          "desc": "专做高位板，上亿封单后锁仓，善庄",
+          "known": true
+        },
+        {
+          "name": "山东帮",
+          "buy": 200585.2,
+          "sell": 6452804.0,
+          "net": -6252218.8,
+          "days_on_board": 2,
+          "stock_count": 2,
+          "daily_net": {
+            "2026-12-30": 200585.2,
+            "2026-12-28": -6452804.0
+          },
+          "stocks": [
+            {
+              "name": "*ST康乐",
+              "ticker": "920575",
+              "change": -0.245283,
+              "net_value": 200585.2,
+              "concepts": [],
+              "limit_reason": null,
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "ST欢瑞",
+              "ticker": "000892",
+              "change": -0.102273,
+              "net_value": -6452804.0,
+              "concepts": [
+                "文化传媒概念",
+                "短剧游戏",
+                "AI视频"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-28"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "文化传媒概念",
+              "count": 1
+            },
+            {
+              "name": "短剧游戏",
+              "count": 1
+            },
+            {
+              "name": "AI视频",
+              "count": 1
+            }
+          ],
+          "alias": "山东帮",
+          "style": "多席位短庄",
+          "type": "短庄",
+          "desc": "多席位联合行动，同时盘踞数只次新，对倒拉升",
+          "known": true
+        },
+        {
+          "name": "三板组",
+          "buy": 395854.0,
+          "sell": 8789088.0,
+          "net": -8393234.0,
+          "days_on_board": 3,
+          "stock_count": 3,
+          "daily_net": {
+            "2026-12-30": -169600.0,
+            "2026-12-29": 395854.0,
+            "2026-12-28": -8619488.0
+          },
+          "stocks": [
+            {
+              "name": "ST高发",
+              "ticker": "600807",
+              "change": -0.101796,
+              "net_value": 395854.0,
+              "concepts": [
+                "物业管理",
+                "国企改革",
+                "生态农业"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "*ST英飞",
+              "ticker": "002528",
+              "change": 0.099057,
+              "net_value": -169600.0,
+              "concepts": [
+                "国资云",
+                "深圳国企改革",
+                "ST板块"
+              ],
+              "limit_reason": "重整执行完毕+集成电路转型+深圳国资",
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "威派格",
+              "ticker": "603956",
+              "change": 0.067064,
+              "net_value": -8619488.0,
+              "concepts": [
+                "空间计算",
+                "智谱AI",
+                "华为昇腾"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-28"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "国资云",
+              "count": 1
+            },
+            {
+              "name": "深圳国企改革",
+              "count": 1
+            },
+            {
+              "name": "ST板块",
+              "count": 1
+            },
+            {
+              "name": "物业管理",
+              "count": 1
+            },
+            {
+              "name": "国企改革",
+              "count": 1
+            }
+          ],
+          "alias": null,
+          "style": null,
+          "type": "未识别",
+          "desc": null,
+          "known": false
+        },
+        {
+          "name": "余哥",
+          "buy": 0.0,
+          "sell": 9660862.0,
+          "net": -9660862.0,
+          "days_on_board": 1,
+          "stock_count": 1,
+          "daily_net": {
+            "2026-12-29": -9660862.0
+          },
+          "stocks": [
+            {
+              "name": "ST海龙",
+              "ticker": "000677",
+              "change": -0.10219,
+              "net_value": -9660862.0,
+              "concepts": [
+                "京津冀一体化",
+                "ST板块",
+                "低空经济"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "京津冀一体化",
+              "count": 1
+            },
+            {
+              "name": "ST板块",
+              "count": 1
+            },
+            {
+              "name": "低空经济",
+              "count": 1
+            }
+          ],
+          "alias": "余哥",
+          "style": "大妖股合力",
+          "type": "活跃游资",
+          "desc": "95后，机构+游资合力大妖股，上榜后常回调",
+          "known": true
+        },
+        {
+          "name": "广东帮",
+          "buy": 0.0,
+          "sell": 24020335.0,
+          "net": -24020335.0,
+          "days_on_board": 2,
+          "stock_count": 3,
+          "daily_net": {
+            "2026-12-30": -17919791.0,
+            "2026-12-29": -6100544.0
+          },
+          "stocks": [
+            {
+              "name": "深深房A",
+              "ticker": "000029",
+              "change": -0.099925,
+              "net_value": -6100544.0,
+              "concepts": [
+                "深圳国企改革",
+                "物业管理",
+                "粤港澳大湾区"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "众泰汽车",
+              "ticker": "000980",
+              "change": -0.096154,
+              "net_value": -6481230.0,
+              "concepts": [
+                "新能源汽车",
+                "百度概念",
+                "中俄贸易概念"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "吉大正元",
+              "ticker": "003029",
+              "change": 0.100154,
+              "net_value": -11438561.0,
+              "concepts": [
+                "电子身份证",
+                "数字水印",
+                "华为鲲鹏"
+              ],
+              "limit_reason": "抗量子密码+商用密码+数据安全+产业基金分配",
+              "first_date": "2026-12-30"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "新能源汽车",
+              "count": 1
+            },
+            {
+              "name": "百度概念",
+              "count": 1
+            },
+            {
+              "name": "中俄贸易概念",
+              "count": 1
+            },
+            {
+              "name": "电子身份证",
+              "count": 1
+            },
+            {
+              "name": "数字水印",
+              "count": 1
+            }
+          ],
+          "alias": "广东帮",
+          "style": "本地短庄",
+          "type": "短庄",
+          "desc": "广东本地席位联动",
+          "known": true
+        },
+        {
+          "name": "杭州帮",
+          "buy": 0.0,
+          "sell": 25065072.0,
+          "net": -25065072.0,
+          "days_on_board": 1,
+          "stock_count": 1,
+          "daily_net": {
+            "2026-12-28": -25065072.0
+          },
+          "stocks": [
+            {
+              "name": "九阳股份",
+              "ticker": "002242",
+              "change": -0.1,
+              "net_value": -25065072.0,
+              "concepts": [
+                "智能家居",
+                "净水概念",
+                "绿色电力"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-28"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "智能家居",
+              "count": 1
+            },
+            {
+              "name": "净水概念",
+              "count": 1
+            },
+            {
+              "name": "绿色电力",
+              "count": 1
+            }
+          ],
+          "alias": "杭州帮",
+          "style": "多席位波段",
+          "type": "短庄",
+          "desc": "多营业部同时操作一票，波段为主",
+          "known": true
+        },
+        {
+          "name": "深南东路",
+          "buy": 56719469.83,
+          "sell": 111175055.83,
+          "net": -54455586.0,
+          "days_on_board": 2,
+          "stock_count": 5,
+          "daily_net": {
+            "2026-12-30": -110946898.28,
+            "2026-12-28": 56491312.28
+          },
+          "stocks": [
+            {
+              "name": "华宏科技",
+              "ticker": "002645",
+              "change": 0.099705,
+              "net_value": 56527279.25,
+              "concepts": [
+                "稀土永磁",
+                "消费电子概念",
+                "2026中报预增"
+              ],
+              "limit_reason": "稀土永磁+稀土氧化物+机器人",
+              "first_date": "2026-12-28"
+            },
+            {
+              "name": "飞亚达B",
+              "ticker": "200026",
+              "change": -0.099885,
+              "net_value": 162570.72,
+              "concepts": [],
+              "limit_reason": null,
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "ST晨鸣B",
+              "ticker": "200488",
+              "change": 0.09375,
+              "net_value": 29619.86,
+              "concepts": [],
+              "limit_reason": null,
+              "first_date": "2026-12-28"
+            },
+            {
+              "name": "深深房B",
+              "ticker": "200029",
+              "change": -0.10061,
+              "net_value": -65586.83,
+              "concepts": [],
+              "limit_reason": null,
+              "first_date": "2026-12-28"
+            },
+            {
+              "name": "西安饮食",
+              "ticker": "000721",
+              "change": 0.001153,
+              "net_value": -111109469.0,
+              "concepts": [
+                "预制菜",
+                "职业教育",
+                "国企改革"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-30"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "预制菜",
+              "count": 1
+            },
+            {
+              "name": "职业教育",
+              "count": 1
+            },
+            {
+              "name": "国企改革",
+              "count": 1
+            },
+            {
+              "name": "稀土永磁",
+              "count": 1
+            },
+            {
+              "name": "消费电子概念",
+              "count": 1
+            }
+          ],
+          "alias": "深南东路",
+          "style": "—",
+          "type": "活跃游资",
+          "desc": "深圳深南东路系席位，短线资金出没",
+          "known": true
+        },
+        {
+          "name": "宁波桑田路",
+          "buy": 0.0,
+          "sell": 69187933.82,
+          "net": -69187933.82,
+          "days_on_board": 2,
+          "stock_count": 2,
+          "daily_net": {
+            "2026-12-29": -28516308.76,
+            "2026-12-28": -40671625.06
+          },
+          "stocks": [
+            {
+              "name": "英洛华",
+              "ticker": "000795",
+              "change": 0.099718,
+              "net_value": -28516308.76,
+              "concepts": [
+                "养老概念",
+                "减速器",
+                "医疗器械概念"
+              ],
+              "limit_reason": "稀土永磁+磁材扩产+机器人",
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "秦川机床",
+              "ticker": "000837",
+              "change": 0.100075,
+              "net_value": -40671625.06,
+              "concepts": [
+                "工业母机",
+                "减速器",
+                "人形机器人"
+              ],
+              "limit_reason": "机器人概念+RV减速器+机床",
+              "first_date": "2026-12-28"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "减速器",
+              "count": 2
+            },
+            {
+              "name": "养老概念",
+              "count": 1
+            },
+            {
+              "name": "医疗器械概念",
+              "count": 1
+            },
+            {
+              "name": "工业母机",
+              "count": 1
+            },
+            {
+              "name": "人形机器人",
+              "count": 1
+            }
+          ],
+          "alias": "宁波桑田路",
+          "style": "连板接力",
+          "type": "活跃游资",
+          "desc": "桑田路，连板接力、引导弱转强，套利为主",
+          "known": true
+        },
+        {
+          "name": "T王",
+          "buy": 207779818.37,
+          "sell": 309042584.19,
+          "net": -101262765.82,
+          "days_on_board": 3,
+          "stock_count": 63,
+          "daily_net": {
+            "2026-12-30": -56570626.87,
+            "2026-12-29": -31305405.17,
+            "2026-12-28": -13386733.78
+          },
+          "stocks": [
+            {
+              "name": "二六三",
+              "ticker": "002467",
+              "change": 0.011438,
+              "net_value": 36933462.71,
+              "concepts": [
+                "云办公",
+                "Web3.0",
+                "智慧政务"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "百花医药",
+              "ticker": "600721",
+              "change": 0.015169,
+              "net_value": 17734752.0,
+              "concepts": [
+                "减肥药",
+                "CRO概念",
+                "细胞免疫治疗"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "维科技术",
+              "ticker": "600152",
+              "change": -0.002829,
+              "net_value": 10448974.0,
+              "concepts": [
+                "锂电池概念",
+                "钠离子电池",
+                "固态电池"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-28"
+            },
+            {
+              "name": "*ST国中",
+              "ticker": "600187",
+              "change": 0.104478,
+              "net_value": 8657048.5,
+              "concepts": [
+                "黑龙江自贸区",
+                "振兴东北",
+                "PPP概念"
+              ],
+              "limit_reason": "实控人增持+污水处理+重大资产出售",
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "东方海洋",
+              "ticker": "002086",
+              "change": -0.100147,
+              "net_value": 7198010.4,
+              "concepts": [
+                "幽门螺杆菌概念",
+                "预制菜",
+                "猴痘概念"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "埃泰克",
+              "ticker": "603293",
+              "change": -0.034091,
+              "net_value": 6751618.84,
+              "concepts": [
+                "注册制次新股",
+                "小米汽车",
+                "汽车热管理"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-28"
+            },
+            {
+              "name": "广东鸿图",
+              "ticker": "002101",
+              "change": -0.029081,
+              "net_value": 6498193.0,
+              "concepts": [
+                "国企改革",
+                "两轮车",
+                "一体化压铸"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-28"
+            },
+            {
+              "name": "嘉美包装",
+              "ticker": "002969",
+              "change": -0.099576,
+              "net_value": 5843425.04,
+              "concepts": [
+                "一季报预增",
+                "啤酒概念",
+                "海峡两岸"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-30"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "ST板块",
+              "count": 21
+            },
+            {
+              "name": "华为鲲鹏",
+              "count": 10
+            },
+            {
+              "name": "预制菜",
+              "count": 7
+            },
+            {
+              "name": "Web3.0",
+              "count": 7
+            },
+            {
+              "name": "电子身份证",
+              "count": 6
+            }
+          ],
+          "alias": "T王",
+          "style": "每日做T",
+          "type": "散户/量化",
+          "desc": "每日做T的散户/通道席位集合",
+          "known": true
+        }
+      ],
+      "top_net_buy": [
+        {
+          "name": "温州帮",
+          "buy": 584192113.35,
+          "sell": 107085237.0,
+          "net": 477106876.35,
+          "days_on_board": 3,
+          "stock_count": 36,
+          "daily_net": {
+            "2026-12-30": 386306679.97,
+            "2026-12-29": 24597574.32,
+            "2026-12-28": 66202622.06
+          },
+          "stocks": [
+            {
+              "name": "启明星辰",
+              "ticker": "002439",
+              "change": 0.100207,
+              "net_value": 217181979.0,
+              "concepts": [
+                "华为欧拉",
+                "数据安全",
+                "华为鲲鹏"
+              ],
+              "limit_reason": "AI安全+网络安全+中国移动协同",
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "奇安信",
+              "ticker": "688561",
+              "change": 0.2,
+              "net_value": 68694560.92,
+              "concepts": [
+                "华为鲲鹏",
+                "数据安全",
+                "华为欧拉"
+              ],
+              "limit_reason": "AI安全+网络安全+AI攻击风险雷达",
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "海科新源",
+              "ticker": "301292",
+              "change": 0.199894,
+              "net_value": 54639512.0,
+              "concepts": [
+                "锂电池概念",
+                "钠离子电池",
+                "固态电池"
+              ],
+              "limit_reason": "固态电池+电解液溶剂+锂电材料",
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "吉大正元",
+              "ticker": "003029",
+              "change": 0.100154,
+              "net_value": 49013047.0,
+              "concepts": [
+                "电子身份证",
+                "数字水印",
+                "华为鲲鹏"
+              ],
+              "limit_reason": "抗量子密码+商用密码+数据安全+产业基金分配",
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "榕基软件",
+              "ticker": "002474",
+              "change": 0.099855,
+              "net_value": 36528846.4,
+              "concepts": [
+                "华为鲲鹏",
+                "云办公",
+                "Web3.0"
+              ],
+              "limit_reason": "数据要素+信息安全+智能政务一体机+信创",
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "华宏科技",
+              "ticker": "002645",
+              "change": 0.099705,
+              "net_value": 34573993.0,
+              "concepts": [
+                "稀土永磁",
+                "消费电子概念",
+                "2026中报预增"
+              ],
+              "limit_reason": "稀土永磁+稀土氧化物+机器人",
+              "first_date": "2026-12-28"
+            },
+            {
+              "name": "威派格",
+              "ticker": "603956",
+              "change": 0.067064,
+              "net_value": 25852874.9,
+              "concepts": [
+                "空间计算",
+                "智谱AI",
+                "华为昇腾"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-28"
+            },
+            {
+              "name": "长进光子",
+              "ticker": "688635",
+              "change": 0.199985,
+              "net_value": 20533793.16,
+              "concepts": [
+                "光纤概念",
+                "科创次新股",
+                "注册制次新股"
+              ],
+              "limit_reason": "特种光纤+光纤概念+商业航天",
+              "first_date": "2026-12-28"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "ST板块",
+              "count": 8
+            },
+            {
+              "name": "华为鲲鹏",
+              "count": 4
+            },
+            {
+              "name": "新型城镇化",
+              "count": 4
+            },
+            {
+              "name": "光伏建筑一体化",
+              "count": 4
+            },
+            {
+              "name": "稀土永磁",
+              "count": 3
+            }
+          ],
+          "alias": "温州帮",
+          "style": "区域短庄",
+          "type": "短庄",
+          "desc": "小市值冷门股吸筹-连板-断头铡刀出货，多席位联动",
+          "known": true
+        },
+        {
+          "name": "中山东路",
+          "buy": 101411165.16,
+          "sell": 195329.0,
+          "net": 101215836.16,
+          "days_on_board": 1,
+          "stock_count": 3,
+          "daily_net": {
+            "2026-12-29": 101215836.16
+          },
+          "stocks": [
+            {
+              "name": "英洛华",
+              "ticker": "000795",
+              "change": 0.099718,
+              "net_value": 60523273.0,
+              "concepts": [
+                "养老概念",
+                "减速器",
+                "医疗器械概念"
+              ],
+              "limit_reason": "稀土永磁+磁材扩产+机器人",
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "通鼎互联",
+              "ticker": "002491",
+              "change": 0.099919,
+              "net_value": 40887892.16,
+              "concepts": [
+                "光纤概念",
+                "5G",
+                "数据中心(AIDC)"
+              ],
+              "limit_reason": "光纤光缆+网络安全+零碳工厂",
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "兰石重装",
+              "ticker": "603169",
+              "change": 0.100318,
+              "net_value": -195329.0,
+              "concepts": [
+                "煤化工概念",
+                "超超临界发电",
+                "新疆振兴"
+              ],
+              "limit_reason": "核氢储+压缩空气储能+机器人+甘肃国资",
+              "first_date": "2026-12-29"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "养老概念",
+              "count": 1
+            },
+            {
+              "name": "减速器",
+              "count": 1
+            },
+            {
+              "name": "医疗器械概念",
+              "count": 1
+            },
+            {
+              "name": "光纤概念",
+              "count": 1
+            },
+            {
+              "name": "5G",
+              "count": 1
+            }
+          ],
+          "alias": "中山东路",
+          "style": "—",
+          "type": "活跃游资",
+          "desc": "南京/苏州中山东路系席位，短线资金出没",
+          "known": true
+        },
+        {
+          "name": "章盟主",
+          "buy": 72989100.0,
+          "sell": 6057642.0,
+          "net": 66931458.0,
+          "days_on_board": 2,
+          "stock_count": 2,
+          "daily_net": {
+            "2026-12-29": 59486264.0,
+            "2026-12-28": 7445194.0
+          },
+          "stocks": [
+            {
+              "name": "永茂泰",
+              "ticker": "605208",
+              "change": -0.04717,
+              "net_value": 72989100.0,
+              "concepts": [
+                "比亚迪概念",
+                "人形机器人",
+                "新能源汽车"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "ST欢瑞",
+              "ticker": "000892",
+              "change": -0.102273,
+              "net_value": -6057642.0,
+              "concepts": [
+                "文化传媒概念",
+                "短剧游戏",
+                "AI视频"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-28"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "比亚迪概念",
+              "count": 2
+            },
+            {
+              "name": "人形机器人",
+              "count": 2
+            },
+            {
+              "name": "新能源汽车",
+              "count": 2
+            },
+            {
+              "name": "文化传媒概念",
+              "count": 1
+            },
+            {
+              "name": "短剧游戏",
+              "count": 1
+            }
+          ],
+          "alias": "章盟主",
+          "style": "格局型/趋势型",
+          "type": "顶级游资",
+          "desc": "百亿级，大票主升浪重仓长拿，善庄，偏妖股二波加速",
+          "known": true
+        },
+        {
+          "name": "佛山系",
+          "buy": 66932687.0,
+          "sell": 2712727.28,
+          "net": 64219959.72,
+          "days_on_board": 2,
+          "stock_count": 3,
+          "daily_net": {
+            "2026-12-30": 66932687.0,
+            "2026-12-29": -2712727.28
+          },
+          "stocks": [
+            {
+              "name": "二六三",
+              "ticker": "002467",
+              "change": 0.011438,
+              "net_value": 38585710.0,
+              "concepts": [
+                "云办公",
+                "Web3.0",
+                "智慧政务"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "荣联科技",
+              "ticker": "002642",
+              "change": -0.099905,
+              "net_value": 28346977.0,
+              "concepts": [
+                "智慧政务",
+                "区块链",
+                "华为鲲鹏"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "福星股份",
+              "ticker": "000926",
+              "change": -0.088889,
+              "net_value": -2712727.28,
+              "concepts": [
+                "新型城镇化",
+                "装配式建筑",
+                "碳中和"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "智慧政务",
+              "count": 2
+            },
+            {
+              "name": "云办公",
+              "count": 1
+            },
+            {
+              "name": "Web3.0",
+              "count": 1
+            },
+            {
+              "name": "区块链",
+              "count": 1
+            },
+            {
+              "name": "华为鲲鹏",
+              "count": 1
+            }
+          ],
+          "alias": "佛山系",
+          "style": "首板套利/撬跌停",
+          "type": "顶级游资",
+          "desc": "低位首板直线封板，专撬连续跌停板（撬板王），次日出",
+          "known": true
+        },
+        {
+          "name": "低位挖掘",
+          "buy": 78845397.65,
+          "sell": 18318823.94,
+          "net": 60526573.71,
+          "days_on_board": 2,
+          "stock_count": 6,
+          "daily_net": {
+            "2026-12-29": 60542490.65,
+            "2026-12-28": -15916.94
+          },
+          "stocks": [
+            {
+              "name": "奇安信",
+              "ticker": "688561",
+              "change": 0.2,
+              "net_value": 44469179.84,
+              "concepts": [
+                "华为鲲鹏",
+                "数据安全",
+                "华为欧拉"
+              ],
+              "limit_reason": "AI安全+网络安全+AI攻击风险雷达",
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "盛邦安全",
+              "ticker": "688651",
+              "change": 0.2,
+              "net_value": 22120353.56,
+              "concepts": [
+                "网络安全",
+                "数据安全",
+                "空间计算"
+              ],
+              "limit_reason": "抗量子密码+卫星互联网安全+AI安全网关",
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "绿地控股",
+              "ticker": "600606",
+              "change": -0.094595,
+              "net_value": 9951786.25,
+              "concepts": [
+                "特色小镇",
+                "物业管理",
+                "新型城镇化"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "ST国晟",
+              "ticker": "603778",
+              "change": 0.061728,
+              "net_value": 2304078.0,
+              "concepts": [
+                "HJT电池",
+                "TOPCON电池",
+                "硅能源"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "ST晨鸣B",
+              "ticker": "200488",
+              "change": 0.09375,
+              "net_value": -15916.94,
+              "concepts": [],
+              "limit_reason": null,
+              "first_date": "2026-12-28"
+            },
+            {
+              "name": "飞天诚信",
+              "ticker": "300386",
+              "change": 0.147752,
+              "net_value": -18302907.0,
+              "concepts": [
+                "跨境支付(CIPS)",
+                "移动支付",
+                "数字货币"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "数据安全",
+              "count": 2
+            },
+            {
+              "name": "华为鲲鹏",
+              "count": 1
+            },
+            {
+              "name": "华为欧拉",
+              "count": 1
+            },
+            {
+              "name": "网络安全",
+              "count": 1
+            },
+            {
+              "name": "空间计算",
+              "count": 1
+            }
+          ],
+          "alias": "低位挖掘",
+          "style": "补涨挖掘",
+          "type": "活跃游资",
+          "desc": "低位首板/跟风板挖掘，高位分歧即离场",
+          "known": true
+        },
+        {
+          "name": "成都系",
+          "buy": 21678970.1,
+          "sell": 2555972.0,
+          "net": 19122998.1,
+          "days_on_board": 2,
+          "stock_count": 5,
+          "daily_net": {
+            "2026-12-30": 21091775.1,
+            "2026-12-29": -1968777.0
+          },
+          "stocks": [
+            {
+              "name": "金融街",
+              "ticker": "000402",
+              "change": 0.10119,
+              "net_value": 21628528.1,
+              "concepts": [
+                "物业管理",
+                "特色小镇",
+                "装配式建筑"
+              ],
+              "limit_reason": "房地产+城市更新+融资担保+北京国资",
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "山鹰国际",
+              "ticker": "600567",
+              "change": -0.106383,
+              "net_value": 50442.0,
+              "concepts": [
+                "生物质能发电",
+                "碳交易",
+                "固废处理"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "宏图转债",
+              "ticker": "118027",
+              "change": 0.075407,
+              "net_value": -6640.0,
+              "concepts": [],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "锡装股份",
+              "ticker": "001332",
+              "change": 0.066034,
+              "net_value": -536753.0,
+              "concepts": [
+                "核电",
+                "光伏概念",
+                "固态电池"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "通鼎互联",
+              "ticker": "002491",
+              "change": 0.099919,
+              "net_value": -2012579.0,
+              "concepts": [
+                "光纤概念",
+                "5G",
+                "数据中心(AIDC)"
+              ],
+              "limit_reason": "光纤光缆+网络安全+零碳工厂",
+              "first_date": "2026-12-29"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "物业管理",
+              "count": 1
+            },
+            {
+              "name": "特色小镇",
+              "count": 1
+            },
+            {
+              "name": "装配式建筑",
+              "count": 1
+            },
+            {
+              "name": "核电",
+              "count": 1
+            },
+            {
+              "name": "光伏概念",
+              "count": 1
+            }
+          ],
+          "alias": "成都系",
+          "style": "首板套利",
+          "type": "活跃游资",
+          "desc": "超跌急拉首板，常做尾盘股与跟风股，次日出货",
+          "known": true
+        },
+        {
+          "name": "bike770",
+          "buy": 16583078.0,
+          "sell": 0.0,
+          "net": 16583078.0,
+          "days_on_board": 1,
+          "stock_count": 1,
+          "daily_net": {
+            "2026-12-28": 16583078.0
+          },
+          "stocks": [
+            {
+              "name": "楚天龙",
+              "ticker": "003040",
+              "change": 0.024718,
+              "net_value": 16583078.0,
+              "concepts": [
+                "移动支付",
+                "数字货币",
+                "电子身份证"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-28"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "移动支付",
+              "count": 1
+            },
+            {
+              "name": "数字货币",
+              "count": 1
+            },
+            {
+              "name": "电子身份证",
+              "count": 1
+            }
+          ],
+          "alias": null,
+          "style": null,
+          "type": "未识别",
+          "desc": null,
+          "known": false
+        },
+        {
+          "name": "炒股养家",
+          "buy": 55495194.0,
+          "sell": 39055223.66,
+          "net": 16439970.34,
+          "days_on_board": 2,
+          "stock_count": 2,
+          "daily_net": {
+            "2026-12-30": 55495194.0,
+            "2026-12-29": -39055223.66
+          },
+          "stocks": [
+            {
+              "name": "天融信",
+              "ticker": "002212",
+              "change": 0.017561,
+              "net_value": 55495194.0,
+              "concepts": [
+                "华为鲲鹏",
+                "EDR概念",
+                "财税数字化"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "奇安信",
+              "ticker": "688561",
+              "change": 0.2,
+              "net_value": -39055223.66,
+              "concepts": [
+                "华为鲲鹏",
+                "数据安全",
+                "华为欧拉"
+              ],
+              "limit_reason": "AI安全+网络安全+AI攻击风险雷达",
+              "first_date": "2026-12-29"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "华为鲲鹏",
+              "count": 2
+            },
+            {
+              "name": "EDR概念",
+              "count": 1
+            },
+            {
+              "name": "财税数字化",
+              "count": 1
+            },
+            {
+              "name": "数据安全",
+              "count": 1
+            },
+            {
+              "name": "华为欧拉",
+              "count": 1
+            }
+          ],
+          "alias": "炒股养家",
+          "style": "一字板/通道",
+          "type": "顶级游资",
+          "desc": "养家心法，通道排一字/首板，情绪周期鼻祖",
+          "known": true
+        },
+        {
+          "name": "北京帮",
+          "buy": 10020955.24,
+          "sell": 519674.5,
+          "net": 9501280.74,
+          "days_on_board": 2,
+          "stock_count": 4,
+          "daily_net": {
+            "2026-12-30": 2704077.34,
+            "2026-12-29": 6797203.4
+          },
+          "stocks": [
+            {
+              "name": "永泰能源",
+              "ticker": "600157",
+              "change": -0.094737,
+              "net_value": 8452650.34,
+              "concepts": [
+                "超超临界发电",
+                "煤炭概念",
+                "煤化工概念"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "*ST九鼎",
+              "ticker": "600053",
+              "change": -0.099448,
+              "net_value": 1328838.0,
+              "concepts": [
+                "PPP概念",
+                "ST板块",
+                "跨境电商"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "供销大集",
+              "ticker": "000564",
+              "change": -0.103448,
+              "net_value": 239466.9,
+              "concepts": [
+                "农村电商",
+                "粮食概念",
+                "供销社"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "*ST航图",
+              "ticker": "688066",
+              "change": 0.2,
+              "net_value": -519674.5,
+              "concepts": [
+                "碳中和",
+                "钙钛矿电池",
+                "ST板块"
+              ],
+              "limit_reason": "退市博弈+卫星遥感+华为昇腾",
+              "first_date": "2026-12-30"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "超超临界发电",
+              "count": 2
+            },
+            {
+              "name": "煤炭概念",
+              "count": 2
+            },
+            {
+              "name": "煤化工概念",
+              "count": 2
+            },
+            {
+              "name": "ST板块",
+              "count": 2
+            },
+            {
+              "name": "碳中和",
+              "count": 1
+            }
+          ],
+          "alias": "北京帮",
+          "style": "弱市低活跃",
+          "type": "短庄",
+          "desc": "实力雄厚，弱市时活跃度下降",
+          "known": true
+        },
+        {
+          "name": "敢死队",
+          "buy": 7298353.37,
+          "sell": 2283090.5,
+          "net": 5015262.87,
+          "days_on_board": 3,
+          "stock_count": 4,
+          "daily_net": {
+            "2026-12-30": 2900623.67,
+            "2026-12-29": 3768566.2,
+            "2026-12-28": -1653927.0
+          },
+          "stocks": [
+            {
+              "name": "神驰机电",
+              "ticker": "603109",
+              "change": -0.03978,
+              "net_value": 4397729.7,
+              "concepts": [
+                "新能源汽车",
+                "机器人概念",
+                "农机"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "*ST仕净",
+              "ticker": "301030",
+              "change": -0.2,
+              "net_value": 2417898.0,
+              "concepts": [
+                "光伏概念",
+                "TOPCON电池",
+                "ST板块"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "*ST航图",
+              "ticker": "688066",
+              "change": 0.2,
+              "net_value": -146437.83000000002,
+              "concepts": [
+                "碳中和",
+                "钙钛矿电池",
+                "ST板块"
+              ],
+              "limit_reason": "退市博弈+卫星遥感+华为昇腾",
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "汇金股份",
+              "ticker": "300368",
+              "change": -0.163408,
+              "net_value": -1653927.0,
+              "concepts": [
+                "无人零售",
+                "互联网金融",
+                "信创"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-28"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "ST板块",
+              "count": 3
+            },
+            {
+              "name": "碳中和",
+              "count": 2
+            },
+            {
+              "name": "钙钛矿电池",
+              "count": 2
+            },
+            {
+              "name": "光伏概念",
+              "count": 1
+            },
+            {
+              "name": "TOPCON电池",
+              "count": 1
+            }
+          ],
+          "alias": "敢死队",
+          "style": "敢死队",
+          "type": "活跃游资",
+          "desc": "宁波敢死队，万手联排打板，隔日为主",
+          "known": true
+        }
+      ],
+      "top_net_sell": [
+        {
+          "name": "T王",
+          "buy": 207779818.37,
+          "sell": 309042584.19,
+          "net": -101262765.82,
+          "days_on_board": 3,
+          "stock_count": 63,
+          "daily_net": {
+            "2026-12-30": -56570626.87,
+            "2026-12-29": -31305405.17,
+            "2026-12-28": -13386733.78
+          },
+          "stocks": [
+            {
+              "name": "二六三",
+              "ticker": "002467",
+              "change": 0.011438,
+              "net_value": 36933462.71,
+              "concepts": [
+                "云办公",
+                "Web3.0",
+                "智慧政务"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "百花医药",
+              "ticker": "600721",
+              "change": 0.015169,
+              "net_value": 17734752.0,
+              "concepts": [
+                "减肥药",
+                "CRO概念",
+                "细胞免疫治疗"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "维科技术",
+              "ticker": "600152",
+              "change": -0.002829,
+              "net_value": 10448974.0,
+              "concepts": [
+                "锂电池概念",
+                "钠离子电池",
+                "固态电池"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-28"
+            },
+            {
+              "name": "*ST国中",
+              "ticker": "600187",
+              "change": 0.104478,
+              "net_value": 8657048.5,
+              "concepts": [
+                "黑龙江自贸区",
+                "振兴东北",
+                "PPP概念"
+              ],
+              "limit_reason": "实控人增持+污水处理+重大资产出售",
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "东方海洋",
+              "ticker": "002086",
+              "change": -0.100147,
+              "net_value": 7198010.4,
+              "concepts": [
+                "幽门螺杆菌概念",
+                "预制菜",
+                "猴痘概念"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "埃泰克",
+              "ticker": "603293",
+              "change": -0.034091,
+              "net_value": 6751618.84,
+              "concepts": [
+                "注册制次新股",
+                "小米汽车",
+                "汽车热管理"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-28"
+            },
+            {
+              "name": "广东鸿图",
+              "ticker": "002101",
+              "change": -0.029081,
+              "net_value": 6498193.0,
+              "concepts": [
+                "国企改革",
+                "两轮车",
+                "一体化压铸"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-28"
+            },
+            {
+              "name": "嘉美包装",
+              "ticker": "002969",
+              "change": -0.099576,
+              "net_value": 5843425.04,
+              "concepts": [
+                "一季报预增",
+                "啤酒概念",
+                "海峡两岸"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-30"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "ST板块",
+              "count": 21
+            },
+            {
+              "name": "华为鲲鹏",
+              "count": 10
+            },
+            {
+              "name": "预制菜",
+              "count": 7
+            },
+            {
+              "name": "Web3.0",
+              "count": 7
+            },
+            {
+              "name": "电子身份证",
+              "count": 6
+            }
+          ],
+          "alias": "T王",
+          "style": "每日做T",
+          "type": "散户/量化",
+          "desc": "每日做T的散户/通道席位集合",
+          "known": true
+        },
+        {
+          "name": "宁波桑田路",
+          "buy": 0.0,
+          "sell": 69187933.82,
+          "net": -69187933.82,
+          "days_on_board": 2,
+          "stock_count": 2,
+          "daily_net": {
+            "2026-12-29": -28516308.76,
+            "2026-12-28": -40671625.06
+          },
+          "stocks": [
+            {
+              "name": "英洛华",
+              "ticker": "000795",
+              "change": 0.099718,
+              "net_value": -28516308.76,
+              "concepts": [
+                "养老概念",
+                "减速器",
+                "医疗器械概念"
+              ],
+              "limit_reason": "稀土永磁+磁材扩产+机器人",
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "秦川机床",
+              "ticker": "000837",
+              "change": 0.100075,
+              "net_value": -40671625.06,
+              "concepts": [
+                "工业母机",
+                "减速器",
+                "人形机器人"
+              ],
+              "limit_reason": "机器人概念+RV减速器+机床",
+              "first_date": "2026-12-28"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "减速器",
+              "count": 2
+            },
+            {
+              "name": "养老概念",
+              "count": 1
+            },
+            {
+              "name": "医疗器械概念",
+              "count": 1
+            },
+            {
+              "name": "工业母机",
+              "count": 1
+            },
+            {
+              "name": "人形机器人",
+              "count": 1
+            }
+          ],
+          "alias": "宁波桑田路",
+          "style": "连板接力",
+          "type": "活跃游资",
+          "desc": "桑田路，连板接力、引导弱转强，套利为主",
+          "known": true
+        },
+        {
+          "name": "深南东路",
+          "buy": 56719469.83,
+          "sell": 111175055.83,
+          "net": -54455586.0,
+          "days_on_board": 2,
+          "stock_count": 5,
+          "daily_net": {
+            "2026-12-30": -110946898.28,
+            "2026-12-28": 56491312.28
+          },
+          "stocks": [
+            {
+              "name": "华宏科技",
+              "ticker": "002645",
+              "change": 0.099705,
+              "net_value": 56527279.25,
+              "concepts": [
+                "稀土永磁",
+                "消费电子概念",
+                "2026中报预增"
+              ],
+              "limit_reason": "稀土永磁+稀土氧化物+机器人",
+              "first_date": "2026-12-28"
+            },
+            {
+              "name": "飞亚达B",
+              "ticker": "200026",
+              "change": -0.099885,
+              "net_value": 162570.72,
+              "concepts": [],
+              "limit_reason": null,
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "ST晨鸣B",
+              "ticker": "200488",
+              "change": 0.09375,
+              "net_value": 29619.86,
+              "concepts": [],
+              "limit_reason": null,
+              "first_date": "2026-12-28"
+            },
+            {
+              "name": "深深房B",
+              "ticker": "200029",
+              "change": -0.10061,
+              "net_value": -65586.83,
+              "concepts": [],
+              "limit_reason": null,
+              "first_date": "2026-12-28"
+            },
+            {
+              "name": "西安饮食",
+              "ticker": "000721",
+              "change": 0.001153,
+              "net_value": -111109469.0,
+              "concepts": [
+                "预制菜",
+                "职业教育",
+                "国企改革"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-30"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "预制菜",
+              "count": 1
+            },
+            {
+              "name": "职业教育",
+              "count": 1
+            },
+            {
+              "name": "国企改革",
+              "count": 1
+            },
+            {
+              "name": "稀土永磁",
+              "count": 1
+            },
+            {
+              "name": "消费电子概念",
+              "count": 1
+            }
+          ],
+          "alias": "深南东路",
+          "style": "—",
+          "type": "活跃游资",
+          "desc": "深圳深南东路系席位，短线资金出没",
+          "known": true
+        },
+        {
+          "name": "杭州帮",
+          "buy": 0.0,
+          "sell": 25065072.0,
+          "net": -25065072.0,
+          "days_on_board": 1,
+          "stock_count": 1,
+          "daily_net": {
+            "2026-12-28": -25065072.0
+          },
+          "stocks": [
+            {
+              "name": "九阳股份",
+              "ticker": "002242",
+              "change": -0.1,
+              "net_value": -25065072.0,
+              "concepts": [
+                "智能家居",
+                "净水概念",
+                "绿色电力"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-28"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "智能家居",
+              "count": 1
+            },
+            {
+              "name": "净水概念",
+              "count": 1
+            },
+            {
+              "name": "绿色电力",
+              "count": 1
+            }
+          ],
+          "alias": "杭州帮",
+          "style": "多席位波段",
+          "type": "短庄",
+          "desc": "多营业部同时操作一票，波段为主",
+          "known": true
+        },
+        {
+          "name": "广东帮",
+          "buy": 0.0,
+          "sell": 24020335.0,
+          "net": -24020335.0,
+          "days_on_board": 2,
+          "stock_count": 3,
+          "daily_net": {
+            "2026-12-30": -17919791.0,
+            "2026-12-29": -6100544.0
+          },
+          "stocks": [
+            {
+              "name": "深深房A",
+              "ticker": "000029",
+              "change": -0.099925,
+              "net_value": -6100544.0,
+              "concepts": [
+                "深圳国企改革",
+                "物业管理",
+                "粤港澳大湾区"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "众泰汽车",
+              "ticker": "000980",
+              "change": -0.096154,
+              "net_value": -6481230.0,
+              "concepts": [
+                "新能源汽车",
+                "百度概念",
+                "中俄贸易概念"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "吉大正元",
+              "ticker": "003029",
+              "change": 0.100154,
+              "net_value": -11438561.0,
+              "concepts": [
+                "电子身份证",
+                "数字水印",
+                "华为鲲鹏"
+              ],
+              "limit_reason": "抗量子密码+商用密码+数据安全+产业基金分配",
+              "first_date": "2026-12-30"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "新能源汽车",
+              "count": 1
+            },
+            {
+              "name": "百度概念",
+              "count": 1
+            },
+            {
+              "name": "中俄贸易概念",
+              "count": 1
+            },
+            {
+              "name": "电子身份证",
+              "count": 1
+            },
+            {
+              "name": "数字水印",
+              "count": 1
+            }
+          ],
+          "alias": "广东帮",
+          "style": "本地短庄",
+          "type": "短庄",
+          "desc": "广东本地席位联动",
+          "known": true
+        },
+        {
+          "name": "余哥",
+          "buy": 0.0,
+          "sell": 9660862.0,
+          "net": -9660862.0,
+          "days_on_board": 1,
+          "stock_count": 1,
+          "daily_net": {
+            "2026-12-29": -9660862.0
+          },
+          "stocks": [
+            {
+              "name": "ST海龙",
+              "ticker": "000677",
+              "change": -0.10219,
+              "net_value": -9660862.0,
+              "concepts": [
+                "京津冀一体化",
+                "ST板块",
+                "低空经济"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "京津冀一体化",
+              "count": 1
+            },
+            {
+              "name": "ST板块",
+              "count": 1
+            },
+            {
+              "name": "低空经济",
+              "count": 1
+            }
+          ],
+          "alias": "余哥",
+          "style": "大妖股合力",
+          "type": "活跃游资",
+          "desc": "95后，机构+游资合力大妖股，上榜后常回调",
+          "known": true
+        },
+        {
+          "name": "三板组",
+          "buy": 395854.0,
+          "sell": 8789088.0,
+          "net": -8393234.0,
+          "days_on_board": 3,
+          "stock_count": 3,
+          "daily_net": {
+            "2026-12-30": -169600.0,
+            "2026-12-29": 395854.0,
+            "2026-12-28": -8619488.0
+          },
+          "stocks": [
+            {
+              "name": "ST高发",
+              "ticker": "600807",
+              "change": -0.101796,
+              "net_value": 395854.0,
+              "concepts": [
+                "物业管理",
+                "国企改革",
+                "生态农业"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            },
+            {
+              "name": "*ST英飞",
+              "ticker": "002528",
+              "change": 0.099057,
+              "net_value": -169600.0,
+              "concepts": [
+                "国资云",
+                "深圳国企改革",
+                "ST板块"
+              ],
+              "limit_reason": "重整执行完毕+集成电路转型+深圳国资",
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "威派格",
+              "ticker": "603956",
+              "change": 0.067064,
+              "net_value": -8619488.0,
+              "concepts": [
+                "空间计算",
+                "智谱AI",
+                "华为昇腾"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-28"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "国资云",
+              "count": 1
+            },
+            {
+              "name": "深圳国企改革",
+              "count": 1
+            },
+            {
+              "name": "ST板块",
+              "count": 1
+            },
+            {
+              "name": "物业管理",
+              "count": 1
+            },
+            {
+              "name": "国企改革",
+              "count": 1
+            }
+          ],
+          "alias": null,
+          "style": null,
+          "type": "未识别",
+          "desc": null,
+          "known": false
+        },
+        {
+          "name": "山东帮",
+          "buy": 200585.2,
+          "sell": 6452804.0,
+          "net": -6252218.8,
+          "days_on_board": 2,
+          "stock_count": 2,
+          "daily_net": {
+            "2026-12-30": 200585.2,
+            "2026-12-28": -6452804.0
+          },
+          "stocks": [
+            {
+              "name": "*ST康乐",
+              "ticker": "920575",
+              "change": -0.245283,
+              "net_value": 200585.2,
+              "concepts": [],
+              "limit_reason": null,
+              "first_date": "2026-12-30"
+            },
+            {
+              "name": "ST欢瑞",
+              "ticker": "000892",
+              "change": -0.102273,
+              "net_value": -6452804.0,
+              "concepts": [
+                "文化传媒概念",
+                "短剧游戏",
+                "AI视频"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-28"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "文化传媒概念",
+              "count": 1
+            },
+            {
+              "name": "短剧游戏",
+              "count": 1
+            },
+            {
+              "name": "AI视频",
+              "count": 1
+            }
+          ],
+          "alias": "山东帮",
+          "style": "多席位短庄",
+          "type": "短庄",
+          "desc": "多席位联合行动，同时盘踞数只次新，对倒拉升",
+          "known": true
+        },
+        {
+          "name": "欢乐海岸",
+          "buy": 0.0,
+          "sell": 4056463.8,
+          "net": -4056463.8,
+          "days_on_board": 1,
+          "stock_count": 1,
+          "daily_net": {
+            "2026-12-28": -4056463.8
+          },
+          "stocks": [
+            {
+              "name": "九阳股份",
+              "ticker": "002242",
+              "change": -0.1,
+              "net_value": -4056463.8,
+              "concepts": [
+                "智能家居",
+                "净水概念",
+                "绿色电力"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-28"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "智能家居",
+              "count": 1
+            },
+            {
+              "name": "净水概念",
+              "count": 1
+            },
+            {
+              "name": "绿色电力",
+              "count": 1
+            }
+          ],
+          "alias": "欢乐海岸",
+          "style": "高位接力/锁仓",
+          "type": "顶级游资",
+          "desc": "专做高位板，上亿封单后锁仓，善庄",
+          "known": true
+        },
+        {
+          "name": "涅盘重升",
+          "buy": 0.0,
+          "sell": 2422739.47,
+          "net": -2422739.47,
+          "days_on_board": 1,
+          "stock_count": 1,
+          "daily_net": {
+            "2026-12-29": -2422739.47
+          },
+          "stocks": [
+            {
+              "name": "*ST实达",
+              "ticker": "600734",
+              "change": 0.059701,
+              "net_value": -2422739.47,
+              "concepts": [
+                "ST板块",
+                "国企改革",
+                "国资云"
+              ],
+              "limit_reason": null,
+              "first_date": "2026-12-29"
+            }
+          ],
+          "concepts": [
+            {
+              "name": "ST板块",
+              "count": 1
+            },
+            {
+              "name": "国企改革",
+              "count": 1
+            },
+            {
+              "name": "国资云",
+              "count": 1
+            }
+          ],
+          "alias": null,
+          "style": null,
+          "type": "未识别",
+          "desc": null,
+          "known": false
+        }
+      ]
     }
   },
   "hot_stocks": [
@@ -4776,8 +8292,8 @@
           "turnover_ratio": 0.039864635696462564,
           "main_net_inflow": -23467900.0,
           "shared_sectors": [
-            "5G",
-            "光伏概念"
+            "光伏概念",
+            "5G"
           ]
         },
         {
@@ -4790,8 +8306,8 @@
           "turnover_ratio": 0.046336861351981465,
           "main_net_inflow": 495800.0,
           "shared_sectors": [
-            "5G",
-            "光伏概念"
+            "光伏概念",
+            "5G"
           ]
         },
         {
@@ -4804,8 +8320,8 @@
           "turnover_ratio": 0.016674021773697846,
           "main_net_inflow": -33939800.0,
           "shared_sectors": [
-            "汽车电子",
-            "无人机"
+            "无人机",
+            "汽车电子"
           ]
         },
         {
@@ -5897,8 +9413,8 @@
           "turnover_ratio": 0.08796309536943565,
           "main_net_inflow": -276000000.0,
           "shared_sectors": [
-            "创投",
-            "新能源汽车"
+            "新能源汽车",
+            "创投"
           ]
         },
         {
@@ -5911,8 +9427,8 @@
           "turnover_ratio": 0.016674021773697846,
           "main_net_inflow": -33939800.0,
           "shared_sectors": [
-            "智能家居",
-            "新能源汽车"
+            "新能源汽车",
+            "智能家居"
           ]
         },
         {
@@ -5925,8 +9441,8 @@
           "turnover_ratio": 0.28545527438184987,
           "main_net_inflow": 17206300.0,
           "shared_sectors": [
-            "智能家居",
-            "新能源汽车"
+            "新能源汽车",
+            "智能家居"
           ]
         },
         {
@@ -7216,9 +10732,9 @@
           "turnover_ratio": 0.09828993152712186,
           "main_net_inflow": -185000000.0,
           "shared_sectors": [
-            "云计算",
             "物联网",
-            "网络安全"
+            "网络安全",
+            "云计算"
           ]
         },
         {
@@ -7231,8 +10747,8 @@
           "turnover_ratio": 0.34146741180223045,
           "main_net_inflow": -15547800.0,
           "shared_sectors": [
-            "云计算",
-            "网络安全"
+            "网络安全",
+            "云计算"
           ]
         },
         {
@@ -7864,11 +11380,11 @@
           "turnover_ratio": 0.34146741180223045,
           "main_net_inflow": -15547800.0,
           "shared_sectors": [
-            "智慧城市",
-            "网络安全",
             "云计算",
-            "智能医疗",
-            "互联网金融"
+            "网络安全",
+            "智慧城市",
+            "互联网金融",
+            "智能医疗"
           ]
         },
         {
@@ -7881,10 +11397,10 @@
           "turnover_ratio": 0.15134215987122934,
           "main_net_inflow": 202000000.0,
           "shared_sectors": [
-            "网络安全",
+            "物联网",
             "智慧城市",
-            "互联网金融",
-            "物联网"
+            "网络安全",
+            "互联网金融"
           ]
         },
         {
@@ -7897,10 +11413,10 @@
           "turnover_ratio": 0.03748034831562905,
           "main_net_inflow": 5244400.000000001,
           "shared_sectors": [
-            "云计算",
-            "智能医疗",
             "物联网",
-            "智慧城市"
+            "智能医疗",
+            "智慧城市",
+            "云计算"
           ]
         },
         {
@@ -7913,10 +11429,10 @@
           "turnover_ratio": 0.03653669289295178,
           "main_net_inflow": -24708700.0,
           "shared_sectors": [
-            "云计算",
-            "智能医疗",
             "物联网",
-            "智慧城市"
+            "智能医疗",
+            "智慧城市",
+            "云计算"
           ]
         },
         {
@@ -7929,9 +11445,9 @@
           "turnover_ratio": 0.29311685098745704,
           "main_net_inflow": -221000000.0,
           "shared_sectors": [
-            "云计算",
             "物联网",
-            "网络安全"
+            "网络安全",
+            "云计算"
           ]
         },
         {
@@ -7944,9 +11460,9 @@
           "turnover_ratio": 0.04570951221032325,
           "main_net_inflow": -174000000.0,
           "shared_sectors": [
+            "物联网",
             "智慧城市",
-            "互联网金融",
-            "物联网"
+            "互联网金融"
           ]
         },
         {
@@ -7959,8 +11475,8 @@
           "turnover_ratio": 0.03454733779238346,
           "main_net_inflow": -59387500.0,
           "shared_sectors": [
-            "智能医疗",
             "智慧城市",
+            "智能医疗",
             "网络安全"
           ]
         },
@@ -8435,8 +11951,8 @@
           "turnover_ratio": 0.060947170149146836,
           "main_net_inflow": -515000000.00000006,
           "shared_sectors": [
-            "无人驾驶",
-            "新能源汽车"
+            "新能源汽车",
+            "无人驾驶"
           ]
         },
         {
@@ -8449,8 +11965,8 @@
           "turnover_ratio": 0.016674021773697846,
           "main_net_inflow": -33939800.0,
           "shared_sectors": [
-            "无人驾驶",
-            "新能源汽车"
+            "新能源汽车",
+            "无人驾驶"
           ]
         },
         {
@@ -9388,9 +12904,9 @@
           "turnover_ratio": 0.016674021773697846,
           "main_net_inflow": -33939800.0,
           "shared_sectors": [
-            "无人驾驶",
+            "新能源汽车",
             "机器人概念",
-            "新能源汽车"
+            "无人驾驶"
           ]
         },
         {
@@ -9403,8 +12919,8 @@
           "turnover_ratio": 0.0018243135233623985,
           "main_net_inflow": -61529399.99999999,
           "shared_sectors": [
-            "无人驾驶",
-            "新能源汽车"
+            "新能源汽车",
+            "无人驾驶"
           ]
         },
         {
@@ -9417,8 +12933,8 @@
           "turnover_ratio": 0.20727124199555738,
           "main_net_inflow": -160000000.0,
           "shared_sectors": [
-            "机器人概念",
-            "新能源汽车"
+            "新能源汽车",
+            "机器人概念"
           ]
         },
         {
@@ -9445,8 +12961,8 @@
           "turnover_ratio": 0.08796309536943565,
           "main_net_inflow": -276000000.0,
           "shared_sectors": [
-            "机器人概念",
-            "新能源汽车"
+            "新能源汽车",
+            "机器人概念"
           ]
         },
         {
@@ -9473,8 +12989,8 @@
           "turnover_ratio": 0.20843518754533574,
           "main_net_inflow": -567000000.0,
           "shared_sectors": [
-            "机器人概念",
-            "新能源汽车"
+            "新能源汽车",
+            "机器人概念"
           ]
         },
         {
@@ -9487,8 +13003,8 @@
           "turnover_ratio": 0.28545527438184987,
           "main_net_inflow": 17206300.0,
           "shared_sectors": [
-            "机器人概念",
-            "新能源汽车"
+            "新能源汽车",
+            "机器人概念"
           ]
         }
       ],
@@ -10671,8 +14187,8 @@
         }
       ],
       "main_sector": [
-        "创投",
         "锂电池概念",
+        "创投",
         "物业管理"
       ]
     },
@@ -11786,8 +15302,8 @@
           "turnover_ratio": 0.060947170149146836,
           "main_net_inflow": -515000000.00000006,
           "shared_sectors": [
-            "机器人概念",
-            "新能源汽车"
+            "新能源汽车",
+            "机器人概念"
           ]
         },
         {
@@ -11800,8 +15316,8 @@
           "turnover_ratio": 0.08796309536943565,
           "main_net_inflow": -276000000.0,
           "shared_sectors": [
-            "机器人概念",
-            "新能源汽车"
+            "新能源汽车",
+            "机器人概念"
           ]
         },
         {
@@ -11814,8 +15330,8 @@
           "turnover_ratio": 0.20843518754533574,
           "main_net_inflow": -567000000.0,
           "shared_sectors": [
-            "机器人概念",
-            "新能源汽车"
+            "新能源汽车",
+            "机器人概念"
           ]
         },
         {
@@ -11828,8 +15344,8 @@
           "turnover_ratio": 0.016674021773697846,
           "main_net_inflow": -33939800.0,
           "shared_sectors": [
-            "机器人概念",
-            "新能源汽车"
+            "新能源汽车",
+            "机器人概念"
           ]
         },
         {
@@ -11842,8 +15358,8 @@
           "turnover_ratio": 0.28545527438184987,
           "main_net_inflow": 17206300.0,
           "shared_sectors": [
-            "机器人概念",
-            "新能源汽车"
+            "新能源汽车",
+            "机器人概念"
           ]
         },
         {
@@ -12712,8 +16228,8 @@
           "turnover_ratio": 0.09926187301587301,
           "main_net_inflow": -55437000.0,
           "shared_sectors": [
-            "机器人概念",
-            "光伏概念"
+            "光伏概念",
+            "机器人概念"
           ]
         },
         {
@@ -12740,8 +16256,8 @@
           "turnover_ratio": 0.039864635696462564,
           "main_net_inflow": -23467900.0,
           "shared_sectors": [
-            "机器人概念",
-            "光伏概念"
+            "光伏概念",
+            "机器人概念"
           ]
         },
         {
@@ -12754,8 +16270,8 @@
           "turnover_ratio": 0.046336861351981465,
           "main_net_inflow": 495800.0,
           "shared_sectors": [
-            "机器人概念",
-            "光伏概念"
+            "光伏概念",
+            "机器人概念"
           ]
         },
         {
@@ -14058,9 +17574,9 @@
           "turnover_ratio": 0.05457775847228583,
           "main_net_inflow": 11749300.0,
           "shared_sectors": [
-            "充电桩",
             "高端装备",
-            "新能源汽车"
+            "新能源汽车",
+            "充电桩"
           ]
         },
         {
@@ -14087,8 +17603,8 @@
           "turnover_ratio": 0.28545527438184987,
           "main_net_inflow": 17206300.0,
           "shared_sectors": [
-            "充电桩",
-            "新能源汽车"
+            "新能源汽车",
+            "充电桩"
           ]
         },
         {
@@ -14160,7 +17676,7 @@
       "main_sector": [
         "新能源汽车",
         "高端装备",
-        "新疆振兴"
+        "充电桩"
       ]
     },
     {
@@ -14939,8 +18455,8 @@
           "turnover_ratio": 0.2086939285573084,
           "main_net_inflow": null,
           "shared_sectors": [
-            "安防",
-            "在线教育"
+            "在线教育",
+            "安防"
           ]
         },
         {
@@ -16095,8 +19611,8 @@
           "turnover_ratio": 0.03492261986790678,
           "main_net_inflow": -69148900.0,
           "shared_sectors": [
-            "机器人概念",
-            "光伏概念"
+            "光伏概念",
+            "机器人概念"
           ]
         },
         {
@@ -16109,8 +19625,8 @@
           "turnover_ratio": 0.039864635696462564,
           "main_net_inflow": -23467900.0,
           "shared_sectors": [
-            "机器人概念",
-            "光伏概念"
+            "光伏概念",
+            "机器人概念"
           ]
         },
         {
@@ -16123,8 +19639,8 @@
           "turnover_ratio": 0.046336861351981465,
           "main_net_inflow": 495800.0,
           "shared_sectors": [
-            "机器人概念",
-            "光伏概念"
+            "光伏概念",
+            "机器人概念"
           ]
         },
         {
@@ -16151,8 +19667,8 @@
           "turnover_ratio": 0.05118086891678259,
           "main_net_inflow": -3975700.0,
           "shared_sectors": [
-            "机器人概念",
-            "核电"
+            "核电",
+            "机器人概念"
           ]
         },
         {
@@ -16165,8 +19681,8 @@
           "turnover_ratio": 0.08094919140938531,
           "main_net_inflow": -6253200.000000001,
           "shared_sectors": [
-            "机器人概念",
-            "核电"
+            "核电",
+            "机器人概念"
           ]
         },
         {
@@ -16186,8 +19702,8 @@
       ],
       "main_sector": [
         "机器人概念",
-        "光伏概念",
-        "智能电网"
+        "智能电网",
+        "光伏概念"
       ]
     },
     {
@@ -17430,11 +20946,11 @@
           "turnover_ratio": 0.09828993152712186,
           "main_net_inflow": -185000000.0,
           "shared_sectors": [
-            "智慧城市",
-            "网络安全",
             "云计算",
-            "智能医疗",
-            "互联网金融"
+            "网络安全",
+            "智慧城市",
+            "互联网金融",
+            "智能医疗"
           ]
         },
         {
@@ -17447,10 +20963,10 @@
           "turnover_ratio": 0.15134215987122934,
           "main_net_inflow": 202000000.0,
           "shared_sectors": [
-            "互联网金融",
             "智慧城市",
             "移动支付",
-            "网络安全"
+            "网络安全",
+            "互联网金融"
           ]
         },
         {
@@ -17463,9 +20979,9 @@
           "turnover_ratio": 0.03748034831562905,
           "main_net_inflow": 5244400.000000001,
           "shared_sectors": [
-            "云计算",
             "智能医疗",
-            "智慧城市"
+            "智慧城市",
+            "云计算"
           ]
         },
         {
@@ -17478,8 +20994,8 @@
           "turnover_ratio": 0.03454733779238346,
           "main_net_inflow": -59387500.0,
           "shared_sectors": [
-            "智能医疗",
             "智慧城市",
+            "智能医疗",
             "网络安全"
           ]
         },
@@ -17493,9 +21009,9 @@
           "turnover_ratio": 0.03653669289295178,
           "main_net_inflow": -24708700.0,
           "shared_sectors": [
-            "云计算",
             "智能医疗",
-            "智慧城市"
+            "智慧城市",
+            "云计算"
           ]
         },
         {
@@ -17508,8 +21024,8 @@
           "turnover_ratio": 0.29311685098745704,
           "main_net_inflow": -221000000.0,
           "shared_sectors": [
-            "云计算",
-            "网络安全"
+            "网络安全",
+            "云计算"
           ]
         },
         {
@@ -17522,8 +21038,8 @@
           "turnover_ratio": 0.04570951221032325,
           "main_net_inflow": -174000000.0,
           "shared_sectors": [
-            "互联网金融",
-            "智慧城市"
+            "智慧城市",
+            "互联网金融"
           ]
         },
         {
@@ -17536,8 +21052,8 @@
           "turnover_ratio": 0.049503106518620485,
           "main_net_inflow": -202999999.99999997,
           "shared_sectors": [
-            "互联网金融",
-            "网络安全"
+            "网络安全",
+            "互联网金融"
           ]
         }
       ],
@@ -18705,7 +22221,7 @@
       "main_sector": [
         "网络安全",
         "体育产业",
-        "福建自贸区"
+        "文化传媒概念"
       ]
     },
     {
@@ -19508,10 +23024,10 @@
           "turnover_ratio": 0.09828993152712186,
           "main_net_inflow": -185000000.0,
           "shared_sectors": [
-            "网络安全",
+            "物联网",
             "智慧城市",
-            "互联网金融",
-            "物联网"
+            "网络安全",
+            "互联网金融"
           ]
         },
         {
@@ -19524,10 +23040,10 @@
           "turnover_ratio": 0.34146741180223045,
           "main_net_inflow": -15547800.0,
           "shared_sectors": [
-            "互联网金融",
             "智慧城市",
             "移动支付",
-            "网络安全"
+            "网络安全",
+            "互联网金融"
           ]
         },
         {
@@ -19540,9 +23056,9 @@
           "turnover_ratio": 0.04570951221032325,
           "main_net_inflow": -174000000.0,
           "shared_sectors": [
+            "物联网",
             "智慧城市",
-            "互联网金融",
-            "物联网"
+            "互联网金融"
           ]
         },
         {
@@ -19597,8 +23113,8 @@
           "turnover_ratio": 0.08796309536943565,
           "main_net_inflow": -276000000.0,
           "shared_sectors": [
-            "移动支付",
-            "物联网"
+            "物联网",
+            "移动支付"
           ]
         },
         {
@@ -19611,14 +23127,14 @@
           "turnover_ratio": 0.20843518754533574,
           "main_net_inflow": -567000000.0,
           "shared_sectors": [
-            "移动支付",
-            "物联网"
+            "物联网",
+            "移动支付"
           ]
         }
       ],
       "main_sector": [
-        "物联网",
         "智慧城市",
+        "物联网",
         "网络安全"
       ]
     },
@@ -20302,10 +23818,10 @@
           "turnover_ratio": 0.09828993152712186,
           "main_net_inflow": -185000000.0,
           "shared_sectors": [
-            "云计算",
-            "智能医疗",
             "物联网",
-            "智慧城市"
+            "智能医疗",
+            "智慧城市",
+            "云计算"
           ]
         },
         {
@@ -20318,10 +23834,10 @@
           "turnover_ratio": 0.03653669289295178,
           "main_net_inflow": -24708700.0,
           "shared_sectors": [
-            "云计算",
-            "智能医疗",
             "物联网",
-            "智慧城市"
+            "智能医疗",
+            "智慧城市",
+            "云计算"
           ]
         },
         {
@@ -20334,9 +23850,9 @@
           "turnover_ratio": 0.34146741180223045,
           "main_net_inflow": -15547800.0,
           "shared_sectors": [
-            "云计算",
             "智能医疗",
-            "智慧城市"
+            "智慧城市",
+            "云计算"
           ]
         },
         {
@@ -20349,9 +23865,9 @@
           "turnover_ratio": 0.04570951221032325,
           "main_net_inflow": -174000000.0,
           "shared_sectors": [
+            "物联网",
             "安防",
-            "智慧城市",
-            "物联网"
+            "智慧城市"
           ]
         },
         {
@@ -20364,8 +23880,8 @@
           "turnover_ratio": 0.03454733779238346,
           "main_net_inflow": -59387500.0,
           "shared_sectors": [
-            "安防",
             "智能医疗",
+            "安防",
             "智慧城市"
           ]
         },
@@ -20407,8 +23923,8 @@
           "turnover_ratio": 0.15134215987122934,
           "main_net_inflow": 202000000.0,
           "shared_sectors": [
-            "智慧城市",
-            "物联网"
+            "物联网",
+            "智慧城市"
           ]
         }
       ],
@@ -21038,9 +24554,9 @@
           "turnover_ratio": 0.17919675486294817,
           "main_net_inflow": -42029500.0,
           "shared_sectors": [
-            "充电桩",
             "高端装备",
-            "新能源汽车"
+            "新能源汽车",
+            "充电桩"
           ]
         },
         {
@@ -21081,8 +24597,8 @@
           "turnover_ratio": 0.28545527438184987,
           "main_net_inflow": 17206300.0,
           "shared_sectors": [
-            "充电桩",
-            "新能源汽车"
+            "新能源汽车",
+            "充电桩"
           ]
         },
         {
@@ -21979,9 +25495,9 @@
           "turnover_ratio": 0.09828993152712186,
           "main_net_inflow": -185000000.0,
           "shared_sectors": [
+            "物联网",
             "智慧城市",
-            "互联网金融",
-            "物联网"
+            "互联网金融"
           ]
         },
         {
@@ -21994,9 +25510,9 @@
           "turnover_ratio": 0.15134215987122934,
           "main_net_inflow": 202000000.0,
           "shared_sectors": [
+            "物联网",
             "智慧城市",
-            "互联网金融",
-            "物联网"
+            "互联网金融"
           ]
         },
         {
@@ -22009,8 +25525,8 @@
           "turnover_ratio": 0.03748034831562905,
           "main_net_inflow": 5244400.000000001,
           "shared_sectors": [
-            "安防",
             "物联网",
+            "安防",
             "智慧城市"
           ]
         },
@@ -22038,8 +25554,8 @@
           "turnover_ratio": 0.34146741180223045,
           "main_net_inflow": -15547800.0,
           "shared_sectors": [
-            "互联网金融",
-            "智慧城市"
+            "智慧城市",
+            "互联网金融"
           ]
         },
         {
@@ -22066,8 +25582,8 @@
           "turnover_ratio": 0.08796309536943565,
           "main_net_inflow": -276000000.0,
           "shared_sectors": [
-            "新能源汽车",
-            "物联网"
+            "物联网",
+            "新能源汽车"
           ]
         },
         {
@@ -22080,15 +25596,15 @@
           "turnover_ratio": 0.20843518754533574,
           "main_net_inflow": -567000000.0,
           "shared_sectors": [
-            "新能源汽车",
-            "物联网"
+            "物联网",
+            "新能源汽车"
           ]
         }
       ],
       "main_sector": [
         "新能源汽车",
-        "物联网",
-        "智慧城市"
+        "智慧城市",
+        "物联网"
       ]
     },
     {
@@ -22757,8 +26273,8 @@
           "turnover_ratio": 0.04125793030676536,
           "main_net_inflow": -587000000.0,
           "shared_sectors": [
-            "5G",
-            "光伏概念"
+            "光伏概念",
+            "5G"
           ]
         },
         {
@@ -22785,8 +26301,8 @@
           "turnover_ratio": 0.03492261986790678,
           "main_net_inflow": -69148900.0,
           "shared_sectors": [
-            "机器人概念",
-            "光伏概念"
+            "光伏概念",
+            "机器人概念"
           ]
         },
         {
@@ -22799,8 +26315,8 @@
           "turnover_ratio": 0.09926187301587301,
           "main_net_inflow": -55437000.0,
           "shared_sectors": [
-            "机器人概念",
-            "光伏概念"
+            "光伏概念",
+            "机器人概念"
           ]
         },
         {
@@ -24037,8 +27553,8 @@
         }
       ],
       "main_sector": [
-        "智慧城市",
         "物联网",
+        "智慧城市",
         "无人机"
       ]
     },
@@ -24842,10 +28358,10 @@
           "turnover_ratio": 0.20843518754533574,
           "main_net_inflow": -567000000.0,
           "shared_sectors": [
-            "移动支付",
-            "机器人概念",
+            "物联网",
             "新能源汽车",
-            "物联网"
+            "移动支付",
+            "机器人概念"
           ]
         },
         {
@@ -24858,8 +28374,8 @@
           "turnover_ratio": 0.05956363372836551,
           "main_net_inflow": -200999999.99999997,
           "shared_sectors": [
-            "创投",
-            "新能源汽车"
+            "新能源汽车",
+            "创投"
           ]
         },
         {
@@ -24872,8 +28388,8 @@
           "turnover_ratio": 0.060947170149146836,
           "main_net_inflow": -515000000.00000006,
           "shared_sectors": [
-            "机器人概念",
-            "新能源汽车"
+            "新能源汽车",
+            "机器人概念"
           ]
         },
         {
@@ -24886,8 +28402,8 @@
           "turnover_ratio": 0.20727124199555738,
           "main_net_inflow": -160000000.0,
           "shared_sectors": [
-            "机器人概念",
-            "新能源汽车"
+            "新能源汽车",
+            "机器人概念"
           ]
         },
         {
@@ -24900,8 +28416,8 @@
           "turnover_ratio": 0.15134215987122934,
           "main_net_inflow": 202000000.0,
           "shared_sectors": [
-            "移动支付",
-            "物联网"
+            "物联网",
+            "移动支付"
           ]
         },
         {
@@ -24914,8 +28430,8 @@
           "turnover_ratio": 0.04570951221032325,
           "main_net_inflow": -174000000.0,
           "shared_sectors": [
-            "新能源汽车",
-            "物联网"
+            "物联网",
+            "新能源汽车"
           ]
         },
         {
@@ -24942,8 +28458,8 @@
           "turnover_ratio": 0.016674021773697846,
           "main_net_inflow": -33939800.0,
           "shared_sectors": [
-            "机器人概念",
-            "新能源汽车"
+            "新能源汽车",
+            "机器人概念"
           ]
         }
       ],
@@ -25362,8 +28878,8 @@
           "turnover_ratio": 0.2086939285573084,
           "main_net_inflow": null,
           "shared_sectors": [
-            "智能家居",
-            "物联网"
+            "物联网",
+            "智能家居"
           ]
         },
         {
@@ -26191,8 +29707,8 @@
       ],
       "main_sector": [
         "智能穿戴",
-        "医疗器械概念",
-        "卫星导航"
+        "卫星导航",
+        "医疗器械概念"
       ]
     },
     {
@@ -27434,7 +30950,7 @@
       ],
       "main_sector": [
         "股权转让(并购重组)",
-        "海峡两岸",
+        "2026中报预增",
         "啤酒概念"
       ]
     },
@@ -28423,9 +31939,9 @@
           "turnover_ratio": 0.0342177342993757,
           "main_net_inflow": -11737300.0,
           "shared_sectors": [
-            "同花顺全A(沪深)",
             "共同富裕示范区",
-            "浙江"
+            "浙江",
+            "同花顺全A(沪深)"
           ]
         },
         {
@@ -28443,9 +31959,9 @@
         }
       ],
       "main_sector": [
-        "同花顺全A(沪深)",
-        "浙江",
-        "宠物经济"
+        "共同富裕示范区",
+        "宠物经济",
+        "同花顺全A(沪深)"
       ]
     },
     {
@@ -29029,8 +32545,8 @@
           "turnover_ratio": 0.04125793030676536,
           "main_net_inflow": -587000000.0,
           "shared_sectors": [
-            "5G",
-            "光伏概念"
+            "光伏概念",
+            "5G"
           ]
         },
         {
@@ -29057,8 +32573,8 @@
           "turnover_ratio": 0.03492261986790678,
           "main_net_inflow": -69148900.0,
           "shared_sectors": [
-            "机器人概念",
-            "光伏概念"
+            "光伏概念",
+            "机器人概念"
           ]
         },
         {
@@ -29071,8 +32587,8 @@
           "turnover_ratio": 0.09926187301587301,
           "main_net_inflow": -55437000.0,
           "shared_sectors": [
-            "机器人概念",
-            "光伏概念"
+            "光伏概念",
+            "机器人概念"
           ]
         },
         {
@@ -30211,10 +33727,10 @@
           "turnover_ratio": 0.08796309536943565,
           "main_net_inflow": -276000000.0,
           "shared_sectors": [
-            "移动支付",
-            "机器人概念",
+            "物联网",
             "新能源汽车",
-            "物联网"
+            "移动支付",
+            "机器人概念"
           ]
         },
         {
@@ -30227,8 +33743,8 @@
           "turnover_ratio": 0.060947170149146836,
           "main_net_inflow": -515000000.00000006,
           "shared_sectors": [
-            "机器人概念",
-            "新能源汽车"
+            "新能源汽车",
+            "机器人概念"
           ]
         },
         {
@@ -30241,8 +33757,8 @@
           "turnover_ratio": 0.20727124199555738,
           "main_net_inflow": -160000000.0,
           "shared_sectors": [
-            "机器人概念",
-            "新能源汽车"
+            "新能源汽车",
+            "机器人概念"
           ]
         },
         {
@@ -30269,8 +33785,8 @@
           "turnover_ratio": 0.15134215987122934,
           "main_net_inflow": 202000000.0,
           "shared_sectors": [
-            "移动支付",
-            "物联网"
+            "物联网",
+            "移动支付"
           ]
         },
         {
@@ -30297,8 +33813,8 @@
           "turnover_ratio": 0.04570951221032325,
           "main_net_inflow": -174000000.0,
           "shared_sectors": [
-            "新能源汽车",
-            "物联网"
+            "物联网",
+            "新能源汽车"
           ]
         },
         {
@@ -31884,8 +35400,8 @@
           "turnover_ratio": 0.09926187301587301,
           "main_net_inflow": -55437000.0,
           "shared_sectors": [
-            "机器人概念",
-            "核电"
+            "核电",
+            "机器人概念"
           ]
         },
         {
@@ -33868,7 +37384,7 @@
       ],
       "main_sector": [
         "西部大开发",
-        "摘帽",
+        "白酒概念",
         "近期强势"
       ]
     },
@@ -34696,8 +38212,8 @@
           "turnover_ratio": 0.09926187301587301,
           "main_net_inflow": -55437000.0,
           "shared_sectors": [
-            "机器人概念",
-            "核电"
+            "核电",
+            "机器人概念"
           ]
         },
         {
@@ -34710,8 +38226,8 @@
           "turnover_ratio": 0.055364377562581696,
           "main_net_inflow": -99013300.0,
           "shared_sectors": [
-            "海工装备",
-            "核电"
+            "核电",
+            "海工装备"
           ]
         },
         {
@@ -34770,7 +38286,7 @@
       "main_sector": [
         "机器人概念",
         "核电",
-        "污水处理"
+        "水利"
       ]
     },
     {
@@ -35757,8 +39273,8 @@
           "turnover_ratio": 0.08094919140938531,
           "main_net_inflow": -6253200.000000001,
           "shared_sectors": [
-            "海工装备",
-            "核电"
+            "核电",
+            "海工装备"
           ]
         },
         {
@@ -36841,8 +40357,8 @@
           "turnover_ratio": 0.09828993152712186,
           "main_net_inflow": -185000000.0,
           "shared_sectors": [
-            "智能医疗",
             "智慧城市",
+            "智能医疗",
             "网络安全"
           ]
         },
@@ -36856,8 +40372,8 @@
           "turnover_ratio": 0.34146741180223045,
           "main_net_inflow": -15547800.0,
           "shared_sectors": [
-            "智能医疗",
             "智慧城市",
+            "智能医疗",
             "网络安全"
           ]
         },
@@ -36871,8 +40387,8 @@
           "turnover_ratio": 0.03748034831562905,
           "main_net_inflow": 5244400.000000001,
           "shared_sectors": [
-            "安防",
             "智能医疗",
+            "安防",
             "智慧城市"
           ]
         },
@@ -37843,8 +41359,8 @@
           "turnover_ratio": 0.09828993152712186,
           "main_net_inflow": -185000000.0,
           "shared_sectors": [
-            "互联网金融",
-            "网络安全"
+            "网络安全",
+            "互联网金融"
           ]
         },
         {
@@ -37857,8 +41373,8 @@
           "turnover_ratio": 0.34146741180223045,
           "main_net_inflow": -15547800.0,
           "shared_sectors": [
-            "互联网金融",
-            "网络安全"
+            "网络安全",
+            "互联网金融"
           ]
         },
         {
@@ -37871,8 +41387,8 @@
           "turnover_ratio": 0.15134215987122934,
           "main_net_inflow": 202000000.0,
           "shared_sectors": [
-            "互联网金融",
-            "网络安全"
+            "网络安全",
+            "互联网金融"
           ]
         },
         {
@@ -39266,10 +42782,10 @@
           "turnover_ratio": 0.09828993152712186,
           "main_net_inflow": -185000000.0,
           "shared_sectors": [
-            "云计算",
-            "智能医疗",
             "物联网",
-            "智慧城市"
+            "智能医疗",
+            "智慧城市",
+            "云计算"
           ]
         },
         {
@@ -39282,10 +42798,10 @@
           "turnover_ratio": 0.03748034831562905,
           "main_net_inflow": 5244400.000000001,
           "shared_sectors": [
-            "云计算",
-            "智能医疗",
             "物联网",
-            "智慧城市"
+            "智能医疗",
+            "智慧城市",
+            "云计算"
           ]
         },
         {
@@ -39298,9 +42814,9 @@
           "turnover_ratio": 0.34146741180223045,
           "main_net_inflow": -15547800.0,
           "shared_sectors": [
-            "云计算",
             "智能医疗",
-            "智慧城市"
+            "智慧城市",
+            "云计算"
           ]
         },
         {
@@ -39341,8 +42857,8 @@
           "turnover_ratio": 0.15134215987122934,
           "main_net_inflow": 202000000.0,
           "shared_sectors": [
-            "智慧城市",
-            "物联网"
+            "物联网",
+            "智慧城市"
           ]
         },
         {
@@ -39355,8 +42871,8 @@
           "turnover_ratio": 0.04570951221032325,
           "main_net_inflow": -174000000.0,
           "shared_sectors": [
-            "智慧城市",
-            "物联网"
+            "物联网",
+            "智慧城市"
           ]
         },
         {
@@ -41064,7 +44580,7 @@
       "main_sector": [
         "光伏概念",
         "锂电池概念",
-        "智能穿戴"
+        "水利"
       ]
     },
     {
@@ -42542,9 +46058,9 @@
           "turnover_ratio": 0.060947170149146836,
           "main_net_inflow": -515000000.00000006,
           "shared_sectors": [
-            "无人驾驶",
+            "新能源汽车",
             "机器人概念",
-            "新能源汽车"
+            "无人驾驶"
           ]
         },
         {
@@ -42557,9 +46073,9 @@
           "turnover_ratio": 0.28545527438184987,
           "main_net_inflow": 17206300.0,
           "shared_sectors": [
+            "新能源汽车",
             "智能家居",
-            "机器人概念",
-            "新能源汽车"
+            "机器人概念"
           ]
         },
         {
@@ -42572,8 +46088,8 @@
           "turnover_ratio": 0.04125793030676536,
           "main_net_inflow": -587000000.0,
           "shared_sectors": [
-            "汽车电子",
-            "无人机"
+            "无人机",
+            "汽车电子"
           ]
         },
         {
@@ -42586,8 +46102,8 @@
           "turnover_ratio": 0.05956363372836551,
           "main_net_inflow": -200999999.99999997,
           "shared_sectors": [
-            "智能家居",
-            "新能源汽车"
+            "新能源汽车",
+            "智能家居"
           ]
         },
         {
@@ -42600,8 +46116,8 @@
           "turnover_ratio": 0.0018243135233623985,
           "main_net_inflow": -61529399.99999999,
           "shared_sectors": [
-            "无人驾驶",
-            "新能源汽车"
+            "新能源汽车",
+            "无人驾驶"
           ]
         },
         {
@@ -42614,8 +46130,8 @@
           "turnover_ratio": 0.20727124199555738,
           "main_net_inflow": -160000000.0,
           "shared_sectors": [
-            "机器人概念",
-            "新能源汽车"
+            "新能源汽车",
+            "机器人概念"
           ]
         },
         {
@@ -42628,8 +46144,8 @@
           "turnover_ratio": 0.08796309536943565,
           "main_net_inflow": -276000000.0,
           "shared_sectors": [
-            "机器人概念",
-            "新能源汽车"
+            "新能源汽车",
+            "机器人概念"
           ]
         },
         {
@@ -43687,7 +47203,7 @@
       "main_sector": [
         "新能源汽车",
         "锂电池概念",
-        "宁德时代概念"
+        "芯片概念"
       ]
     },
     {
@@ -44570,9 +48086,9 @@
           "turnover_ratio": 0.016674021773697846,
           "main_net_inflow": -33939800.0,
           "shared_sectors": [
+            "新能源汽车",
             "智能家居",
-            "机器人概念",
-            "新能源汽车"
+            "机器人概念"
           ]
         },
         {
@@ -44585,8 +48101,8 @@
           "turnover_ratio": 0.05956363372836551,
           "main_net_inflow": -200999999.99999997,
           "shared_sectors": [
-            "智能家居",
-            "新能源汽车"
+            "新能源汽车",
+            "智能家居"
           ]
         },
         {
@@ -44599,8 +48115,8 @@
           "turnover_ratio": 0.060947170149146836,
           "main_net_inflow": -515000000.00000006,
           "shared_sectors": [
-            "机器人概念",
-            "新能源汽车"
+            "新能源汽车",
+            "机器人概念"
           ]
         },
         {
@@ -44613,8 +48129,8 @@
           "turnover_ratio": 0.20727124199555738,
           "main_net_inflow": -160000000.0,
           "shared_sectors": [
-            "机器人概念",
-            "新能源汽车"
+            "新能源汽车",
+            "机器人概念"
           ]
         },
         {
@@ -44627,8 +48143,8 @@
           "turnover_ratio": 0.17919675486294817,
           "main_net_inflow": -42029500.0,
           "shared_sectors": [
-            "充电桩",
-            "新能源汽车"
+            "新能源汽车",
+            "充电桩"
           ]
         },
         {
@@ -44641,8 +48157,8 @@
           "turnover_ratio": 0.05457775847228583,
           "main_net_inflow": 11749300.0,
           "shared_sectors": [
-            "充电桩",
-            "新能源汽车"
+            "新能源汽车",
+            "充电桩"
           ]
         },
         {
@@ -44655,8 +48171,8 @@
           "turnover_ratio": 0.08796309536943565,
           "main_net_inflow": -276000000.0,
           "shared_sectors": [
-            "机器人概念",
-            "新能源汽车"
+            "新能源汽车",
+            "机器人概念"
           ]
         },
         {
@@ -44669,8 +48185,8 @@
           "turnover_ratio": 0.20843518754533574,
           "main_net_inflow": -567000000.0,
           "shared_sectors": [
-            "机器人概念",
-            "新能源汽车"
+            "新能源汽车",
+            "机器人概念"
           ]
         }
       ],
@@ -45095,9 +48611,9 @@
           "turnover_ratio": 0.12251804525048797,
           "main_net_inflow": 64812700.00000001,
           "shared_sectors": [
-            "同花顺全A(沪深)",
             "共同富裕示范区",
-            "浙江"
+            "浙江",
+            "同花顺全A(沪深)"
           ]
         },
         {
@@ -45194,8 +48710,8 @@
       ],
       "main_sector": [
         "光伏概念",
-        "同花顺全A(沪深)",
-        "浙江"
+        "共同富裕示范区",
+        "同花顺全A(沪深)"
       ]
     },
     {
@@ -46303,8 +49819,8 @@
           "turnover_ratio": 0.08886173332541844,
           "main_net_inflow": 9212300.0,
           "shared_sectors": [
-            "安防",
-            "在线教育"
+            "在线教育",
+            "安防"
           ]
         },
         {
@@ -46317,8 +49833,8 @@
           "turnover_ratio": 0.15134215987122934,
           "main_net_inflow": 202000000.0,
           "shared_sectors": [
-            "移动支付",
-            "物联网"
+            "物联网",
+            "移动支付"
           ]
         },
         {
@@ -46331,8 +49847,8 @@
           "turnover_ratio": 0.03748034831562905,
           "main_net_inflow": 5244400.000000001,
           "shared_sectors": [
-            "安防",
-            "物联网"
+            "物联网",
+            "安防"
           ]
         },
         {
@@ -46345,8 +49861,8 @@
           "turnover_ratio": 0.04570951221032325,
           "main_net_inflow": -174000000.0,
           "shared_sectors": [
-            "安防",
-            "物联网"
+            "物联网",
+            "安防"
           ]
         },
         {
@@ -46359,8 +49875,8 @@
           "turnover_ratio": 0.08796309536943565,
           "main_net_inflow": -276000000.0,
           "shared_sectors": [
-            "移动支付",
-            "物联网"
+            "物联网",
+            "移动支付"
           ]
         },
         {
@@ -46373,8 +49889,8 @@
           "turnover_ratio": 0.06450327282589517,
           "main_net_inflow": -26250600.0,
           "shared_sectors": [
-            "智能家居",
-            "物联网"
+            "物联网",
+            "智能家居"
           ]
         },
         {
@@ -46387,14 +49903,14 @@
           "turnover_ratio": 0.20843518754533574,
           "main_net_inflow": -567000000.0,
           "shared_sectors": [
-            "移动支付",
-            "物联网"
+            "物联网",
+            "移动支付"
           ]
         }
       ],
       "main_sector": [
         "物联网",
-        "智能家居",
+        "安防",
         "移动支付"
       ]
     }
