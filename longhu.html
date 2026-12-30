@@ -7,7 +7,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="龙虎榜">
-<title>龙虎榜深度分析</title>
+<title>龙虎榜 · 短线情绪分析</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-192.png">
 <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
@@ -27,19 +27,14 @@
   .header { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 6px; flex-wrap: wrap; gap: 8px; }
   .header h1 { font-size: 21px; font-weight: 600; }
   .header .meta { color: var(--muted); font-size: 12px; }
-  .back-link { font-size: 12px; color: var(--accent); text-decoration: none; }
+  .back-link { font-size: 12px; color: var(--accent); text-decoration: none; white-space: nowrap; }
   .back-link:hover { text-decoration: underline; }
   .desc { color: var(--muted); font-size: 12px; margin-bottom: 16px; }
-
-  .stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 16px; }
-  .stat { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
-  .stat .label { font-size: 12px; color: var(--muted); }
-  .stat .value { font-size: 22px; font-weight: 700; margin: 3px 0; font-variant-numeric: tabular-nums; }
-  .stat .sub { font-size: 11px; color: var(--muted); }
 
   .grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 14px; }
   .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 15px; }
   .card h2 { font-size: 15px; font-weight: 600; margin-bottom: 12px; display: flex; align-items: center; gap: 6px; }
+  .card h2 .sub { font-weight: 400; font-size: 12px; color: var(--muted); margin-left: auto; }
   .tag { font-size: 11px; color: var(--accent); background: var(--accent-soft); padding: 2px 8px; border-radius: 10px; font-weight: 500; }
   .span-12 { grid-column: span 12; } .span-8 { grid-column: span 8; }
   .span-4 { grid-column: span 4; } .span-6 { grid-column: span 6; } .span-7 { grid-column: span 7; } .span-5 { grid-column: span 5; }
@@ -60,7 +55,50 @@
   .change-badge.up { background: rgba(224,57,58,.1); }
   .change-badge.down { background: rgba(22,163,74,.1); }
 
-  /* 游资席位卡片 */
+  /* ===== 情绪仪表盘 ===== */
+  .emotion-hero { display: grid; grid-template-columns: 1fr 1.4fr; gap: 20px; align-items: center; }
+  .emotion-gauge { text-align: center; }
+  .emotion-gauge svg { width: 100%; max-width: 300px; height: auto; }
+  .emotion-band-label { font-size: 20px; font-weight: 700; margin-top: -6px; }
+  .emotion-score-num { font-size: 13px; color: var(--muted); }
+  .emotion-detail { display: flex; flex-direction: column; gap: 10px; }
+  .emotion-row { display: flex; align-items: center; justify-content: space-between; font-size: 13px; padding: 8px 0; border-bottom: 1px dashed var(--border); }
+  .emotion-row:last-child { border-bottom: none; }
+  .emotion-row .k { color: var(--muted); }
+  .emotion-row .v { font-weight: 600; font-variant-numeric: tabular-nums; }
+  .position-bar { margin-top: 4px; }
+  .position-bar .pt { height: 10px; background: var(--bg); border-radius: 5px; overflow: hidden; margin-top: 4px; }
+  .position-bar .pf { height: 100%; background: linear-gradient(90deg, #16a34a, #e0393a); border-radius: 5px; }
+  .reasons { margin-top: 8px; padding: 10px; background: var(--accent-soft); border-radius: 8px; font-size: 12px; color: #4b5563; }
+  .reasons li { margin-left: 16px; }
+
+  /* 情绪指标卡 */
+  .stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin-bottom: 14px; }
+  .stat { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px; }
+  .stat .label { font-size: 12px; color: var(--muted); }
+  .stat .value { font-size: 20px; font-weight: 700; margin: 2px 0; font-variant-numeric: tabular-nums; }
+  .stat .sub { font-size: 11px; color: var(--muted); }
+
+  /* ===== 连板天梯 ===== */
+  .ladder-tiers { display: flex; flex-direction: column; gap: 10px; }
+  .ladder-tier { display: flex; gap: 10px; align-items: stretch; }
+  .ladder-board { flex: 0 0 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: var(--accent-soft); border-radius: 10px; font-weight: 700; color: var(--accent); }
+  .ladder-board .n { font-size: 20px; }
+  .ladder-board .t { font-size: 10px; color: var(--muted); }
+  .ladder-stocks { flex: 1; display: flex; flex-wrap: wrap; gap: 8px; }
+  .ladder-item { flex: 1 1 150px; min-width: 150px; border: 1px solid var(--border); border-radius: 10px; padding: 10px; background: var(--bg); }
+  .ladder-item .top { display: flex; justify-content: space-between; align-items: center; }
+  .ladder-item .name { font-weight: 600; font-size: 14px; }
+  .ladder-item .meta { font-size: 11px; color: var(--muted); margin-top: 4px; }
+  .ladder-item .seal { font-size: 11px; margin-top: 4px; font-variant-numeric: tabular-nums; }
+  .ladder-item .time { font-size: 11px; color: var(--amber); font-weight: 500; }
+  .seal-chip { display: inline-block; padding: 1px 6px; border-radius: 4px; font-size: 10px; font-weight: 600; }
+  .seal-chip.strong { background: rgba(224,57,58,.12); color: var(--up); }
+  .seal-chip.mid { background: rgba(217,119,6,.12); color: var(--amber); }
+  .seal-chip.weak { background: var(--bg); color: var(--muted); }
+  .yizi { color: var(--up); font-weight: 600; }
+
+  /* ===== 游资席位卡片 ===== */
   .hm-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
   .hm-card { border: 1px solid var(--border); border-radius: 10px; padding: 12px; background: var(--bg); }
   .hm-card.known { border-color: #c4b5fd; background: #faf8ff; }
@@ -77,7 +115,7 @@
   .hm-stock-row:last-child { border-bottom: none; }
   .hm-stock-name { font-weight: 500; }
 
-  /* 概念聚合条 */
+  /* ===== 概念聚合条 ===== */
   .concept-bar { margin-bottom: 10px; }
   .concept-bar .cb-head { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 4px; }
   .concept-bar .cb-name { font-weight: 500; }
@@ -89,8 +127,10 @@
   .tab { padding: 6px 14px; border-radius: 18px; border: 1px solid var(--border); background: var(--card); cursor: pointer; font-size: 13px; color: var(--muted); }
   .tab.active { background: var(--accent); color: #fff; border-color: var(--accent); }
 
-  .detail-panel { display: none; background: var(--bg); border-radius: 8px; padding: 12px; margin-top: 8px; }
-  .detail-panel.open { display: block; }
+  /* 次日关注清单分数条 */
+  .score-bar { height: 6px; background: var(--bg); border-radius: 3px; overflow: hidden; width: 60px; display: inline-block; vertical-align: middle; }
+  .score-bar .sf { height: 100%; background: var(--blue); border-radius: 3px; }
+  .watch-score { font-weight: 700; color: var(--blue); font-variant-numeric: tabular-nums; }
 
   @media (max-width: 800px) {
     body { padding: 12px; }
@@ -98,23 +138,71 @@
     table { font-size: 12px; }
     th, td { padding: 6px 4px; }
     .stat-grid { grid-template-columns: repeat(2, 1fr); }
+    .emotion-hero { grid-template-columns: 1fr; }
+    .emotion-gauge svg { max-width: 220px; }
+    .ladder-board { flex: 0 0 44px; }
+    .ladder-item { min-width: 130px; }
   }
 </style>
 </head>
 <body>
 <div class="header">
   <div>
-    <h1>🐲 龙虎榜深度分析</h1>
+    <h1>🐲 龙虎榜 · 短线情绪分析</h1>
     <div class="meta" id="meta-info">加载中...</div>
   </div>
   <a class="back-link" href="dashboard.html">← 返回复盘看板</a>
 </div>
-<div class="desc" id="desc">同花顺龙虎榜数据 · 进出情况 / 板块概念 / 知名游资席位识别</div>
+<div class="desc" id="desc">短线情绪周期 / 连板天梯 / 涨停封板质量 / 龙虎榜进出 / 知名游资席位</div>
 
-<!-- 概览统计 -->
+<!-- 情绪仪表盘 -->
+<div class="card span-12" style="margin-bottom:14px;">
+  <div class="emotion-hero">
+    <div class="emotion-gauge" id="emotion-gauge"></div>
+    <div class="emotion-detail">
+      <div class="emotion-row"><span class="k">情绪阶段</span><span class="v" id="em-level"></span></div>
+      <div class="emotion-row"><span class="k">情绪档位</span><span class="v" id="em-band"></span></div>
+      <div class="emotion-row"><span class="k">建议仓位上限</span>
+        <div style="text-align:right;">
+          <span class="v" id="em-position"></span>
+          <div class="position-bar"><div class="pf" id="em-position-bar" style="width:0%"></div></div>
+        </div>
+      </div>
+      <div class="emotion-row"><span class="k">炸板率</span><span class="v" id="em-break"></span></div>
+      <div class="emotion-row"><span class="k">封板率</span><span class="v" id="em-seal"></span></div>
+      <div class="emotion-row"><span class="k">早盘封板占比</span><span class="v" id="em-early"></span></div>
+      <ul class="reasons" id="em-reasons" style="margin:0;"></ul>
+    </div>
+  </div>
+</div>
+
+<!-- 短线情绪指标卡 -->
 <div class="stat-grid" id="stat-grid"></div>
 
 <div class="grid">
+  <!-- 连板天梯 -->
+  <div class="card span-12">
+    <h2>连板天梯 <span class="sub">2板及以上 · 封单强度 = 封单资金/成交额</span></h2>
+    <div class="ladder-tiers" id="ladder-tiers"></div>
+  </div>
+
+  <!-- 涨停时间轴 -->
+  <div class="card span-6">
+    <h2>涨停封板时间分布 <span class="sub">越早封板越强</span></h2>
+    <div id="time-chart" style="height:260px;"></div>
+  </div>
+
+  <!-- 次日关注清单 -->
+  <div class="card span-6">
+    <h2>次日关注清单 <span class="sub">机构/游资/净买 加权</span></h2>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead><tr><th>股票</th><th class="num">评分</th><th class="num">净买入</th><th class="num">机构净买</th><th>概念</th></tr></thead>
+        <tbody id="watch-tbody"></tbody>
+      </table>
+    </div>
+  </div>
+
   <!-- 上榜股进出分析 -->
   <div class="card span-12">
     <h2>上榜个股进出分析 <span class="tag" id="stock-count-tag"></span></h2>
@@ -158,13 +246,12 @@
 </div>
 
 <div class="desc" style="margin-top:16px;">
-  ⚠️ 数据由 AI 基于同花顺龙虎榜公开信息整理，游资席位归属为市场共识、非官方认定，仅供研究学习，不构成任何投资建议。投资有风险，决策需谨慎。
+  ⚠️ 数据由 AI 基于同花顺龙虎榜公开信息整理，游资席位归属为市场共识、非官方认定；情绪档位与仓位建议为社区经验规则、非投资建议。仅供研究学习，不构成任何投资建议。投资有风险，决策需谨慎。
 </div>
 
 <script>
 let DATA = null;
 
-// 工具函数：格式化金额
 function fmtMoney(v) {
   if (v === null || v === undefined || isNaN(v)) return '—';
   const abs = Math.abs(v);
@@ -173,17 +260,19 @@ function fmtMoney(v) {
   if (abs >= 1e4) return sign + (abs/1e4).toFixed(1) + '万';
   return sign + abs.toFixed(0);
 }
-// 格式化涨跌幅（小数→百分比）
 function fmtPct(v) {
   if (v === null || v === undefined || isNaN(v)) return '—';
   return (v*100).toFixed(2) + '%';
+}
+function fmtPctDirect(v) {
+  if (v === null || v === undefined || isNaN(v)) return '—';
+  return (v*100).toFixed(0) + '%';
 }
 function pctClass(v) {
   if (v === null || v === undefined) return 'flat';
   if (v > 0) return 'up'; if (v < 0) return 'down'; return 'flat';
 }
 
-// 加载数据
 async function loadData() {
   try {
     const resp = await fetch('data/analysis.json', {cache: 'no-store'});
@@ -196,22 +285,28 @@ async function loadData() {
 
 function render() {
   const lhb = DATA.dragon_tiger;
+  const sl = DATA.shortline;
   if (!lhb || !lhb.stocks || !lhb.stocks.length) {
     document.getElementById('meta-info').textContent = '暂无龙虎榜数据';
     return;
   }
   document.getElementById('meta-info').textContent =
-    `交易日 ${lhb.trade_date || '—'} · 上榜 ${lhb.summary.stock_count} 只`;
+    `交易日 ${lhb.trade_date || '—'} · 上榜 ${lhb.summary.stock_count} 只 · 情绪 ${sl ? sl.band : '—'}`;
   document.getElementById('stock-count-tag').textContent = lhb.summary.stock_count + ' 只';
 
-  renderStats(lhb);
+  if (sl) {
+    renderEmotion(sl);
+    renderStats(sl);
+    renderLadder(sl);
+    renderTimeChart(sl);
+    renderWatchlist(sl);
+  }
   renderStocks(lhb, 'net');
   renderConcepts(lhb);
   renderFundStructure(lhb);
   renderHotMoney(lhb);
   renderConceptChart(lhb);
 
-  // tab 切换
   document.querySelectorAll('#stock-tabs .tab').forEach(t => {
     t.addEventListener('click', () => {
       document.querySelectorAll('#stock-tabs .tab').forEach(x => x.classList.remove('active'));
@@ -221,22 +316,156 @@ function render() {
   });
 }
 
-function renderStats(lhb) {
-  const s = lhb.summary;
-  const orgNet = s.total_org_net_value;
-  const orgCls = pctClass(orgNet);
-  const upCls = 'up', downCls = 'down';
+/* ===== 情绪仪表盘（SVG 半圆分位带） ===== */
+const BANDS = [
+  { name: '冰点', max: 29, color: '#16a34a' },
+  { name: '偏弱', max: 43, color: '#84cc16' },
+  { name: '中性', max: 57, color: '#d97706' },
+  { name: '偏强', max: 72, color: '#f97316' },
+  { name: '沸腾', max: 100, color: '#e0393a' },
+];
+function renderEmotion(sl) {
+  const score = sl.score != null ? sl.score : 50;
+  const el = document.getElementById('emotion-gauge');
+  // 半圆：180°，从 -90° 到 90°
+  const cx = 150, cy = 150, r = 120;
+  const startAngle = -180, endAngle = 0; // 用 SVG 坐标，半圆朝下或朝上
+  function polar(angleDeg) {
+    const rad = (angleDeg) * Math.PI / 180;
+    return [cx + r * Math.cos(rad), cy + r * Math.sin(rad)];
+  }
+  // 分位带 arc：从 180°(左) 到 0°(右)，每档占 36°
+  function arcPath(a0, a1) {
+    // a0, a1 是百分比 0-100
+    const ang0 = 180 - (a0 / 100) * 180; // 左边起点
+    const ang1 = 180 - (a1 / 100) * 180;
+    const p0 = polar(ang0), p1 = polar(ang1);
+    const largeArc = (a1 - a0) > 50 ? 1 : 0;
+    return `M ${p0[0]} ${p0[1]} A ${r} ${r} 0 ${largeArc} 1 ${p1[0]} ${p1[1]}`;
+  }
+  let arcs = '';
+  let prev = 0;
+  BANDS.forEach(b => {
+    arcs += `<path d="${arcPath(prev, b.max)}" stroke="${b.color}" stroke-width="22" fill="none" opacity="0.85"/>`;
+    prev = b.max;
+  });
+  // 当前档位高亮
+  const curBand = BANDS.find(b => score <= b.max) || BANDS[BANDS.length-1];
+  const curStart = BANDS[BANDS.indexOf(curBand)-1] ? BANDS[BANDS.indexOf(curBand)-1].max : 0;
+  const curArc = `<path d="${arcPath(curStart, curBand.max)}" stroke="${curBand.color}" stroke-width="30" fill="none" opacity="1"/>`;
+  // 指针
+  const ptrAngle = 180 - (score / 100) * 180;
+  const ptr = polar(ptrAngle);
+  const ptrTip = polar(ptrAngle - 90); // 垂直方向，指向圆心外
+  const svg = `<svg viewBox="0 0 300 175" xmlns="http://www.w3.org/2000/svg">
+    ${arcs}
+    ${curArc}
+    <circle cx="${ptr[0]}" cy="${ptr[1]}" r="7" fill="#1f2329" stroke="#fff" stroke-width="2"/>
+  </svg>
+  <div class="emotion-band-label" style="color:${curBand.color}">${curBand.name}</div>
+  <div class="emotion-score-num">情绪评分 ${score} / 100</div>`;
+  el.innerHTML = svg;
+
+  // 明细
+  document.getElementById('em-level').textContent = sl.level || '—';
+  document.getElementById('em-level').className = 'v';
+  document.getElementById('em-band').textContent = sl.band || '—';
+  document.getElementById('em-position').textContent = (sl.position != null ? sl.position + '%' : '—');
+  document.getElementById('em-position-bar').style.width = (sl.position || 0) + '%';
+  document.getElementById('em-break').textContent = sl.break_rate != null ? fmtPctDirect(sl.break_rate) : '—';
+  document.getElementById('em-seal').textContent = sl.seal_rate != null ? fmtPctDirect(sl.seal_rate) : '—';
+  document.getElementById('em-early').textContent = sl.early_ratio != null ? fmtPctDirect(sl.early_ratio) : '—';
+  const reasons = (sl.reasons || []).map(r => `<li>${r}</li>`).join('');
+  document.getElementById('em-reasons').innerHTML = reasons || '<li>暂无情绪判定依据</li>';
+}
+
+/* ===== 情绪指标卡 ===== */
+function renderStats(sl) {
   const items = [
-    { label: '上榜个股', value: s.stock_count, sub: '涨' + s.up_count + ' / 跌' + s.down_count, cls: '' },
-    { label: '龙虎榜净买入', value: fmtMoney(s.total_net_value), sub: '买卖相抵', cls: pctClass(s.total_net_value) },
-    { label: '机构净买入', value: fmtMoney(orgNet), sub: '买' + s.org_buy_count + ' / 卖' + s.org_sell_count, cls: orgCls },
-    { label: '已识别游资席位', value: lhb.hot_money_known_count + '/' + lhb.hot_money.length, sub: '知名游资标注', cls: '' },
+    { label: '涨停', value: sl.up_count, sub: '家', cls: 'up' },
+    { label: '跌停', value: sl.down_count, sub: '家', cls: sl.down_count > 0 ? 'down' : '' },
+    { label: '炸板', value: sl.break_count, sub: '家', cls: sl.break_count > 0 ? 'down' : '' },
+    { label: '最高连板', value: sl.max_board ? sl.max_board + '板' : '—', sub: '高度', cls: '' },
+    { label: '早盘封板', value: sl.early_ratio != null ? fmtPctDirect(sl.early_ratio) : '—', sub: '越早越强', cls: '' },
+    { label: '平均开板', value: sl.avg_open_times != null ? sl.avg_open_times + '次' : '—', sub: '封板深度', cls: '' },
   ];
   document.getElementById('stat-grid').innerHTML = items.map(it =>
     `<div class="stat"><div class="label">${it.label}</div><div class="value ${it.cls}">${it.value}</div><div class="sub">${it.sub}</div></div>`
   ).join('');
 }
 
+/* ===== 连板天梯 ===== */
+function renderLadder(sl) {
+  const tiers = sl.ladder_tiers || [];
+  const el = document.getElementById('ladder-tiers');
+  if (!tiers.length) { el.innerHTML = '<span class="muted">暂无连板数据（最高 1 板）</span>'; return; }
+  el.innerHTML = tiers.map(tier => {
+    const stocksHtml = tier.stocks.map(s => {
+      const timeStr = s.limit_up_time || '—';
+      const isYizi = timeStr && String(timeStr).replace(/:/g,'').startsWith('0925');
+      // 封单强度分级
+      let sealCls = 'weak', sealLabel = '封单弱';
+      if (s.seal_ratio != null) {
+        if (s.seal_ratio >= 1) { sealCls = 'strong'; sealLabel = '封单强'; }
+        else if (s.seal_ratio >= 0.3) { sealCls = 'mid'; sealLabel = '封单中'; }
+      }
+      const sealMoneyStr = s.seal_money ? fmtMoney(s.seal_money) : '—';
+      const concepts = (s.concepts || []).slice(0,2).map(c => `<span class="chip">${c}</span>`).join('');
+      return `<div class="ladder-item">
+        <div class="top"><span class="name">${s.name}</span><span class="${pctClass(0)}">${s.ticker||''}</span></div>
+        <div class="time">${isYizi ? '一字板' : timeStr}${s.open_times ? ' · 开板'+s.open_times+'次' : ''}</div>
+        <div class="seal"><span class="seal-chip ${sealCls}">${sealLabel}</span> 封单 ${sealMoneyStr}${s.seal_ratio!=null?' · '+s.seal_ratio.toFixed(2)+'倍':''}</div>
+        <div class="meta">${concepts || '<span class="muted">—</span>'}</div>
+      </div>`;
+    }).join('');
+    return `<div class="ladder-tier">
+      <div class="ladder-board"><span class="n">${tier.board}</span><span class="t">连板</span></div>
+      <div class="ladder-stocks">${stocksHtml}</div>
+    </div>`;
+  }).join('');
+}
+
+/* ===== 涨停时间轴 ===== */
+function renderTimeChart(sl) {
+  const buckets = sl.time_buckets || {};
+  const el = document.getElementById('time-chart');
+  if (!window.echarts) return;
+  const order = ['一字板','09:35前','09:35-10:00','10:00-11:30','13:00-14:30','尾盘14:30后'];
+  const data = order.map(k => buckets[k] || 0);
+  const chart = echarts.init(el);
+  chart.setOption({
+    grid: { left: 36, right: 16, top: 16, bottom: 44 },
+    xAxis: { type: 'category', data: order, axisLabel: { fontSize: 10, interval: 0, rotate: 25 } },
+    yAxis: { type: 'value', axisLabel: { fontSize: 10 } },
+    series: [{
+      type: 'bar', data: data, barMaxWidth: 30,
+      itemStyle: { color: function(p) { return p.dataIndex <= 2 ? '#e0393a' : '#f59e0b'; } },
+      label: { show: true, position: 'top', fontSize: 10 }
+    }],
+    tooltip: { trigger: 'axis' }
+  });
+}
+
+/* ===== 次日关注清单 ===== */
+function renderWatchlist(sl) {
+  const list = sl.watchlist || [];
+  const tbody = document.getElementById('watch-tbody');
+  if (!list.length) { tbody.innerHTML = '<tr><td colspan="5" class="muted">暂无数据</td></tr>'; return; }
+  tbody.innerHTML = list.map(w => {
+    const maxScore = 100;
+    const barW = Math.round(w.score / maxScore * 100);
+    const concepts = (w.concepts || []).slice(0,2).map(c => `<span class="chip">${c}</span>`).join('');
+    return `<tr>
+      <td class="bold">${w.name}<div class="muted">${w.ticker||''}</div></td>
+      <td class="num"><span class="watch-score">${w.score}</span> <span class="score-bar"><span class="sf" style="width:${barW}%"></span></span></td>
+      <td class="num money ${pctClass(w.net_value)}">${fmtMoney(w.net_value)}</td>
+      <td class="num money ${pctClass(w.org_net_value)}">${fmtMoney(w.org_net_value)}</td>
+      <td>${concepts || '<span class="muted">—</span>'}</td>
+    </tr>`;
+  }).join('');
+}
+
+/* ===== 上榜股进出 ===== */
 function renderStocks(lhb, tab) {
   let list;
   if (tab === 'net') list = lhb.top_net_buy;
