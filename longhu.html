@@ -98,6 +98,20 @@
   .seal-chip.weak { background: var(--bg); color: var(--muted); }
   .yizi { color: var(--up); font-weight: 600; }
 
+  /* ===== 游资近3日进出资金 ===== */
+  .hm3-tabs { display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap; }
+  .hm3-tab { padding: 5px 14px; border-radius: 16px; border: 1px solid var(--border); background: var(--card); cursor: pointer; font-size: 12px; color: var(--muted); }
+  .hm3-tab.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .hm3-table-wrap { overflow-x: auto; }
+  .hm3-seat-name { font-weight: 700; }
+  .hm3-known-badge { font-size: 10px; color: var(--accent); font-weight: 600; margin-left: 4px; }
+  .hm3-net-cell { font-weight: 700; font-variant-numeric: tabular-nums; }
+  .hm3-bar { height: 5px; background: var(--bg); border-radius: 3px; overflow: hidden; min-width: 70px; }
+  .hm3-bar .bf { height: 100%; border-radius: 3px; }
+  .hm3-stocks-mini { display: flex; flex-wrap: wrap; gap: 3px; }
+  .hm3-stocks-mini .s { font-size: 11px; background: var(--bg); border: 1px solid var(--border); border-radius: 6px; padding: 0 5px; white-space: nowrap; }
+  .hm3-days-cell { white-space: nowrap; }
+
   /* ===== 游资席位卡片 ===== */
   .hm-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
   .hm-card { border: 1px solid var(--border); border-radius: 10px; padding: 12px; background: var(--bg); }
@@ -237,6 +251,14 @@
     <div id="concept-chart" style="height:260px; margin-top:10px;"></div>
   </div>
 
+  <!-- 游资近3日进出资金 -->
+  <div class="card span-12">
+    <h2>游资近3日进出资金 <span class="tag" id="hm3-count-tag"></span></h2>
+    <div class="desc">按席位汇总近3个交易日净买入/卖出、上榜天数与偏好概念（个股资金口径为席位净买入）</div>
+    <div class="hm3-tabs" id="hm3-tabs"></div>
+    <div class="hm3-table-wrap" id="hm3-table"></div>
+  </div>
+
   <!-- 游资席位分析 -->
   <div class="card span-12">
     <h2>游资席位分析 <span class="tag" id="hm-count-tag"></span></h2>
@@ -305,6 +327,7 @@ function render() {
   renderConcepts(lhb);
   renderFundStructure(lhb);
   renderHotMoney(lhb);
+  renderHotMoney3d(lhb);
   renderConceptChart(lhb);
 
   document.querySelectorAll('#stock-tabs .tab').forEach(t => {
@@ -565,6 +588,91 @@ function renderHotMoney(lhb) {
       <div class="hm-stocks">${stocksHtml}${moreCount}</div>
     </div>`;
   }).join('');
+}
+
+function renderHotMoney3d(lhb) {
+  const hm3 = lhb.hot_money_3d || {};
+  const days = hm3.days || [];
+  const seats = hm3.seats || [];
+  const countTag = document.getElementById('hm3-count-tag');
+  const tabsEl = document.getElementById('hm3-tabs');
+  const tableEl = document.getElementById('hm3-table');
+  if (!seats.length) {
+    countTag.textContent = '暂无数据';
+    tableEl.innerHTML = '<span class="muted">暂无游资近3日资金数据</span>';
+    return;
+  }
+  countTag.textContent = seats.length + ' 个席位 · ' + days.length + ' 日';
+
+  // 视图切换：净买入排行 / 净卖出排行
+  const views = {
+    net_buy: { label: '净买入榜', data: seats.filter(s => (s.net || 0) >= 0).sort((a,b) => (b.net||0)-(a.net||0)) },
+    net_sell: { label: '净卖出榜', data: seats.filter(s => (s.net || 0) < 0).sort((a,b) => (a.net||0)-(b.net||0)) },
+  };
+  let curView = 'net_buy';
+  tabsEl.innerHTML = Object.keys(views).map(k =>
+    `<span class="hm3-tab ${k===curView?'active':''}" data-view="${k}">${views[k].label}</span>`).join('');
+  tabsEl.querySelectorAll('.hm3-tab').forEach(t => {
+    t.addEventListener('click', () => {
+      curView = t.dataset.view;
+      tabsEl.querySelectorAll('.hm3-tab').forEach(x => x.classList.remove('active'));
+      t.classList.add('active');
+      renderTable();
+    });
+  });
+
+  // 逐日净买列的表头
+  const dayHeaders = days.map(d => `<th class="num">${d.slice(5)}</th>`).join('');
+
+  function renderTable() {
+    const list = views[curView].data.slice(0, 20);
+    const maxAbs = Math.max(...list.map(s => Math.abs(s.net || 0)), 1);
+    const rowsHtml = list.map(s => {
+      const star = s.known ? `<span class="hm3-known-badge">⭐${s.alias || s.name}</span>` : '';
+      const typeCls = s.known ? '' : 'muted';
+      // 逐日净买
+      const dayCells = days.map(d => {
+        const v = (s.daily_net || {})[d];
+        if (v === undefined || v === null) return '<td class="num muted">—</td>';
+        const cls = v > 0 ? 'up' : (v < 0 ? 'down' : 'flat');
+        return `<td class="num ${cls}">${fmtMoney(v)}</td>`;
+      }).join('');
+      // 近3日净买 + 条形
+      const net = s.net || 0;
+      const barW = Math.min(100, Math.abs(net) / maxAbs * 100);
+      const barColor = net >= 0 ? 'var(--up)' : 'var(--down)';
+      const netCls = net > 0 ? 'up' : (net < 0 ? 'down' : 'flat');
+      // 偏好概念
+      const concepts = (s.concepts || []).slice(0, 3).map(c => c.name).join(' · ');
+      // 操作个股迷你标签
+      const stocksMini = (s.stocks || []).slice(0, 4).map(st => {
+        const c = pctClass(st.net_value);
+        return `<span class="s"><span class="${c}">${st.name}</span></span>`;
+      }).join('');
+      return `<tr>
+        <td><span class="hm3-seat-name">${s.name}</span>${star}<div class="${typeCls}" style="font-size:10px;">${s.type || '未识别'}${s.style ? ' · ' + s.style : ''}</div></td>
+        <td class="num hm3-net-cell ${netCls}">${fmtMoney(net)}<div class="hm3-bar"><div class="bf" style="width:${barW}%;background:${barColor};"></div></div></td>
+        ${dayCells}
+        <td class="num">${fmtMoney(s.buy)}</td>
+        <td class="num">${fmtMoney(s.sell)}</td>
+        <td class="num">${s.days_on_board}天</td>
+        <td class="num">${s.stock_count}只</td>
+        <td class="muted">${concepts || '—'}</td>
+        <td>${stocksMini || '<span class="muted">—</span>'}</td>
+      </tr>`;
+    }).join('');
+    tableEl.innerHTML = `<table>
+      <thead><tr>
+        <th>席位</th><th class="num">近3日净买</th>
+        ${dayHeaders}
+        <th class="num">买入</th><th class="num">卖出</th>
+        <th class="num">上榜</th><th class="num">标的</th>
+        <th>偏好概念</th><th>操作个股</th>
+      </tr></thead>
+      <tbody>${rowsHtml}</tbody>
+    </table>`;
+  }
+  renderTable();
 }
 
 function renderConceptChart(lhb) {
