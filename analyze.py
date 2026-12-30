@@ -346,6 +346,9 @@ def analyze():
         for x in by_turnover[:10]
     ]
 
+    # ============ 8.5 短线情绪分析（龙虎榜页用） ============
+    out["shortline"] = build_shortline_emotion(out)
+
     # ============ 9. 生成复盘建议 ============
     out["suggestion"] = build_suggestion(out)
 
@@ -357,6 +360,164 @@ def analyze():
     print(f"  涨停 {out['limit_stats']['limit_up_count']} / 跌停 {out['limit_stats']['limit_down_count']} / 炸板 {out['limit_stats']['limit_break_count']}")
     print(f"  最高连板: {max_board}板")
     return out
+
+
+def build_shortline_emotion(out):
+    """短线情绪分析：情绪分位带、连板天梯、涨停时间轴、封单强度、次日关注清单。
+
+    基于 out（含 limit_up_detail / limit_stats / ladder / sentiment / dragon_tiger）。
+    """
+    lu = out.get("limit_up_detail", [])
+    ls = out.get("limit_stats", {})
+    sent = out.get("sentiment", {})
+    lhb = out.get("dragon_tiger", {})
+
+    up_cnt = ls.get("limit_up_count") or 0
+    down_cnt = ls.get("limit_down_count") or 0
+    break_cnt = ls.get("limit_break_count") or 0
+
+    # ---------- 1. 情绪分位带（0-100，五档分位线 29/43/57/72） ----------
+    # 综合评分复用 sent["score"]，另算炸板率/晋级率等明细
+    score = sent.get("score", 50)
+    touched = up_cnt + break_cnt
+    seal_rate = round(up_cnt / touched, 4) if touched else None
+    break_rate = round(break_cnt / touched, 4) if touched else None
+
+    # 分位档（看带不看点）
+    if score >= 72:
+        band = "沸腾"
+    elif score >= 57:
+        band = "偏强"
+    elif score >= 43:
+        band = "中性"
+    elif score >= 29:
+        band = "偏弱"
+    else:
+        band = "冰点"
+    # 仓位上限建议（情绪周期惯例映射）
+    position_map = {"沸腾": 40, "偏强": 70, "中性": 50, "偏弱": 30, "冰点": 20}
+    position = position_map[band]
+
+    # ---------- 2. 连板天梯（按板位分档，含封单强度） ----------
+    # 封单强度 = 封单资金 / 流通市值（用 turnover 作为成交额近似，缺失则用 seal_money 本身）
+    ladder_by_board = {}
+    for it in lu:
+        b = it.get("board_num") or 1
+        b = int(b) if b else 1
+        if b < 2:
+            continue  # 天梯只展示 2 板及以上（1 板在涨停列表里看）
+        seal_money = it.get("seal_money") or 0
+        turnover = it.get("turnover") or 0
+        seal_ratio = round(seal_money / turnover, 3) if turnover else None
+        ladder_by_board.setdefault(b, []).append({
+            "name": it.get("name"),
+            "ticker": it.get("ticker"),
+            "thscode": it.get("thscode"),
+            "board_num": b,
+            "limit_up_time": it.get("limit_up_time"),
+            "open_times": it.get("open_times"),
+            "seal_money": seal_money,
+            "turnover": turnover,
+            "seal_ratio": seal_ratio,
+            "turnover_ratio": it.get("turnover_ratio"),
+            "reason": it.get("reason"),
+            "concepts": it.get("concepts", [])[:3],
+        })
+    # 按板位降序排列，每档内按封单强度降序
+    ladder_tiers = []
+    for b in sorted(ladder_by_board.keys(), reverse=True):
+        rows = sorted(ladder_by_board[b], key=lambda x: -(x.get("seal_ratio") or 0))
+        ladder_tiers.append({"board": b, "stocks": rows})
+
+    # ---------- 3. 涨停时间轴分布 ----------
+    time_buckets = {"一字板": 0, "09:35前": 0, "09:35-10:00": 0, "10:00-11:30": 0,
+                    "13:00-14:30": 0, "尾盘14:30后": 0}
+    for it in lu:
+        t = it.get("limit_up_time") or ""
+        if not t:
+            continue
+        # 时间格式如 "09:35:00" 或 "093500"，统一取 HH:MM
+        t = str(t).replace(":", "").replace(" ", "")
+        if len(t) >= 4:
+            hh = int(t[:2]); mm = int(t[2:4])
+            minutes = hh * 60 + mm
+        else:
+            continue
+        if minutes <= 9 * 60 + 25 + 1:  # 9:25 集合竞价一字
+            time_buckets["一字板"] += 1
+        elif minutes <= 9 * 60 + 35:
+            time_buckets["09:35前"] += 1
+        elif minutes <= 10 * 60:
+            time_buckets["09:35-10:00"] += 1
+        elif minutes <= 11 * 60 + 30:
+            time_buckets["10:00-11:30"] += 1
+        elif minutes <= 14 * 60 + 30:
+            time_buckets["13:00-14:30"] += 1
+        else:
+            time_buckets["尾盘14:30后"] += 1
+    # 早盘板占比（衡量封板质量：越早越强）
+    early_cnt = time_buckets["一字板"] + time_buckets["09:35前"] + time_buckets["09:35-10:00"]
+    early_ratio = round(early_cnt / len(lu), 3) if lu else None
+
+    # ---------- 4. 涨停股平均开板次数（封板深度） ----------
+    open_times_list = [it.get("open_times") for it in lu if it.get("open_times") is not None]
+    avg_open = round(sum(open_times_list) / len(open_times_list), 2) if open_times_list else None
+
+    # ---------- 5. 次日关注清单（机构/游资/净买/席位数 加权打分） ----------
+    watchlist = []
+    stocks = lhb.get("stocks", [])
+    for s in stocks:
+        org = s.get("org_net_value") or 0
+        hm = s.get("hot_money_net_value") or 0
+        net = s.get("net_value") or 0
+        # 归一化到 0-100（用全榜单最大值做参考）
+        # 先算基础分（机构、游资、净买三项各自按符号与量级打分）
+        def norm(v, scale):
+            return max(0, min(100, v / scale * 100)) if scale else 0
+        score_org = norm(org, 5e8)
+        score_hm = norm(hm, 5e8)
+        score_net = norm(net, 5e8)
+        # 加权：机构0.35 / 游资0.35 / 净买0.20 / 席位(用净买符号+概念数近似)0.10
+        seat_score = 0
+        if len(s.get("concepts", [])) >= 2:
+            seat_score = 100
+        elif s.get("concepts"):
+            seat_score = 50
+        total_score = score_org * 0.35 + score_hm * 0.35 + score_net * 0.20 + seat_score * 0.10
+        watchlist.append({
+            "name": s.get("name"),
+            "ticker": s.get("ticker"),
+            "thscode": s.get("thscode"),
+            "change": s.get("change"),
+            "net_value": net,
+            "org_net_value": org,
+            "hot_money_net_value": hm,
+            "concepts": s.get("concepts", [])[:3],
+            "score": round(total_score, 1),
+            "reason": s.get("limit_reason"),
+        })
+    watchlist.sort(key=lambda x: -x["score"])
+    watchlist = watchlist[:15]
+
+    return {
+        "score": score,
+        "level": sent.get("level"),
+        "band": band,
+        "position": position,
+        "seal_rate": seal_rate,
+        "break_rate": break_rate,
+        "up_count": up_cnt,
+        "down_count": down_cnt,
+        "break_count": break_cnt,
+        "max_board": out.get("ladder", {}).get("max_board"),
+        "promotion_2": sent.get("promotion_2"),
+        "avg_open_times": avg_open,
+        "early_ratio": early_ratio,
+        "time_buckets": time_buckets,
+        "ladder_tiers": ladder_tiers,
+        "watchlist": watchlist,
+        "reasons": sent.get("reasons", []),
+    }
 
 
 def build_longhu_analysis(raw):
