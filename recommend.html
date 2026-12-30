@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#7c3aed">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="短线推荐">
+<title>短线异动信号 · 每日推荐</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+  :root {
+    --bg: #f5f6f8; --card: #ffffff; --border: #e5e7eb;
+    --text: #1f2329; --muted: #8a919c;
+    --up: #e0393a; --down: #16a34a; --flat: #8a919c;
+    --accent: #7c3aed; --accent-soft: #f3eefc;
+    --amber: #d97706; --blue: #2f6fed;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg); color: var(--text); padding: 20px; line-height: 1.5;
+  }
+  .header { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 6px; flex-wrap: wrap; gap: 8px; }
+  .header h1 { font-size: 21px; font-weight: 600; }
+  .header .meta { color: var(--muted); font-size: 12px; }
+  .back-link { font-size: 12px; color: var(--accent); text-decoration: none; white-space: nowrap; }
+  .back-link:hover { text-decoration: underline; }
+  .desc { color: var(--muted); font-size: 12px; margin-bottom: 16px; }
+  .up { color: var(--up); } .down { color: var(--down); } .flat { color: var(--flat); }
+  .bold { font-weight: 600; } .muted { color: var(--muted); font-size: 12px; }
+
+  /* ===== 免责提示条 ===== */
+  .risk-banner {
+    background: #fff7ed; border: 1px solid #fed7aa; border-radius: 10px;
+    padding: 10px 14px; font-size: 12px; color: #9a3412; margin-bottom: 16px; line-height: 1.6;
+  }
+
+  /* ===== 推荐卡片 ===== */
+  .rec-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 20px; }
+  .rec-card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px;
+    position: relative; overflow: hidden;
+  }
+  .rec-card.rank1 { border-color: #f59e0b; box-shadow: 0 2px 12px rgba(245,158,11,.12); }
+  .rec-rank {
+    position: absolute; top: -2px; right: 10px; font-size: 52px; font-weight: 800;
+    color: #f1f3f5; line-height: 1; user-select: none;
+  }
+  .rec-type { display: inline-block; font-size: 11px; padding: 2px 10px; border-radius: 12px; font-weight: 600; margin-bottom: 8px; }
+  .rec-type.lianban { background: rgba(224,57,58,.12); color: var(--up); }
+  .rec-type.qidong { background: rgba(47,111,237,.12); color: var(--blue); }
+  .rec-name { font-size: 19px; font-weight: 700; margin-bottom: 2px; }
+  .rec-ticker { font-size: 12px; color: var(--muted); margin-bottom: 10px; }
+  .rec-score-row { display: flex; align-items: baseline; gap: 8px; margin-bottom: 12px; }
+  .rec-score { font-size: 30px; font-weight: 800; color: var(--accent); }
+  .rec-prob { font-size: 14px; font-weight: 700; color: var(--amber); }
+  .rec-score-bar { height: 8px; background: var(--bg); border-radius: 4px; overflow: hidden; margin-bottom: 14px; }
+  .rec-score-bar .sf { height: 100%; background: linear-gradient(90deg, #7c3aed, #f59e0b); border-radius: 4px; }
+  .rec-stats { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+  .rec-stat { flex: 1 1 40%; background: var(--bg); border-radius: 8px; padding: 6px 8px; font-size: 11px; }
+  .rec-stat .k { color: var(--muted); display: block; }
+  .rec-stat .v { font-size: 13px; font-weight: 600; }
+  .rec-factors { border-top: 1px dashed var(--border); padding-top: 10px; }
+  .rec-factor { display: flex; justify-content: space-between; font-size: 12px; padding: 3px 0; }
+  .rec-factor .fname { color: var(--muted); }
+  .rec-factor .fscore { font-weight: 600; color: var(--accent); }
+  .rec-reason { font-size: 11px; color: var(--muted); margin-top: 8px; line-height: 1.5; }
+
+  /* ===== 模型说明 ===== */
+  .model-card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px; margin-bottom: 16px; }
+  .model-card h2 { font-size: 15px; font-weight: 600; margin-bottom: 12px; }
+  .factor-weight { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; font-size: 12px; }
+  .factor-weight .fw-name { width: 100px; flex-shrink: 0; }
+  .factor-weight .fw-track { flex: 1; height: 8px; background: var(--bg); border-radius: 4px; overflow: hidden; }
+  .factor-weight .fw-fill { height: 100%; background: var(--accent); border-radius: 4px; }
+  .factor-weight .fw-val { width: 40px; text-align: right; color: var(--muted); }
+  .cold-tag { display: inline-block; font-size: 11px; padding: 2px 10px; border-radius: 12px; background: #fef3c7; color: #92400e; font-weight: 600; }
+
+  @media (max-width: 800px) {
+    body { padding: 12px; }
+    .rec-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="header">
+  <div>
+    <h1>🎯 短线异动信号 · 每日推荐</h1>
+    <div class="meta" id="meta-info">加载中...</div>
+  </div>
+  <a class="back-link" href="dashboard.html">← 返回复盘看板</a>
+</div>
+
+<div class="risk-banner">
+  ⚠️ 本页为<strong>概率信号打分</strong>，非「涨停预测」。A股短线涨停受游资情绪、资金博弈主导，具有高度不确定性，任何模型都无法精确预测涨跌。以下信号基于当日异动因子（量比/主力净流入/换手/封单质量等）的历史统计规律给出相对强弱排序，仅供研究参考，<strong>不构成任何投资建议</strong>。据此操作风险自担。
+</div>
+
+<div class="rec-grid" id="rec-grid"></div>
+
+<div class="model-card">
+  <h2>模型说明 <span class="cold-tag" id="cold-tag" style="display:none;">冷启动阶段</span></h2>
+  <div class="desc" style="margin-bottom:10px;">异动因子打分模型：对候选池（涨停池+热门股）逐股按以下因子打分加权，输出相对强弱。历史样本积累 ≥5 天后自动切换为分位统计校准。</div>
+  <div id="factor-weights"></div>
+  <div class="desc" id="model-note" style="margin-top:10px;"></div>
+</div>
+
+<div class="desc">
+  💡 信号类型：<span style="color:var(--up);font-weight:600;">连板接力</span> = 今日已涨停、评估封板质量与次日溢价概率；<span style="color:var(--blue);font-weight:600;">异动启动</span> = 今日放量异动（主力净流入+量比突增）、评估次日拉升概率。
+</div>
+
+<script>
+let DATA = null;
+
+function fmtPct(v) {
+  if (v === null || v === undefined || isNaN(v)) return '—';
+  return (v*100).toFixed(1) + '%';
+}
+function fmtMoney(v) {
+  if (v === null || v === undefined || isNaN(v)) return '—';
+  const abs = Math.abs(v);
+  const sign = v < 0 ? '-' : '';
+  if (abs >= 1e8) return sign + (abs/1e8).toFixed(2) + '亿';
+  if (abs >= 1e4) return sign + (abs/1e4).toFixed(1) + '万';
+  return sign + abs.toFixed(0);
+}
+function pctClass(v) {
+  if (v === null || v === undefined) return 'flat';
+  if (v > 0) return 'up'; if (v < 0) return 'down'; return 'flat';
+}
+
+async function loadData() {
+  try {
+    const resp = await fetch('data/analysis.json', {cache: 'no-store'});
+    DATA = await resp.json();
+    render();
+  } catch (e) {
+    document.getElementById('meta-info').textContent = '数据加载失败：' + e.message;
+  }
+}
+
+function render() {
+  const rec = DATA.recommend;
+  if (!rec || rec.status !== 'ok' || !rec.top || !rec.top.length) {
+    document.getElementById('meta-info').textContent = '暂无推荐数据';
+    document.getElementById('rec-grid').innerHTML = '<div class="muted">暂无短线推荐信号（可能因今日无因子快照）</div>';
+    return;
+  }
+  document.getElementById('meta-info').textContent =
+    `交易日 ${rec.trade_date || '—'} · 候选 ${rec.candidate_count || 0} 只 · 快照 ${rec.snapshot_count || 0} 天`;
+
+  // 冷启动标记
+  if (rec.model && rec.model.cold_start) {
+    document.getElementById('cold-tag').style.display = 'inline-block';
+  }
+
+  // 推荐卡片
+  const rankCls = ['', 'rank1', '', ''];
+  document.getElementById('rec-grid').innerHTML = rec.top.map((t, i) => {
+    const typeCls = t.type === '连板接力' ? 'lianban' : 'qidong';
+    const pctCls = pctClass(t.pct);
+    const statsHtml = `
+      <div class="rec-stat"><span class="k">当日涨幅</span><span class="v ${pctCls}">${fmtPct(t.pct)}</span></div>
+      <div class="rec-stat"><span class="k">量比</span><span class="v">${t.volume_ratio != null ? t.volume_ratio : '—'}</span></div>
+      <div class="rec-stat"><span class="k">换手率</span><span class="v">${fmtPct(t.turnover_ratio)}</span></div>
+      <div class="rec-stat"><span class="k">主力净流入</span><span class="v ${pctClass(t.main_net_inflow)}">${fmtMoney(t.main_net_inflow)}</span></div>`;
+    const factorsHtml = (t.key_factors || []).map(f =>
+      `<div class="rec-factor"><span class="fname">${f.name}</span><span class="fscore">${f.score}</span></div>`).join('');
+    const board = t.continue_day_text ? ` · ${t.continue_day_text}` : '';
+    return `<div class="rec-card ${rankCls[i]}">
+      <span class="rec-rank">${i+1}</span>
+      <span class="rec-type ${typeCls}">${t.type}${board}</span>
+      <div class="rec-name">${t.name}</div>
+      <div class="rec-ticker">${t.ticker || ''}</div>
+      <div class="rec-score-row">
+        <span class="rec-score">${t.score}</span>
+        <span class="rec-prob">信号概率 ${(t.prob*100).toFixed(0)}%</span>
+      </div>
+      <div class="rec-score-bar"><div class="sf" style="width:${t.score}%;"></div></div>
+      <div class="rec-stats">${statsHtml}</div>
+      <div class="rec-factors">${factorsHtml}</div>
+      ${t.limit_reason ? `<div class="rec-reason">📌 ${t.limit_reason}</div>` : ''}
+    </div>`;
+  }).join('');
+
+  // 因子权重说明
+  const factors = (rec.model && rec.model.factors) || [];
+  const maxW = Math.max(...factors.map(f => f.weight), 1);
+  document.getElementById('factor-weights').innerHTML = factors.map(f =>
+    `<div class="factor-weight">
+      <span class="fw-name">${f.label}</span>
+      <span class="fw-track"><span class="fw-fill" style="width:${(f.weight/maxW*100).toFixed(0)}%;"></span></span>
+      <span class="fw-val">${(f.weight*100).toFixed(0)}%</span>
+    </div>`).join('');
+
+  // 模型备注
+  if (rec.model && rec.model.note) {
+    document.getElementById('model-note').textContent = '📌 ' + rec.model.note;
+  }
+}
+
+loadData();
+</script>
+</body>
+</html>
