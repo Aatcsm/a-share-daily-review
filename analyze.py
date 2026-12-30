@@ -351,6 +351,13 @@ def analyze():
     # ============ 8.5 短线情绪分析（龙虎榜页用） ============
     out["shortline"] = build_shortline_emotion(out)
 
+    # ============ 8.6 短线异动因子推荐（每日TOP3） ============
+    try:
+        from recommend_model import build_recommend
+        out["recommend"] = build_recommend()
+    except Exception as e:
+        out["recommend"] = {"status": "error", "message": str(e)}
+
     # ============ 9. 生成复盘建议 ============
     out["suggestion"] = build_suggestion(out)
 
@@ -662,11 +669,13 @@ def build_hot_money_3d(raw):
                 "days_on_board": 0, "stock_count": 0,
                 "daily_net": {},       # {date: net}
                 "stocks": [],          # 近3天操作个股明细（去重按 ticker）
+                "daily_detail": {},    # {date: [逐股明细]} 用于单游资追踪
                 "concepts": {},        # 概念偏好计数
             })
             entry["days_on_board"] += 1
             day_net = 0.0
             seen_tickers = set(x["ticker"] for x in entry["stocks"])
+            day_rows = []  # 本日逐股明细
             for r in s.get("rows", []):
                 item_net = r.get("hot_money_item_net_value") or 0.0
                 # 若 item 字段缺失，退回 hot_money_net_value
@@ -682,6 +691,19 @@ def build_hot_money_3d(raw):
                 for c in (r.get("concepts") or []):
                     if c:
                         entry["concepts"][c] = entry["concepts"].get(c, 0) + 1
+                # 逐日明细（保留原始买卖方向，供单游资追踪）
+                day_rows.append({
+                    "name": r.get("name"),
+                    "ticker": r.get("ticker"),
+                    "thscode": r.get("thscode"),
+                    "change": r.get("change"),
+                    "net_value": round(item_net, 2),
+                    "buy_value": r.get("buy_value"),
+                    "sell_value": r.get("sell_value"),
+                    "hot_money_net_value": r.get("hot_money_net_value"),
+                    "concepts": (r.get("concepts") or [])[:3],
+                    "limit_reason": r.get("limit_reason"),
+                })
                 # 个股明细（按 ticker 去重，合并多日）
                 ticker = r.get("ticker") or r.get("name")
                 if ticker not in seen_tickers:
@@ -702,6 +724,7 @@ def build_hot_money_3d(raw):
                             st["net_value"] = (st.get("net_value") or 0.0) + item_net
                             break
             entry["daily_net"][d] = round(day_net, 2)
+            entry["daily_detail"][d] = sorted(day_rows, key=lambda x: -(x.get("net_value") or 0))
             entry["stock_count"] = len(entry["stocks"])
 
     # 转列表，标注知名游资，排序
@@ -717,6 +740,7 @@ def build_hot_money_3d(raw):
             "days_on_board": e["days_on_board"],
             "stock_count": e["stock_count"],
             "daily_net": e["daily_net"],
+            "daily_detail": e["daily_detail"],
             "stocks": sorted(e["stocks"], key=lambda x: -(x.get("net_value") or 0))[:8],
             "concepts": [{"name": k, "count": v} for k, v in top_concepts],
             "alias": annot["alias"] if annot else None,

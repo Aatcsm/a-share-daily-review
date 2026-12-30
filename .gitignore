@@ -3,6 +3,7 @@
 data/*
 !data/analysis.json
 !data/hot_money_3d.json
+!data/factor_snapshot/
 __pycache__/
 *.pyc
 node_modules/
