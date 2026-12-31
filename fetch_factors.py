@@ -232,11 +232,19 @@ def main():
     candidates = collect_candidates()
     print(f"  候选池 {len(candidates)} 只")
 
-    # 确定准确交易日（用龙虎榜接口的 trade_date，凌晨时它返回最近已收盘交易日）
+    # 确定准确交易日：
+    # 优先用「涨停统计」接口的 trade_date（收盘后=当天，凌晨=下一交易日，最贴近实际数据）
+    # 龙虎榜接口有 T+1 延迟，白天会停在昨天，不能作为交易日依据
     trade_date = None
     if args.date:
         trade_date = args.date
     else:
+        try:
+            st = _get("/api/a-share/special-data/limit-up-statistics", {})
+            trade_date = st.get("trade_date")
+        except Exception:
+            pass
+    if not trade_date:
         try:
             dt = _get("/api/a-share/special-data/dragon-tiger-list", {"board_type": "all"})
             trade_date = dt.get("trade_date")
