@@ -16,6 +16,7 @@ import time
 import sys
 from datetime import datetime, timezone, timedelta
 from collections import OrderedDict
+from concurrent.futures import ThreadPoolExecutor, as_completed
 
 SH_TZ = timezone(timedelta(hours=8))
 DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
@@ -51,7 +52,13 @@ def find_latest_trade_date(thscode, start_date, max_back=7):
 
 
 def get_intraday_sina(thscode, trade_date):
-    """拉取分时逐笔并降采样为分钟级。返回 (data, 实际交易日) 或 (None, None)。"""
+    """拉取分时逐笔并降采样为分钟级。返回 (data, 实际交易日) 或 (None, None)。
+
+    优化说明：
+    - 优先直连目标交易日，成功即返回（收盘后数据已就绪，绝大多数命中）
+    - 仅在直连失败时回退最近交易日，且最多回退 3 天（原 7 天）
+    - 全程由调用方并发控制，这里不再做逐日慢回退
+    """
     symbol = code_to_sina(thscode)
     date = trade_date.replace("-", "")
     try:
@@ -59,8 +66,8 @@ def get_intraday_sina(thscode, trade_date):
     except Exception:
         df = None
     if df is None or df.empty or "ticktime" not in df.columns:
-        # 回退到最近交易日
-        fallback = find_latest_trade_date(thscode, trade_date)
+        # 回退到最近交易日（缩短为最多3天，且只做这一次回退尝试）
+        fallback = find_latest_trade_date(thscode, trade_date, max_back=3)
         if fallback is None:
             return None, None
         date = fallback
@@ -141,9 +148,27 @@ def main():
     items = lu["item"]
     ok = 0
     actual_date = None
+
+    # 并发拉取：涨停股数量通常 60-100 只，串行约 10-15 分钟，并发 8 线程可压到 1-2 分钟
+    CONCURRENCY = int(os.environ.get("INTRA_DAY_CONCURRENCY", "8"))
+    results = {}
+    total = len(items)
+
+    def _fetch(i, code):
+        return i, get_intraday_sina(code, target_date)
+
+    with ThreadPoolExecutor(max_workers=CONCURRENCY) as ex:
+        futs = {ex.submit(_fetch, i, it["thscode"]): i for i, it in enumerate(items)}
+        done = 0
+        for fut in as_completed(futs):
+            i, (intraday, adate) = fut.result()
+            done += 1
+            results[i] = (intraday, adate)
+            if done % 10 == 0 or done == total:
+                print(f"  分时进度 {done}/{total}")
+
     for i, it in enumerate(items):
-        code = it["thscode"]
-        intraday, adate = get_intraday_sina(code, target_date)
+        intraday, adate = results.get(i, (None, None))
         if intraday and len(intraday) > 5:
             it["intraday"] = intraday
             ok += 1
@@ -151,10 +176,6 @@ def main():
                 actual_date = adate
         else:
             it["intraday"] = []
-        # 进度
-        if (i + 1) % 10 == 0 or i == len(items) - 1:
-            print(f"  分时进度 {i + 1}/{len(items)}")
-        time.sleep(0.15)
 
     raw["limit_up_pool"] = lu
     raw["_intraday_at"] = datetime.now(SH_TZ).strftime("%Y-%m-%d %H:%M:%S")
