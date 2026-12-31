@@ -60,24 +60,30 @@ def fetch_all(target_date):
 
     # 2. 涨停股票池（全量，size=200）
     try:
-        result["limit_up_pool"] = _get("/api/a-share/special-data/limit-up-pool",
-                                       {"page": 1, "size": 200, "sort_field": "continue_day_cnt", "sort_dir": "desc"})
+        params = {"page": 1, "size": 200, "sort_field": "continue_day_cnt", "sort_dir": "desc"}
+        if target_date:
+            params["date"] = target_date
+        result["limit_up_pool"] = _get("/api/a-share/special-data/limit-up-pool", params)
     except Exception as e:
         result["limit_up_pool"] = None
         result["_err_limit_up_pool"] = str(e)
 
     # 3. 跌停股票池
     try:
-        result["limit_down_pool"] = _get("/api/a-share/special-data/limit-down-pool",
-                                         {"page": 1, "size": 200})
+        params = {"page": 1, "size": 200}
+        if target_date:
+            params["date"] = target_date
+        result["limit_down_pool"] = _get("/api/a-share/special-data/limit-down-pool", params)
     except Exception as e:
         result["limit_down_pool"] = None
         result["_err_limit_down_pool"] = str(e)
 
     # 4. 炸板股票池
     try:
-        result["limit_break_pool"] = _get("/api/a-share/special-data/limit-break-pool",
-                                          {"page": 1, "size": 200})
+        params = {"page": 1, "size": 200}
+        if target_date:
+            params["date"] = target_date
+        result["limit_break_pool"] = _get("/api/a-share/special-data/limit-break-pool", params)
     except Exception as e:
         result["limit_break_pool"] = None
         result["_err_limit_break_pool"] = str(e)
@@ -221,6 +227,22 @@ def _enrich_limit_up(result):
     result["limit_up_pool"] = lu
 
 
+def _resolve_target_date():
+    """未显式指定日期时，自动探测最近交易日。
+
+    用「涨停统计」接口的 trade_date 作为依据（收盘后=当天，切换及时）。
+    避免龙虎榜接口默认日期 T+1 延迟导致数据错位。
+    """
+    try:
+        st = _get("/api/a-share/special-data/limit-up-statistics", {})
+        td = st.get("trade_date") if st else None
+        if td:
+            return td
+    except Exception:
+        pass
+    return datetime.now(SH_TZ).strftime("%Y-%m-%d")
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--date", default=None, help="目标交易日 YYYY-MM-DD，默认最近交易日")
@@ -230,7 +252,10 @@ def main():
     data_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
     os.makedirs(data_dir, exist_ok=True)
 
-    result = fetch_all(args.date)
+    target_date = args.date or _resolve_target_date()
+    print(f"目标交易日: {target_date}")
+
+    result = fetch_all(target_date)
 
     out_path = args.out or os.path.join(data_dir, "raw_snapshot.json")
     with open(out_path, "w", encoding="utf-8") as f:
