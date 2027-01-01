@@ -1,5 +1,5 @@
 {
-  "fetch_time": "2026-12-31 18:19:05",
+  "fetch_time": "2027-01-01 16:30:12",
   "days": [
     "2026-12-31",
     "2026-12-30",
@@ -61,9 +61,9 @@
               "hot_money_net_value": -66342244.67,
               "hot_money_item_net_value": 26839376.43,
               "concepts": [
-                "华为鲲鹏",
                 "云办公",
-                "Web3.0"
+                "Web3.0",
+                "华为鲲鹏"
               ],
               "limit_reason": null
             },
@@ -90,8 +90,8 @@
               "hot_money_net_value": 80568043.65,
               "hot_money_item_net_value": 14929002.0,
               "concepts": [
-                "超超临界发电",
                 "煤炭概念",
+                "超超临界发电",
                 "煤化工概念"
               ],
               "limit_reason": null
@@ -105,8 +105,8 @@
               "hot_money_net_value": 4829311.2,
               "hot_money_item_net_value": 6514489.8,
               "concepts": [
-                "赛马概念",
                 "特色小镇",
+                "赛马概念",
                 "ST板块"
               ],
               "limit_reason": null
@@ -121,8 +121,8 @@
               "hot_money_item_net_value": 5152182.0,
               "concepts": [
                 "流感",
-                "养老概念",
-                "智能医疗"
+                "智能医疗",
+                "养老概念"
               ],
               "limit_reason": null
             },
@@ -135,9 +135,9 @@
               "hot_money_net_value": 2521564.35,
               "hot_money_item_net_value": 3468779.35,
               "concepts": [
+                "创新药",
                 "流感",
-                "医疗器械概念",
-                "创新药"
+                "医疗器械概念"
               ],
               "limit_reason": null
             },
@@ -165,8 +165,8 @@
               "hot_money_net_value": 1539619.0,
               "hot_money_item_net_value": 1539619.0,
               "concepts": [
-                "金属镍",
                 "电力物联网",
+                "金属镍",
                 "ST板块"
               ],
               "limit_reason": null
@@ -191,8 +191,8 @@
               "hot_money_net_value": 483270.0,
               "hot_money_item_net_value": 483270.0,
               "concepts": [
-                "租售同权",
                 "横琴新区",
+                "租售同权",
                 "物业管理"
               ],
               "limit_reason": null
@@ -206,9 +206,9 @@
               "hot_money_net_value": 254600.2,
               "hot_money_item_net_value": 254600.2,
               "concepts": [
-                "ST板块",
+                "网络游戏",
                 "手机游戏",
-                "网络游戏"
+                "ST板块"
               ],
               "limit_reason": null
             },
@@ -222,8 +222,8 @@
               "hot_money_item_net_value": 58058.0,
               "concepts": [
                 "光伏概念",
-                "TOPCON电池",
-                "ST板块"
+                "ST板块",
+                "TOPCON电池"
               ],
               "limit_reason": null
             },
@@ -236,9 +236,9 @@
               "hot_money_net_value": 10905.0,
               "hot_money_item_net_value": 10905.0,
               "concepts": [
+                "ST板块",
                 "一体化压铸",
-                "减速器",
-                "ST板块"
+                "减速器"
               ],
               "limit_reason": "债权回收+债务豁免+精密结构件"
             },
@@ -251,9 +251,9 @@
               "hot_money_net_value": -321903.0,
               "hot_money_item_net_value": -321903.0,
               "concepts": [
+                "ST板块",
                 "脑机接口",
-                "AI应用",
-                "ST板块"
+                "AI应用"
               ],
               "limit_reason": null
             },
@@ -277,10 +277,10 @@
               "hot_money_net_value": -428187.24,
               "hot_money_item_net_value": -428187.24,
               "concepts": [
-                "免税店",
-                "供销社",
                 "农村电商",
-                "粮食概念"
+                "粮食概念",
+                "供销社",
+                "免税店"
               ],
               "limit_reason": null
             },
@@ -294,8 +294,8 @@
               "hot_money_item_net_value": -2767439.0,
               "concepts": [
                 "幽门螺杆菌概念",
-                "预制菜",
-                "猴痘概念"
+                "猴痘概念",
+                "预制菜"
               ],
               "limit_reason": null
             },
@@ -309,8 +309,8 @@
               "hot_money_item_net_value": -4057481.4,
               "concepts": [
                 "广东自贸区",
-                "创投",
-                "物业管理"
+                "物业管理",
+                "创投"
               ],
               "limit_reason": "减速器+精密传动+收购金旺达+地天板"
             },
@@ -323,8 +323,8 @@
               "hot_money_net_value": 25300890.0,
               "hot_money_item_net_value": -9258298.0,
               "concepts": [
-                "光伏概念",
                 "雄安新区",
+                "光伏概念",
                 "锂电池概念"
               ],
               "limit_reason": "影像材料+TAC膜+锂电隔膜+国企改革"
@@ -338,9 +338,9 @@
               "hot_money_net_value": 26404090.52,
               "hot_money_item_net_value": -10300489.48,
               "concepts": [
-                "数据安全",
                 "信创",
-                "华为欧拉"
+                "华为欧拉",
+                "数据安全"
               ],
               "limit_reason": "数据安全+防勒索+华为供应商"
             },
@@ -353,9 +353,9 @@
               "hot_money_net_value": 102260898.78,
               "hot_money_item_net_value": -19592292.0,
               "concepts": [
+                "华为鲲鹏",
                 "电子身份证",
-                "数据安全",
-                "华为鲲鹏"
+                "数据安全"
               ],
               "limit_reason": "抗量子密码+AI安全+网络安全"
             },
@@ -390,8 +390,8 @@
               "hot_money_item_net_value": 51253846.42,
               "concepts": [
                 "广东自贸区",
-                "创投",
-                "物业管理"
+                "物业管理",
+                "创投"
               ],
               "limit_reason": "减速器+精密传动+收购金旺达+地天板"
             },
@@ -421,8 +421,8 @@
               "hot_money_net_value": -150026478.11,
               "hot_money_item_net_value": 66715517.66,
               "concepts": [
-                "华为欧拉",
                 "数据安全",
+                "华为欧拉",
                 "华为鲲鹏"
               ],
               "limit_reason": null
@@ -442,9 +442,9 @@
               "hot_money_net_value": 76077964.87,
               "hot_money_item_net_value": 66674711.73,
               "concepts": [
+                "华为鲲鹏",
                 "数据安全",
-                "华为欧拉",
-                "华为鲲鹏"
+                "华为欧拉"
               ],
               "limit_reason": "AI攻击风险雷达+AI安全+网络安全"
             }
@@ -463,9 +463,9 @@
               "hot_money_net_value": 76077964.87,
               "hot_money_item_net_value": 62214826.69,
               "concepts": [
+                "华为鲲鹏",
                 "数据安全",
-                "华为欧拉",
-                "华为鲲鹏"
+                "华为欧拉"
               ],
               "limit_reason": "AI攻击风险雷达+AI安全+网络安全"
             }
@@ -527,8 +527,8 @@
               "hot_money_item_net_value": 2644976.0,
               "concepts": [
                 "PPP概念",
-                "跨境电商",
-                "ST板块"
+                "ST板块",
+                "跨境电商"
               ],
               "limit_reason": null
             },
@@ -541,8 +541,8 @@
               "hot_money_net_value": 80568043.65,
               "hot_money_item_net_value": 2222964.0,
               "concepts": [
-                "超超临界发电",
                 "煤炭概念",
+                "超超临界发电",
                 "煤化工概念"
               ],
               "limit_reason": null
@@ -579,9 +579,9 @@
               "hot_money_net_value": -1724649.66,
               "hot_money_item_net_value": 1051552.0,
               "concepts": [
-                "固废处理",
                 "生物质能发电",
-                "碳交易"
+                "碳交易",
+                "固废处理"
               ],
               "limit_reason": null
             }
@@ -632,8 +632,8 @@
               "hot_money_net_value": -2321190.0,
               "hot_money_item_net_value": 196845.0,
               "concepts": [
-                "装配式建筑",
                 "新型城镇化",
+                "装配式建筑",
                 "碳中和"
               ],
               "limit_reason": null
@@ -671,8 +671,8 @@
               "hot_money_item_net_value": -315700.0,
               "concepts": [
                 "光伏概念",
-                "TOPCON电池",
-                "ST板块"
+                "ST板块",
+                "TOPCON电池"
               ],
               "limit_reason": null
             }
@@ -708,8 +708,8 @@
               "hot_money_net_value": -979746.0,
               "hot_money_item_net_value": -979746.0,
               "concepts": [
-                "粤港澳大湾区",
-                "周期"
+                "周期",
+                "粤港澳大湾区"
               ],
               "limit_reason": null
             }
@@ -767,8 +767,8 @@
               "hot_money_item_net_value": -9745790.0,
               "concepts": [
                 "幽门螺杆菌概念",
-                "预制菜",
-                "猴痘概念"
+                "猴痘概念",
+                "预制菜"
               ],
               "limit_reason": null
             }
@@ -799,8 +799,8 @@
               "hot_money_item_net_value": -11689284.99,
               "concepts": [
                 "广东自贸区",
-                "创投",
-                "物业管理"
+                "物业管理",
+                "创投"
               ],
               "limit_reason": "减速器+精密传动+收购金旺达+地天板"
             }
@@ -819,8 +819,8 @@
               "hot_money_net_value": -2321190.0,
               "hot_money_item_net_value": -2518035.0,
               "concepts": [
-                "装配式建筑",
                 "新型城镇化",
+                "装配式建筑",
                 "碳中和"
               ],
               "limit_reason": null
@@ -885,9 +885,9 @@
               "hot_money_net_value": 76077964.87,
               "hot_money_item_net_value": -52811573.55,
               "concepts": [
+                "华为鲲鹏",
                 "数据安全",
-                "华为欧拉",
-                "华为鲲鹏"
+                "华为欧拉"
               ],
               "limit_reason": "AI攻击风险雷达+AI安全+网络安全"
             }
@@ -906,9 +906,9 @@
               "hot_money_net_value": 45700219.23,
               "hot_money_item_net_value": 39471333.5,
               "concepts": [
+                "英伟达概念",
                 "MLOps概念",
-                "AI PC",
-                "英伟达概念"
+                "AI PC"
               ],
               "limit_reason": "支付安全+GPU认知数据库+信创数据库"
             },
@@ -921,8 +921,8 @@
               "hot_money_net_value": 31629126.7,
               "hot_money_item_net_value": 29205006.0,
               "concepts": [
-                "储能",
                 "光伏概念",
+                "储能",
                 "粤港澳大湾区"
               ],
               "limit_reason": "中压UPS+数据中心电源+海外测试"
@@ -936,8 +936,8 @@
               "hot_money_net_value": 24986731,
               "hot_money_item_net_value": 24986731.0,
               "concepts": [
-                "华为鲲鹏",
                 "智慧政务",
+                "华为鲲鹏",
                 "数据安全"
               ],
               "limit_reason": "智能体安全+开源软件安全+数字新基建"
@@ -951,9 +951,9 @@
               "hot_money_net_value": 26404090.52,
               "hot_money_item_net_value": 18240000.0,
               "concepts": [
-                "数据安全",
                 "信创",
-                "华为欧拉"
+                "华为欧拉",
+                "数据安全"
               ],
               "limit_reason": "数据安全+防勒索+华为供应商"
             },
@@ -967,8 +967,8 @@
               "hot_money_item_net_value": 156150.0,
               "concepts": [
                 "股权转让(并购重组)",
-                "TOPCON电池",
                 "光伏建筑一体化",
+                "TOPCON电池",
                 "ST板块"
               ],
               "limit_reason": null
@@ -982,8 +982,8 @@
               "hot_money_net_value": 152800.0,
               "hot_money_item_net_value": 152800.0,
               "concepts": [
-                "粤港澳大湾区",
-                "周期"
+                "周期",
+                "粤港澳大湾区"
               ],
               "limit_reason": null
             },
@@ -1041,9 +1041,9 @@
               "hot_money_net_value": -38293262,
               "hot_money_item_net_value": -38293262.0,
               "concepts": [
-                "华为鲲鹏",
+                "财税数字化",
                 "EDR概念",
-                "财税数字化"
+                "华为鲲鹏"
               ],
               "limit_reason": "抗量子密评+银企直联防护+AI安全"
             },
@@ -1056,9 +1056,9 @@
               "hot_money_net_value": -66342244.67,
               "hot_money_item_net_value": -38322382.07,
               "concepts": [
-                "华为鲲鹏",
                 "云办公",
-                "Web3.0"
+                "Web3.0",
+                "华为鲲鹏"
               ],
               "limit_reason": null
             },
@@ -1086,8 +1086,8 @@
               "hot_money_net_value": -150026478.11,
               "hot_money_item_net_value": -216741995.77,
               "concepts": [
-                "华为欧拉",
                 "数据安全",
+                "华为欧拉",
                 "华为鲲鹏"
               ],
               "limit_reason": null
